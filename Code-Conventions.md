@@ -61,88 +61,6 @@
 
 ---
 
-## Class Organization
-
-Below is the recommended order for structuring your classes. This improves readability.
-
-### 1. Class Variables (Fields)
-
-* **Public variables**
-
-  * Preferably avoid public fields for good encapsulation
-* **Serialized private variables**
-
-  * Editable in the Unity Editor
-* **Private variables**
-
-  * Internal state variables
-
-### 2. Properties (Getters/Setters)
-
-* Public properties that provide controlled access to variables
-
-### 3. Unity Lifecycle Methods
-
-Order them as Unity calls them:
-
-* `Awake()`
-* `Start()`
-* `Update()`
-* Others (`FixedUpdate`, `LateUpdate`, etc.)
-
-### 4. Public Methods
-
-* Methods that can be called by other classes
-
-### 5. Interface Implementations
-
-* Implementations of interface methods
-
-### 6. Protected Methods
-
-* Accessible within the class and subclasses
-
-### 7. Private Methods
-
-* Internal helper methods
-
-### 8. Static Methods and Variables
-
-* Grouped by access level (public, protected, private)
-
-### 9. Coroutines
-
-* Group `IEnumerator` methods (public, protected, private)
-
----
-
-## Additional Guidelines
-
-* **Consistency**: Be consistent throughout the project
-* **Readability**: Prioritize readable and maintainable code
-* **Refactoring**: Split large classes into smaller focused components
-
----
-
-## Declarations (Creating Variables)
-
-### Placement
-
-Declare variables only at the beginning of a block. Do not wait until you need them.
-
-```csharp
-public void MyMethod()
-{
-    int int1;      // beginning of method block
-    if (condition)
-    {
-        int int2;  // beginning of "if" block
-    }
-}
-```
-
----
-
 ### Use of `var`
 
 Use `var` when the type is clear from the right-hand side.
@@ -367,7 +285,7 @@ Enemy newEnemy = Instantiate(enemyPrefab);
 
 ---
 
-### DRY – Don’t Repeat Yourself
+### Don’t Repeat Yourself
 
 Avoid duplicate code.
 
