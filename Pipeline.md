@@ -1,16 +1,21 @@
-# Pipeline
-Omschrijf in de pipeline voor alle typen assets welke route deze afleggen voor dat deze in de game zitten. Wie is waar verantwoordelijk voor?
+# General
 
-Bij Character animaties:
+## Roles
 
-Pietje maakt de models in Maya, en plaatst deze in de art branch Henkie doet het riggen in Maya Frits maakt textures en levert deze aan in de unity map. Per character is er een aarte map waarin alle onderdelen van dit character zitten..
+| Role          | Member | Description |
+|--------------|--------|------------|
+| Product Owner| Ramses    | Klant van de Project |
+| Lead Dev     | Timothy   | List all new or modified files|
+| Lead Art     | Cicero     | Let op dat alle models en textures correct in Unity staan|
+| Scrum Master | Ferron   | Schrijft en checkt de Trello board, Noteert de Standup en Standdowns |
 
-etc...
+## 
+## Engine
+* Unity version 6000.3.7f1
 
-Voeg eventueel ook screenshots toe
+## IDE
+* Visual studio code
+* Jetbrain rider
 
-Denk ook aan implementatie van de animaties , bijhorende effecten en scripts
-
-Is er nog een lead artist die controleert of het juist in de game zit??
-
-etc...
+## 3D Software
+* Blender
