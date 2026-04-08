@@ -1,3 +1,15 @@
-# Technisch Ontwerp
-Je technisch design bestaat uit beschrijvende teksten en ondersteunende images, schetsen of (UML)diagrammen waarmee je de verschillende technische oplossingen uitlegt. Denk aan hoe je bijvoorbeeld zorgt dat je online multiplayer kunt spelen. Of welke wiskundige oplossing of algoritmes je gaat gebruiken voor complexe mechanics. Denk ook aan een releaseplan voor de klant (Hoe moet de klant straks de game uitrollen?)
+
+# Concepts
+## Character
+<img width="647" height="688" alt="Schermafbeelding 2026-04-08 140030" src="https://github.com/user-attachments/assets/2cd1d49c-00da-4738-a32c-8b928e2570bf" />
+
+<img width="1476" height="181" alt="Schermafbeelding 2026-04-08 140142" src="https://github.com/user-attachments/assets/99c0323d-2389-4761-b6be-91cfb2b64687" />
+
+## Levels 
+<img width="330" height="735" alt="Schermafbeelding 2026-04-08 134353" src="https://github.com/user-attachments/assets/d2b5817f-eb7e-4859-a7b1-a243a96f48c6" />
+<img width="961" height="372" alt="Schermafbeelding 2026-04-08 135315" src="https://github.com/user-attachments/assets/17757c0c-f3a3-413d-8606-0aef30131c64" />
+
+## Healtbar 
+
+https://github.com/user-attachments/assets/4f4ea3e0-2017-4893-bf43-eee03215c135
 
