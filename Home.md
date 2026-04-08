@@ -8,6 +8,6 @@ Hier vind je de links naar de volgende producten:
 * [Pipeline van het project](https://github.com/TimothyKuijper/bits-and-bots/wiki/Pipeline)
 * [Versiebeheer Conventies van het project](https://github.com/TimothyKuijper/bits-and-bots/wiki/Gitflow)
 * [Notulen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Notulen)
-* [Agile Planning](https://github.com/TimothyKuijper/bits-and-bots/wiki/Agile-Planningg)
+* [Agile Planning](https://github.com/TimothyKuijper/bits-and-bots/wiki/Agile-Planning)
 * [Test Footage](https://github.com/TimothyKuijper/bits-and-bots/wiki/Testfootage)
 
