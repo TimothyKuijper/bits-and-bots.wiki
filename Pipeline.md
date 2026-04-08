@@ -1,5 +1,3 @@
-# General
-
 ## Roles
 
 | Role          | Member | Description |
