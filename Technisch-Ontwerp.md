@@ -18,7 +18,7 @@
 
 <img width="961" height="372" alt="Schermafbeelding 2026-04-08 135315" src="https://github.com/user-attachments/assets/17757c0c-f3a3-413d-8606-0aef30131c64" />
 
-## Healtbar 
+## Healthbar 
 <img width="936" height="586" alt="Schermafbeelding 2026-04-08 140923" src="https://github.com/user-attachments/assets/aaff958e-a559-41ec-94fc-8642593c13f2" />
 
 https://github.com/user-attachments/assets/4f4ea3e0-2017-4893-bf43-eee03215c135
