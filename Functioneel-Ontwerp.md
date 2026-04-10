@@ -2,216 +2,250 @@
 <img width="525" height="1109" alt="Schermafbeelding 2026-04-03 152758" src="https://github.com/user-attachments/assets/c6095f9d-7c7e-4251-989e-2a08f7d1ee8a" />
 
 # GDD
-Design Doc | Bits & Bots
+# Design Doc | Bits &amp; Bots
 
+# Content
 
-Content
+1. Introduction
+    - Scope
+    - Elevator Pitch
+2. Game Overview
+    - Concept
+    - Audience
+    - Genre
+    - Setting
+    - Game Structure
+    - Player
+    - Game flow
+    - Look &amp; Feel
+        - Look
+        - Feel
+3. Gameplay Overview
+    - Objectives
+    - Progression
+        - Parts
+        - Opponents
+    - Difficulty
+4. Mechanics
+    - Money
+    - Buildmode
+        - Match 3
+        - Parts
+            - Weapon
+            - Body
+            - CPU
+            - Movement Module
+            - Head
+        - Part Breaking
+    - Rank
+    - Combatmode
+        - Destruction Bar
+            - Dealing Damage
+            - Blocking
+            - Chip
+            - Movement
+            - Special
+        - Action blocks
+            - Attack
+            - Guard
+            - Cooling
+            - Movement
+            - Skill
+        - Special Blocks
+            - Scrap
+            - Bombs
+            - Panzer
+            - Reroll
+            - Chaos
+        - Opponents
+        - Perfect Clear
+    - Customization
+5. Graphics
+6. Audio
+7. Narative
+8. Characters
+9. Game World
 
-Introduction
-Scope
-Elevator Pitch
-Game Overview
-Concept
-Audience
-Genre
-Setting
-Game Structure
-Player
-Game flow
-Look & Feel
-Look
-Feel
-Gameplay Overview
-Objectives
-Progression
-Parts
-Opponents
-Difficulty
-Mechanics
-Money
-Buildmode
-Match 3
-Parts
-Weapon
-Body
-CPU
-Movement Module
-Head
-Part Breaking
-Rank
-Combatmode
-Destruction Bar
-Dealing Damage
-Blocking
-Chip
-Movement
-Special
-Action blocks
-Attack
-Guard
-Cooling
-Movement
-Skill
-Special Blocks
-Scrap
-Bombs
-Panzer
-Reroll
-Chaos
-Opponents
-Perfect Clear
-Customization
-Graphics
-Audio
-Narative
-Characters
-Game World
+# 1 Introduction
 
-1 Introduction
-1.1 Scope
-This document is meant for both the developers/ artists and the client to get clear scope and oversight of the games direction.
+## 1\.1 Scope
 
-1.2 Elevator Pitch
-"Game Name" is a Match -3-Meets-Robotwars game; you match 3 to counterattack your opposing warriors and upgrade your robot afterwards. Defeat all the robot warriors in the league to become the robo-champion!
+This document is meant for both the developers&#x2F; artists and the client to get clear scope and oversight of the games direction\.
 
+## 1\.2 Elevator Pitch
 
-2 Game Overview
-2.1 Concept
-The objective of the game is to progress as high as you can with increasing difficulty in match 3. Each time you defeat an opponent you gain money and status. In buildmode you upgrade and repair your robot for the next battle. The final goal here rank as high as possible by defeating opponents.
+&quot;Game Name&quot; is a Match \-3\-Meets\-Robotwars game; you match 3 to counterattack your opposing warriors and upgrade your robot afterwards\. Defeat all the robot warriors in the league to become the robo\-champion\!
 
-2.2 Audience
-The audience of the game are middle-age/young adults who like to relax and grind after work or play for fun. It's a match 3 game so it requires strategic thinking. 
+# 2 Game Overview
 
-2.3 Genre
-Bits & Bots is mainly a match 3 game, with some management sim elements. The game is also inspired by things like robotwars.
+## 2\.1 Concept
 
-2.4 Setting
-The world is unhabital so the people were forced to live above the clouds. It has soft dystopian setting. With people struggling to stay a foot in the cloud city's build by robots, there's a lot of organized criminality. With the organized criminal groups and a lot people interested in robot's, the illegal robot fight industry got really big. So big that it's the biggest event in the cloud city's to date. 
+The objective of the game is to progress as high as you can with increasing difficulty in match 3\. Each time you defeat an opponent you gain money and status\. In buildmode you upgrade and repair your robot for the next battle\. The final goal here rank as high as possible by defeating opponents\.
 
-2.5 Game Structure
-?The game scales up infinitely by ranking up and scaling opponents based on the players rank and slightly on their used parts. You can see this as gaining status and fame in the world of battling robots.
+## 2\.2 Audience
 
-2.6 Player
-MC's dream is to become the best robot mechanic. He wants to prove this by participating in a robot fighting tournament; by creating and upgrading new robots every time, he improves his skills and climbs the leaderboard to become number 1. He does this by defeating increasingly stronger opponents.
+The audience of the game are middle\-age&#x2F;young adults who like to relax and grind after work or play for fun\. It&#39;s a match 3 game so it requires strategic thinking\. 
 
-2.7 Game Flow
-?In build mode, you fish for new parts by playing the match 3 and use money to repair or upgrade your parts.
+## 2\.3 Genre
 
-After this you go to the level select. Here you pick your next opponent each influencing your rank in a different way.
+Bits &amp; Bots is mainly a match 3 game, with some management sim elements\. The game is also inspired by things like robotwars\.
 
-In battle mode, you play match 3.
+## 2\.4 Setting
 
-2.8 Look & Feel
-Look
+The world is unhabital so the people were forced to live above the clouds\. It has soft dystopian setting\. With people struggling to stay a foot in the cloud city&#39;s build by robots, there&#39;s a lot of organized criminality\. With the organized criminal groups and a lot people interested in robot&#39;s, the illegal robot fight industry got really big\. So big that it&#39;s the biggest event in the cloud city&#39;s to date\. 
+
+## 2\.5 Game Structure
+
+?The game scales up infinitely by ranking up and scaling opponents based on the players rank and slightly on their used parts\. You can see this as gaining status and fame in the world of battling robots\.
+
+## 2\.6 Player
+
+MC&#39;s dream is to become the best robot mechanic\. He wants to prove this by participating in a robot fighting tournament; by creating and upgrading new robots every time, he improves his skills and climbs the leaderboard to become number 1\. He does this by defeating increasingly stronger opponents\.
+
+## 2\.7 Game Flow
+
+?In build mode, you fish for new parts by playing the match 3 and use money to repair or upgrade your parts\.
+
+After this you go to the level select\. Here you pick your next opponent each influencing your rank in a different way\.
+
+In battle mode, you play match 3\.
+
+## 2\.8 Look &amp; Feel
+
+### Look
+
 LOOK INFO HERE
-Feel
-Game should feel snappy in everything gameplay related. As soon as you have your input down, the game reacts. UI instead should still feel quick, but activate on input up to give the player some control of their decisions. Pacing between screens should feel snappy and quick (fast loading times). Everything should also feel mechanical with their smoothing and feel.
 
+### Feel
 
-3 Gameplay Overview
-3.1 Objectives
-Your objective is to be the robot champion. Your secondary objective to be able to achieve your first objective is upgrading your robot. In combatmode, your objective is to beat your opponent by filling the bar with your color.
+Game should feel snappy in everything gameplay related\. As soon as you have your input down, the game reacts\. UI instead should still feel quick, but activate on input up to give the player some control of their decisions\. Pacing between screens should feel snappy and quick \(fast loading times\)\. Everything should also feel mechanical with their smoothing and feel\.
 
-3.2 Progression
-Parts
-Parts are the main way to buff up the player in their progression. These parts are acquired in build mode after a playing match 3 and using resources to purchase them. After fighting enemies and not maintaining your parts well enough they can start to break and become less effective.
+# 3 Gameplay Overview
 
-Opponents
-The game has an infinite scaling system on enemies using a status bar that shows your rank. Everytime you win you level up, and everytime you lose you level down. The higher level you are the stronger opponents you face.
+## 3\.1 Objectives
 
-3.3 Difficulty
-Difficulty affects the opponents their attack speed and how quickly they can drain you. Overall this may also affect the parts you can find during buildmode. Overall game difficulty scales up infinitely the higher your rank is.
+Your objective is to be the robot champion\. Your secondary objective to be able to achieve your first objective is upgrading your robot\. In combatmode, your objective is to beat your opponent by filling the bar with your color\.
 
+## 3\.2 Progression
 
-4 Mechanics
-4.1 Money
-Money is the main way to get new parts and repair them. This is earned from combat but also finding new parts.
+### Parts
 
-4.2 Buildmode
-Buildmode is the main progression of the player to get stronger. Buildmode allows you new parts or repair your previous ones.
+Parts are the main way to buff up the player in their progression\. These parts are acquired in build mode after a playing match 3 and using resources to purchase them\. After fighting enemies and not maintaining your parts well enough they can start to break and become less effective\.
 
-Match 3
-Match 3 is the way to find new parts. These new parts (when you find them) can then be purchased with your money. Each type of block in the grid during match 3 in buildmode decides what type of part you will find. Found parts their value and rarity are scaled on your rank (see 4.3).
+### Opponents
 
-Parts
-Parts dictate the players their power in combat. Each part does damage but is recontextualized. There are a couple types of parts, each with their own role:
-Head
-Intimidation animation (think like scaryface animation in Pokemon)
-Weapon (arms)
-Punch
-Body
-Body bump
-CPU
-Hacking
-Movement module (think of legs or tank threads)
-Kick
+The game has an infinite scaling system on enemies using a status bar that shows your rank\. Everytime you win you level up, and everytime you lose you level down\. The higher level you are the stronger opponents you face\.
 
-Each part type has a default version that the player comes equipped with at the start of the game.
+## 3\.3 Difficulty
 
-Part Breaking
-After a battle, each part takes -1 health. It is important to note every part has their own amount of health to make lower tier parts still viable in the long game. When a part reaches 0 it breaks, and it becomes weaker using a modifier.
+Difficulty affects the opponents their attack speed and how quickly they can drain you\. Overall this may also affect the parts you can find during buildmode\. Overall game difficulty scales up infinitely the higher your rank is\.
 
-4.3 Rank
-This game has an infinite scaling system that scales opponents based on your rank bar that levels up when you win a match and goes down when you lose. To keep matches fair, enemies are somewhat scaled based on your gear, to avoid getting the best parts and having no appropriate challenge, think of rank + gear level * rank scale. This needs a fair amount of balancing.
+# 4 Mechanics
 
-Opponents are the same for everyone since randomizing them is based on a constant seed to avoid the game being totally random so it is still feeling balanced. Scaling these enemies works like having several default profiles using the tick system (see 4.4/"opponents") but scaling these up with sometimes shorter tick times.
+## 4\.1 Money
 
-4.4 Combatmode
-In combatmode you fight your opponent. There are several mechanics that are important here to know how to win. In Combatmode the player fights by playing on the match 3 grid.
+Money is the main way to get new parts and repair them\. This is earned from combat but also finding new parts\.
 
-Battle Bar
-The battle bar is the main mechanic of battle mode. This encompasses the overall lose and win condition. When fully taken by your opponent you lose, but when it is filled by your color; you win.
+## 4\.2 Buildmode
 
-Action Blocks
-These types of blocks are the players source of damage. When matched on the match 3 grid you play their type of attack using the noted part. Please see 4.4/"Destruction Bar" and 4.2/"Parts" to for more information on how the bar exactly works and what parts exactly do. These blocks can always be moved and matched with others of the same type. The more blocks match the more the damage is scaled.
+Buildmode is the main progression of the player to get stronger\. Buildmode allows you new parts or repair your previous ones\.
 
-Attack Blocks
-Uses weapon part
-Guard Blocks
-Uses body part
-Chip Blocks
-Uses CPU part
-Movement Blocks
-Uses movement module part
-Skill Blocks
- Uses head part
+### Match 3
 
-Special Blocks
-Blocks that do special effects when adjacent to matched blocks. These cannot be moved by themselves. Each of these types has their own spawnrate value.
+Match 3 is the way to find new parts\. These new parts \(when you find them\) can then be purchased with your money\. Each type of block in the grid during match 3 in buildmode decides what type of part you will find\. Found parts their value and rarity are scaled on your rank \(see 4\.3\)\.
 
-Scrap
-Gives the player money.  see 4.1
-75% chance spawnrate
-Bombs
-Destroy blocks (any type of block) in a 3*3 radius
-These can also activate other bombs
-30% chance spawnrate
-Panzer
-These blocks are mostly just a way to limit a player their options
-50% chance spawnrate. Can only spawns when a bomb spawns near
-Reroll
-Rerolls blocks in their row. Always goes horizontal
-30% chance spawnrate
-Chaos
-Spawns with a specific color. When matched with a matching pair (match 3) it removes every block of the same color in the grid
-10% chance spawnrate
+### Parts
 
-Opponents
-Opponents are the enemies you will challenge in this game. Even though the opponents are all acting like timers in a way, they do have patterns to understand. The way this works is the tick system. Every tick has a set amount of time till the next tick and after reaching the final tick, repeats the cycle. Example (each number is X seconds wait time):
+Parts dictate the players their power in combat\. Each part does damage but is recontextualized\. There are a couple types of parts, each with their own role:
+
+- Head
+    - Intimidation animation \(think like scaryface animation in Pokemon\)
+- Weapon \(arms\)
+    - Punch
+- Body
+    - Body bump
+- CPU
+    - Hacking
+- Movement module \(think of legs or tank threads\)
+    - Kick
+
+Each part type has a default version that the player comes equipped with at the start of the game\.
+
+### Part Breaking
+
+After a battle, each part takes \-1 health\. It is important to note every part has their own amount of health to make lower tier parts still viable in the long game\. When a part reaches 0 it breaks, and it becomes weaker using a modifier\.
+
+## 4\.3 Rank
+
+This game has an infinite scaling system that scales opponents based on your rank bar that levels up when you win a match and goes down when you lose\. To keep matches fair, enemies are somewhat scaled based on your gear, to avoid getting the best parts and having no appropriate challenge, think of rank \+ gear level \* rank scale\. This needs a fair amount of balancing\.
+
+Opponents are the same for everyone since randomizing them is based on a constant seed to avoid the game being totally random so it is still feeling balanced\. Scaling these enemies works like having several default profiles using the tick system \(see 4\.4&#x2F;&quot;opponents&quot;\) but scaling these up with sometimes shorter tick times\.
+
+## 4\.4 Combatmode
+
+In combatmode you fight your opponent\. There are several mechanics that are important here to know how to win\. In Combatmode the player fights by playing on the match 3 grid\.
+
+### Battle Bar
+
+The battle bar is the main mechanic of battle mode\. This encompasses the overall lose and win condition\. When fully taken by your opponent you lose, but when it is filled by your color; you win\.
+
+### Action Blocks
+
+These types of blocks are the players source of damage\. When matched on the match 3 grid you play their type of attack using the noted part\. Please see 4\.4&#x2F;&quot;Destruction Bar&quot; and 4\.2&#x2F;&quot;Parts&quot; to for more information on how the bar exactly works and what parts exactly do\. These blocks can always be moved and matched with others of the same type\. The more blocks match the more the damage is scaled\.
+
+- Attack Blocks
+    - Uses weapon part
+- Guard Blocks
+    - Uses body part
+- Chip Blocks
+    - Uses CPU part
+- Movement Blocks
+    - Uses movement module part
+- Skill Blocks
+    -  Uses head part
+
+### Special Blocks
+
+Blocks that do special effects when adjacent to matched blocks\. These cannot be moved by themselves\. Each of these types has their own spawnrate value\.
+
+- Scrap
+    - Gives the player money\.  see 4\.1
+    - 75% chance spawnrate
+- Bombs
+    - Destroy blocks \(any type of block\) in a 3\*3 radius
+    - These can also activate other bombs
+    - 30% chance spawnrate
+- Panzer
+    - These blocks are mostly just a way to limit a player their options
+    - 50% chance spawnrate\. Can only spawns when a bomb spawns near
+- Reroll
+    - Rerolls blocks in their row\. Always goes horizontal
+    - 30% chance spawnrate
+- Chaos
+    - Spawns with a specific color\. When matched with a matching pair \(match 3\) it removes every block of the same color in the grid
+    - 10% chance spawnrate
+
+### Opponents
+
+Opponents are the enemies you will challenge in this game\. Even though the opponents are all acting like timers in a way, they do have patterns to understand\. The way this works is the tick system\. Every tick has a set amount of time till the next tick and after reaching the final tick, repeats the cycle\. Example \(each number is X seconds wait time\):
 
 A slow and easy enemy would do:
-5 > 5 > 8 > Repeat
+
+- 5 &gt; 5 &gt; 8 &gt; Repeat
 
 A faster and more challenging opponent would do:
-2 > 5 > 1 > 1 > 0.25 > Repeat
 
-Some enemies will also have randomized tick times, to make them feel a bit more chaotic and throw players off their rhythm. This should be limited in production however to keep the game still predictable enough and not super RNG reliant.
+- 2 &gt; 5 &gt; 1 &gt; 1 &gt; 0\.25 &gt; Repeat
 
-Each tick also has a set amount of damage it projects onto the destruction bar, see 4.4/"Destruction Bar" for more information. The tick system allows the player to sort of strategize some blocks more then others in combat and also removes the player to always stress and get completely overwhelmed.
+Some enemies will also have randomized tick times, to make them feel a bit more chaotic and throw players off their rhythm\. This should be limited in production however to keep the game still predictable enough and not super RNG reliant\.
 
-Perfect Clear
-Getting a full grid clear does damage calculated using every part together.
+Each tick also has a set amount of damage it projects onto the destruction bar, see 4\.4&#x2F;&quot;Destruction Bar&quot; for more information\. The tick system allows the player to sort of strategize some blocks more then others in combat and also removes the player to always stress and get completely overwhelmed\.
 
+### Perfect Clear
 
-4.5 Customisation
-In the garage, you can click on a part and using the left/right arrows on their respective side of the screen to switch to the previous/next skin in any given list of skins for that part. If a skin is not yet unlocked a button will show up to buy it with a set amount of money (see 4.1).
+Getting a full grid clear does damage calculated using every part together\.
+
+## 4\.5 Customization
+
+In the garage, you can click on a part and using the left&#x2F;right arrows on their respective side of the screen to switch to the previous&#x2F;next skin in any given list of skins for that part\. If a skin is not yet unlocked a button will show up to buy it with a set amount of money \(see 4\.1\)\.
+
