@@ -9,7 +9,7 @@
 
 ## 
 ## Engine
-* Unity version 6000.3.7f1
+* Unity version 2023.2.22f1
 
 ## IDE
 * Visual studio code
