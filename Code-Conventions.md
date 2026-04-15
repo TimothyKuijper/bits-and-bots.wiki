@@ -1,4 +1,4 @@
-# Code Conventions
+<sup>(code conventies zijn van een oud project)</sup>
 
 ## How do you choose a name?
 
@@ -66,7 +66,7 @@
 Use `var` when the type is clear from the right-hand side.
 
 ```csharp
-var name = "OperationStarfall";
+var name = "𝓙𝓸𝓬𝓱𝓮𝓶";
 var strength = 255;
 ```
 
