@@ -1,18 +1,26 @@
 # Sprint 1
 ## Week 1: 18/3 - 20/3
-<img width="1803" height="1145" alt="Schermafbeelding 2026-04-03 152008" src="https://github.com/user-attachments/assets/27f86bf8-f96b-48d3-811a-cdea2486d1fd" />
+<img width="2490" height="800" alt="image" src="https://github.com/user-attachments/assets/a8073b79-c76b-4eca-97af-151bf4e51fec" />
+
 
 ## Week 2: 23/3 - 27/3
-<img width="1008" height="1063" alt="Schermafbeelding 2026-04-03 152330" src="https://github.com/user-attachments/assets/06a72a6b-f3a8-473d-a7ac-ca795cf3bd80" />
+<img width="1582" height="1300" alt="image" src="https://github.com/user-attachments/assets/64f63fc5-a333-450a-8b05-4a721e765c8d" />
+
 
 ## Week 3: 30/3 - 3/4
-<img width="1137" height="1159" alt="Schermafbeelding 2026-04-03 152503" src="https://github.com/user-attachments/assets/005997f7-2c96-4657-88f3-88c559af147c" />
+<img width="1582" height="1300" alt="image" src="https://github.com/user-attachments/assets/3e310c92-76c1-48cf-90f0-8cc6f95012c2" />
+
 
 ## Week 4: 6/4 - 10/4 
-<img width="968" height="1032" alt="image" src="https://github.com/user-attachments/assets/ea519e7a-366e-4c68-b8dd-3ae63ca2ba4d" />
+<img width="1580" height="1300" alt="image" src="https://github.com/user-attachments/assets/dbfb086a-b1e9-4f08-b5cc-d9a8da971b9b" />
 
 # Sprint 2
 
+## Week 5: 13/4 - 17/4 
+<img width="1572" height="1300" alt="image" src="https://github.com/user-attachments/assets/f7801b44-b50f-45eb-96f4-ddb09fcec44c" />
+
+
+----------
 
 # Retrospectief
 
