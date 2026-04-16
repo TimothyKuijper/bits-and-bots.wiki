@@ -1,12 +1,12 @@
 ## Inhoudsopgave
 
-1.  Research and Reference Gathering
-2.  Tone and Atmosphere
-3.  Tools and Software
-4.  Models Characters
-5.  Models Environment
-6.  UI / Interactive UI
-7.  Overall Color Palette
+1.  [Research and Reference Gathering](https://github.com/TimothyKuijper/bits-and-bots/wiki/Style-Guide#1-research-and-reference-gathering)
+2.  [Tone and Atmosphere](https://github.com/TimothyKuijper/bits-and-bots/wiki/Style-Guide#2-tone-and-atmosphere)
+3.  [Tools and Software](https://github.com/TimothyKuijper/bits-and-bots/wiki/Style-Guide#3-tools-and-software)
+4.  [Models Characters](https://github.com/TimothyKuijper/bits-and-bots/wiki/Style-Guide#4-models-characters)
+5.  [Models Environment](https://github.com/TimothyKuijper/bits-and-bots/wiki/Style-Guide#5-models-environment)
+6.  [UI / Interactive UI](https://github.com/TimothyKuijper/bits-and-bots/wiki/Style-Guide#6-ui--interactive-ui)
+7.  [Overall Color Palette](https://github.com/TimothyKuijper/bits-and-bots/wiki/Style-Guide#7-overall-color-palette)
 
 # 1 Research and Reference Gathering
 
