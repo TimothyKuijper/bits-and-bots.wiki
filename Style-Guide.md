@@ -5,7 +5,7 @@
 3.  Tools and Software
 4.  Models Characters
 5.  Models Environment
-6.  UI & Interactive UI
+6.  UI / Interactive UI
 7.  Overall Color Palette
 
 # 1 Research and Reference Gathering
@@ -141,7 +141,7 @@ Dit helpt spelers om verschillende locaties visueel te herkennen\.
 
 Referenties worden gebruikt voor arena layouts, garages en stylized game omgevingen\.
 
-# 6 UI & Interactive UI
+# 6 UI / Interactive UI
 
 De UI volgt dezelfde stylized stijl als de rest van de game\.
 
