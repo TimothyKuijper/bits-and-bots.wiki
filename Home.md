@@ -12,3 +12,23 @@ Hier vind je de links naar de volgende producten:
 * [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp)
 * [Test Footage](https://github.com/TimothyKuijper/bits-and-bots/wiki/Testfootage)
 
+### Werkprocessen (Moeten we kunnen afvinken voor einde 3de sprint)
+- Product Backlog
+- Userstories en taken
+- Sprint Backlog
+- Functioneel ontwerp
+- Visual Sheet (per mechanic)
+- Technisch ontwerp
+- Versiebeheer Conventies
+- Code Conventies
+- Complete codebase
+- Product Build/Demo
+- (User)Testfootage
+- Voltooide "Optimalisatie" Userstories
+- Pipeline afspraken
+- Notulen Sprint Refinement
+- Notulen Sprintplanning
+- Notulen Daily SCRUM
+- Notulen Sprint Review
+- Notulen Sprint Retrospective
+- Voltooide Userstory over oplevering van het product
