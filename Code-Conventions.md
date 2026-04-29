@@ -44,15 +44,6 @@
 
 ---
 
-### Namespaces
-
-| Code                     | Convention                                                            |
-| ------------------------ | --------------------------------------------------------------------- |
-| `namespace StateMachine` | Namespace names are always in English and start with a capital letter |
-| `namespace StateMachine` | Multiple-word namespaces use **PascalCase**                           |
-
----
-
 ### Base Classes
 
 | Code                  | Convention                                                                      |
@@ -122,7 +113,7 @@ for (int i = 0; i < l; i++)
 
 ### Ternary Operator
 
-Use a ternary operator to write an `if/else` on one line.
+Use a ternary operator to write an `if/else` on one line if there is no extra logic
 
 **Bad example:**
 
@@ -317,60 +308,21 @@ shootingTower.Shoot();
 ### Everything Is Private by Default
 
 * Variables are **always private**
-* Use getters/setters for access
 * Methods are private unless explicitly needed
 
 This creates a clean API and prevents unwanted access.
 
 ---
 
-### Single Responsibility Principle (SRP)
-
-Each class has **one responsibility**.
-
-**Bad example:**
-
-* `Player.cs`: movement, shooting, input
-
-**Good example:**
-
-* `PlayerMovement.cs`: movement
-* `KeyboardInput.cs`: input handling
-
----
-
-### Code Intent
-
-Your code’s intent should be clear immediately.
-
-**Bad example:**
-You must read everything to understand what it does.
-
-**Good example:**
-Logic is split into clearly named methods that explain intent.
-
-```csharp
-public void Update()
-{
-    if (EnemiesLeft())
-    {
-        UpdateEnemies();
-    }
-}
-```
-
-Clear, readable, expressive code.
-
----
-
 ### Best Practice: Configurability
 
-Make values configurable through the Unity Editor:
+Make values configurable through the Unity Editor, for example:
 
 * Speeds
 * Strengths
 * Strings
 * Tags
+* UnityEvents
 
 This makes code flexible and reusable.
 
@@ -397,3 +349,5 @@ else if (newItem == "map")
 ```
 
 This must be changed every time a new type is added.
+
+This should not ALWAYS be used, if you know for sure the code will not change throughout the project, it is ok to skip the overhead of keeping track of collections and hard-coding solutions if there aren't too many statements.
