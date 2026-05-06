@@ -40,9 +40,9 @@ public void Add(EntityType type, float amount)
     _barFillAmount = Mathf.Clamp(_barFillAmount, 0, 100);
 }
 ```
-
-
-
+<br>
+<br>
+<br>
 # Match 3
 
 Dit systeem is ontwikkeld met het doel om een werkende match-3 mechanic te bouwen waarbij spelers objecten kunnen swipen en matches van 3 of meer kunnen maken.
