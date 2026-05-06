@@ -40,3 +40,285 @@ public void Add(EntityType type, float amount)
     _barFillAmount = Mathf.Clamp(_barFillAmount, 0, 100);
 }
 ```
+
+## Grid System
+# Match & Combine - Documentatie
+
+## Inleiding
+
+Dit systeem is ontwikkeld als onderdeel van de opdracht **Match & Combine**. Het doel van het project is om een werkende match-3 mechanic te bouwen waarbij spelers objecten kunnen swipen en matches van 3 of meer kunnen maken.
+
+De code is geschreven in **Unity (C#)** en bestaat uit drie hoofdcomponenten:
+
+* Grid generatie (`GridData`)
+* Input & swapping (`IconSwitcher`)
+* Refill systeem (`RefillGrid`)
+
+---
+
+# Overzicht van het systeem
+
+Het systeem werkt volgens deze flow:
+
+1. Grid wordt gegenereerd met random icons
+2. Speler swipet een icon
+3. Het systeem bepaalt de swipe richting
+4. Twee icons worden gewisseld
+5. Match controle wordt uitgevoerd
+6. Bij een geldige match:
+
+   * Icons worden verwijderd
+   * Event wordt aangeroepen
+   * Grid wordt opnieuw gevuld
+
+---
+
+# Datastructuren
+
+## Icon Struct
+
+De `Icon` struct bevat alle runtime data van een grid element.
+
+```csharp
+public struct Icon
+{
+    public IconData data;
+    public Vector2 pos;
+    public GameObject GO;
+}
+```
+
+### Verantwoordelijkheden
+
+* Opslaan van icon type
+* Opslaan van grid positie
+* Referentie naar het GameObject
+
+---
+
+## IconData Class
+
+```csharp
+[System.Serializable]
+public class IconData
+{
+    public string id;
+    public GameObject prefab;
+}
+```
+
+### Verantwoordelijkheden
+
+* Bevat prefab data
+* Bevat unieke identifier
+
+---
+
+# Grid Systeem (`GridData`)
+
+## Verantwoordelijkheid
+
+De `GridData` class beheert:
+
+* Het grid
+* Het spawnen van icons
+* Het positioneren van icons
+* Het opnieuw vullen van lege plekken
+
+---
+
+## BuildGrid()
+
+De functie `BuildGrid()` vult alle lege plekken in de grid.
+
+```csharp
+for (int y = 0; y < height; y++)
+{
+    for (int x = 0; x < width; x++)
+    {
+        var randomData = icons[Random.Range(0, icons.Count)];
+        grid[x, y] = new Icon();
+        grid[x, y].data = randomData;
+        grid[x, y].pos = new Vector2(x, y);
+    }
+}
+```
+
+### Werking
+
+1. Loopt door alle grid posities
+2. Kiest random icon data
+3. Maakt een nieuw icon object
+4. Positioneert het icon
+5. Spawned prefab in de scene
+
+---
+
+# Input & Swapping (`IconSwitcher`)
+
+## Verantwoordelijkheid
+
+Deze class beheert:
+
+* Input detectie
+* Swipe richtingen
+* Swapping van icons
+* Match detectie
+
+---
+
+## Swipe Detectie
+
+```csharp
+private void CheckSwapDirection()
+{
+    var delta = Input.mousePosition - initPos;
+
+    if (Mathf.Abs(delta.x) > Mathf.Abs(delta.y))
+    {
+        if (delta.x > 0)
+        {
+            direction = Directions.Right;
+        }
+        else
+        {
+            direction = Directions.Left;
+        }
+    }
+}
+```
+
+### Werking
+
+* Vergelijkt horizontale en verticale beweging
+* Grootste verschil bepaalt swipe richting
+
+---
+
+# Match Detectie
+
+## Breadth First Search (BFS)
+
+Het systeem gebruikt een BFS algoritme om matches te vinden.
+
+```csharp
+while (toCheck.Count > 0)
+{
+    var temp = toCheck.Dequeue();
+    var neighbours = CheckNeighbours((int)temp.pos.x, (int)temp.pos.y);
+
+    foreach (var neighbour in neighbours)
+    {
+        if (neighbour.data == targetData)
+        {
+            match.Add(neighbour);
+            toCheck.Enqueue(neighbour);
+        }
+    }
+}
+```
+
+### Waarom BFS?
+
+Voordelen:
+
+* Ondersteunt complexe vormen
+* Flexibel systeem
+* Goed uitbreidbaar
+* Geen harde lineaire checks nodig
+
+---
+
+# Refill Systeem (`RefillGrid`)
+
+## Verantwoordelijkheid
+
+Het refill systeem:
+
+* Detecteert lege plekken
+* Laat icons naar beneden vallen
+* Vult lege plekken opnieuw op
+
+---
+
+## Refill Logica
+
+```csharp
+while (populated.Count != 0)
+{
+    var icon = populated.Dequeue();
+    icon.pos = new Vector2(x, itteration);
+    gridData.grid[x, itteration] = icon;
+    itteration++;
+}
+```
+
+### Werking
+
+1. Verzamelt bestaande icons
+2. Leegt de kolom
+3. Plaatst icons opnieuw onderaan
+4. Nieuwe icons worden gespawned
+
+---
+
+# Events
+
+Het systeem gebruikt Unity Events.
+
+```csharp
+public static UnityEvent<int> onMatchMade = new();
+```
+
+## Voordelen
+
+* Losse koppeling tussen systemen
+* Makkelijk uitbreidbaar
+* Andere systemen kunnen luisteren naar matches
+
+---
+
+# Animaties
+
+Voor animaties wordt de **Yautl Tween Library** gebruikt.
+
+```csharp
+transform.MoveTo(targetPosition, 1, EaseType.InCubic);
+```
+
+## Doelen
+
+* Visuele feedback
+* Soepele gameplay
+* Meer polish
+
+---
+
+# Beperkingen
+
+## Huidige beperkingen
+
+* Bounds checks gebruiken try/catch
+* Geen initial match preventie
+* Geen object pooling
+* Mogelijke race conditions met tweens
+
+---
+
+# Verbeterpunten
+
+## Mogelijke uitbreidingen
+
+* Object pooling
+* State machine
+* Combo systeem
+* Speciale tiles
+* Score systeem
+* MVC architectuur
+
+---
+
+# Conclusie
+
+Het systeem vormt een solide basis voor een match-3 game mechanic en voldoet aan de functionele eisen van de opdracht.
+
