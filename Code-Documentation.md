@@ -43,11 +43,9 @@ public void Add(EntityType type, float amount)
 
 ## Match 3
 
-# Inleiding
+Dit systeem is ontwikkeld met het doel om een werkende match-3 mechanic te bouwen waarbij spelers objecten kunnen swipen en matches van 3 of meer kunnen maken.
 
-Dit systeem is ontwikkeld als onderdeel van de opdracht **Match & Combine**. Het doel van het project is om een werkende match-3 mechanic te bouwen waarbij spelers objecten kunnen swipen en matches van 3 of meer kunnen maken.
-
-De code is geschreven in **Unity (C#)** en bestaat uit drie hoofdcomponenten:
+De code bestaat uit drie hoofdcomponenten:
 
 * Grid generatie (`GridData`)
 * Input & swapping (`IconSwitcher`)
