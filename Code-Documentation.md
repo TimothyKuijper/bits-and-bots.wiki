@@ -41,10 +41,9 @@ public void Add(EntityType type, float amount)
 }
 ```
 
-## Grid System
-# Match & Combine - Documentatie
+## Match 3
 
-## Inleiding
+# Inleiding
 
 Dit systeem is ontwikkeld als onderdeel van de opdracht **Match & Combine**. Het doel van het project is om een werkende match-3 mechanic te bouwen waarbij spelers objecten kunnen swipen en matches van 3 of meer kunnen maken.
 
