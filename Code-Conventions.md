@@ -1,46 +1,42 @@
-<sup>(code conventies zijn van een oud project)</sup>
-
-## How do you choose a name?
+## Hoe kies je een naam?
 
 ### Classes
 
-| Code                     | Convention                                                           |
-| ------------------------ | -------------------------------------------------------------------- |
-| `public class Enemy`     | Class names are always in English and start with a capital letter    |
-| `public class EnemyShip` | If a class name consists of multiple words, use **PascalCase**       |
-| `public class EnemyShip` | A class is always an **object** (e.g. Weapon, Table, TargetFollower) |
+| Code                     | Conventie                                                                |
+| ------------------------ | ------------------------------------------------------------------------ |
+| `public class Enemy`     | Class namen zijn altijd in het Engels en beginnen met een hoofdletter    |
+| `public class EnemyShip` | Als een class bestaat uit meerdere woorden, gebruik **PascalCase**       |
+| `public class EnemyShip` | Een class is altijd een **object** (zoals Weapon, Table, TargetFollower) |
 
 ---
 
-### Variables
+### Variabelen
 
-| Code                                           | Convention                                                                                       |
-| ---------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| `private int _speed`                           | Variable names are always in English and start with an underscore followed by a lowercase letter |
-| `private int _scrollSpeed`                     | If a variable name has multiple words, use **camelCase**                                         |
-| `[SerializeField] private int scrollSpeed`     | Private serialized fields do **not** use an underscore                                           |
-| `public const string HowToPlay = "howToPlay";` | Constants use **PascalCase** and start with a capital letter                                     |
-| `public int Speed { get; } = 5;`               | Properties (getters/setters) start with a capital letter                                         |
+| Code | Conventie |
+| --- | --- |
+| `private int _speed`                           | private variabelen gebruiken **_camelCase** |
+| `private int _scrollSpeed`                     | Ook als een private variabel uit meerdere woorden bestaat, gebruik ook **_camelCase**            |
+| `[SerializeField] private int scrollSpeed`     | private serialized variabelen gebruiken **camelCase**   |
+| `public const string HowToPlay = "howToPlay";` | const variabelen gebruiken altijd **PascalCase**, zelfs als ze private zijn       |
+| `public int Speed { get; } = 5;`               | properties (variabelen met getters/setters) gebruiken ook **PascalCase**  |
 
 ---
 
-### Functions / Methods
+### Functies / Methods
 
-| Code         | Convention                                                                 |
-| ------------ | -------------------------------------------------------------------------- |
-| `Run();`     | Method names are always in English and start with a capital letter (in C#) |
-| `RunFast();` | Multiple-word method names use **PascalCase**                              |
-| `Shoot();`   | Method names are **verbs**: Shoot, Drive, Walk, Run, FollowTarget, etc.    |
+| Code             | Conventie                                                                 |
+| ---------------- | -------------------------------------------------------------------------- |
+| `Run();`         | Method namen zijn altijd in het Engels en gebruiken **PascalCase** |
+| `QuickDraw();`   | Method namen zijn **werkwoorden**: Shoot, Drive, Walk, Run, FollowTarget, etc.    |
 
 ---
 
 ### Enums
 
-| Code                     | Convention                                                                                       |
+| Code                     | Conventie                                                                                       |
 | ------------------------ | ------------------------------------------------------------------------------------------------ |
-| `public enum BlendTypes` | Enum names are always in English and start with a capital letter                                 |
-| `public enum BlendTypes` | Multiple-word enum names use **PascalCase**                                                      |
-| `ForceIds`               | Enum names clearly indicate they represent a collection of *types* (EnemyTypes, WeaponIds, etc.) |
+| `public enum BlendTypes` | Enum namen zijn altijd Engels en gebruiken **PascalCase**                                |
+| `ForceIds`               | Enum namen geven duidelijk aan dat ze een **collectie** van types zijn (EnemyTypes, WeaponIds, etc.) |
 
 ---
 
@@ -48,13 +44,13 @@
 
 | Code                  | Convention                                                                      |
 | --------------------- | ------------------------------------------------------------------------------- |
-| `public class Weapon` | A base class is named after the base object (weapon, bullet, state, menu, etc.) |
+| `public class Menu` | Een base class heeft altijd een generieke naam (weapon, bullet, state, menu, etc.) |
 
 ---
 
-### Use of `var`
+### `var`
 
-Use `var` when the type is clear from the right-hand side.
+Gebruik `var` als de type duidelijk is
 
 ```csharp
 var name = "𝓙𝓸𝓬𝓱𝓮𝓶";
@@ -63,9 +59,9 @@ var strength = 255;
 
 ---
 
-### One Declaration Per Line
+### Één variabel per lijn
 
-**Good example:**
+**Goed voorbeeld:**
 
 ```csharp
 var level = 5;
@@ -74,11 +70,11 @@ var size = 3;
 
 ---
 
-### Use References
+### Gebruik referenties
 
-Use local variables as references to complex object names to improve readability and reduce errors.
+Gebruik lokale variabelen als referenties om complexe object namen en onleesbare code te vermijden
 
-**Bad example:**
+**Slecht voorbeeld:**
 
 ```csharp
 int l = gameTower[i].bullet.Count;
@@ -92,7 +88,7 @@ for (int i = 0; i < l; i++)
 }
 ```
 
-**Good example:**
+**Goed voorbeeld:**
 
 ```csharp
 Bullet currentBullet;
@@ -113,9 +109,9 @@ for (int i = 0; i < l; i++)
 
 ### Ternary Operator
 
-Use a ternary operator to write an `if/else` on one line if there is no extra logic
+Gebruik de ternary operator om if/else in één lijn te schrijven
 
-**Bad example:**
+**Slecht voorbeeld:**
 
 ```csharp
 Color targetColor;
@@ -129,7 +125,7 @@ else
 }
 ```
 
-**Good example:**
+**Goed voorbeeld:**
 
 ```csharp
 var targetColor = isSelected ? Color.red : Color.white;
@@ -137,11 +133,11 @@ var targetColor = isSelected ? Color.red : Color.white;
 
 ---
 
-## Statement Structure
+## Statement Structuur
 
 ### If / Else Statements
 
-Always use braces `{}` except if making a guard clause.
+Gebruik altijd `{}` braces, behalve als je een guard clause maakt
 
 ```csharp
 if (condition)
@@ -158,9 +154,9 @@ else
 }
 ```
 
-Always try to invert if statements to create guard clauses where possible.
+Probeer altijd if statements om te draaien om guard clauses te maken
 
-Bad example:
+Slecht voorbeeld:
 ```csharp
 public void DoStuff()
 {
@@ -171,7 +167,7 @@ public void DoStuff()
 }
 ```
 
-Good example:
+Goed voorbeeld:
 ```csharp
 {
     if(!condition) return;
@@ -180,10 +176,7 @@ Good example:
 }
 ```
 
-Guard clauses make code more readable by minimizing the 'mental' load on the reader
-Guard clauses also help with minimizing indentation, which plays an important factor in code smell and readability
-
-Always exclude else statements where not needed.
+Haal altijd else statements weg als ze niet nodig zijn
 
 ```csharp
 if(a)
@@ -196,7 +189,7 @@ else
 }
 ```
 
-Instead, do this:
+In plaats daarvan, doe dit
 
 ```csharp
 if(a)
@@ -208,7 +201,7 @@ if(a)
 DoB();
 ```
 
-This is only possible if there is no more logic in the method, it would not work in this example:
+Dit is alleen mogelijk als er geen andere logica is, in dit voorbeeld zou het bijvoorbeeld niet kunnen:
 
 ```csharp
 if(a)
@@ -234,8 +227,7 @@ for (initialization; condition; update)
 }
 ```
 
-**Good practice:**
-Store collection length in a local variable.
+Hou de lengte van de lijst in een lokale variabel
 
 ```csharp
 int l = bullets.Count;
@@ -247,9 +239,9 @@ for (int i = 0; i < l; i++)
 
 ---
 
-### Break Early
+### Breaks
 
-Always use `break;` once you find what you’re looking for.
+Gebruik altijd 'break;' als je het hebt gevonden
 
 ```csharp
 int l = names.Count;
@@ -264,11 +256,11 @@ for (int i = 0; i < l; i++)
 
 ---
 
-# General Best Practices
+# Algemene Informatie
 
-### Use Prefixes
+### Gebruik Prefixes
 
-Use descriptive prefixes like `currentSpeed`, `targetEnemy`, `newBullet`.
+Gebruik beschrijvende prefixes. Bijvoorbeeld `currentSpeed`, `targetEnemy`, of `newBullet`.
 
 ```csharp
 Enemy newEnemy = Instantiate(enemyPrefab);
@@ -278,9 +270,9 @@ Enemy newEnemy = Instantiate(enemyPrefab);
 
 ### Don’t Repeat Yourself
 
-Avoid duplicate code.
+Vermijd dubbele code
 
-**Bad example:**
+**Slecht voorbeeld:**
 
 ```csharp
 if (randomNumber == 0)
@@ -295,7 +287,7 @@ else if (randomNumber == 1)
 }
 ```
 
-**Good example:**
+**Goed voorbeeld:**
 
 ```csharp
 Tower shootingTower = towers[randomNumber];
@@ -305,18 +297,16 @@ shootingTower.Shoot();
 
 ---
 
-### Everything Is Private by Default
+### Alles is standaard private
 
-* Variables are **always private**
-* Methods are private unless explicitly needed
-
-This creates a clean API and prevents unwanted access.
+* Variabelen zijn **altijd private**
+* Methods zijn private behalve als het echt nodig is
 
 ---
 
-### Best Practice: Configurability
+### Best Practice: Configureerbaarheid
 
-Make values configurable through the Unity Editor, for example:
+Maak waardes configureerbaar in de Unity Editor, bijvoorbeeld:
 
 * Speeds
 * Strengths
@@ -324,15 +314,15 @@ Make values configurable through the Unity Editor, for example:
 * Tags
 * UnityEvents
 
-This makes code flexible and reusable.
+Dit maakt code herbruikbaar en flexibel
 
 ---
 
 ### Open/Closed Principle
 
-Code should be:
+Code moet:
 
-* **Open for extension**
+* **Open zijn voor uitbereiding**
 * **Closed for modification**
 
 Use inheritance, interfaces, and dictionaries.
