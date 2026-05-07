@@ -2,7 +2,7 @@
 ## Tick Systeem
 Het tick systeem is gemaakt om vijanden aanvalpatronen te geven. Je kan hiermee een lijst van damage/delay in een ScriptableObject zetten om makkelijk patronen te maken en te geven aan de vijanden.
 
-<img width="720" height="728" alt="image" src="https://github.com/user-attachments/assets/28caf041-ad95-412b-ad7e-b172eae51d33" />
+<img width="360" height="364" alt="image" src="https://github.com/user-attachments/assets/28caf041-ad95-412b-ad7e-b172eae51d33" />
 
 Vervolgens kan je makkelijk in code deze runnen door een oneindige loop:
 ```cs
