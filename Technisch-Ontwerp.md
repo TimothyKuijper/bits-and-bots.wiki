@@ -26,7 +26,7 @@ Tijdens het ontwerpen van het menu kregen we feedback dat alles veel comfortabel
 
 ## Onderdelen Scherm
 
-Als de speler op de "Build" knop in het startscherm drukt verandert het menu naar het onderdelen scherm. Hier kan een speler hun onderdelen managen. De speler kan nieuwe onderdelen krijgen door op de "Roll" knop te drukken (als zij genoeg geld hiervoor hebben), hun geld zien en door op de middelste elementen te drukken gaan naar het manage scherm van een onderdeel.
+Als de speler op de "Build" knop in het [start scherm](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#start-scherm) drukt verandert het menu naar het onderdelen scherm. Hier kan een speler hun onderdelen managen. De speler kan nieuwe onderdelen krijgen door op de "Roll" knop te drukken (als zij genoeg geld hiervoor hebben), hun geld zien en door op de middelste elementen te drukken gaan naar het [manage scherm](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#onderdelen-management-scherm) van een onderdeel.
 
 - FOTO VAN PART SHERM HIER
 
