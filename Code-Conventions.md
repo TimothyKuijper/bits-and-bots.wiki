@@ -1,4 +1,4 @@
-## ## Hoe kies je een naam?
+## Hoe kies je een naam?
 
 ### Classes
 
