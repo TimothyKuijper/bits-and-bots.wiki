@@ -1,4 +1,4 @@
-## Hoe kies je een naam?
+## ## Hoe kies je een naam?
 
 ### Classes
 
@@ -323,11 +323,11 @@ Dit maakt code herbruikbaar en flexibel
 Code moet:
 
 * **Open zijn voor uitbereiding**
-* **Closed for modification**
+* **Gesloten voor verandering**
 
-Use inheritance, interfaces, and dictionaries.
+Gebruik inheritance, interfaces, en dictionaries.
 
-**Bad example (hardcoded behavior):**
+**Slecht voorbeeld (hardcoded gedrag):**
 
 ```csharp
 if (newItem == "weapon")
@@ -338,6 +338,4 @@ else if (newItem == "map")
 }
 ```
 
-This must be changed every time a new type is added.
-
-This should not ALWAYS be used, if you know for sure the code will not change throughout the project, it is ok to skip the overhead of keeping track of collections and hard-coding solutions if there aren't too many statements.
+Dit moet dus elke keer veranderd worden, en is niet handig
