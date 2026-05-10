@@ -386,7 +386,7 @@ Robots zijn een container van verschillende [onderdelen](https://github.com/Timo
 
 **Properties**
 
-Voor elk [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source). Een [Robot](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs) is een private property en een public setget.
+Voor elk onderdeel op basis van [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) is er een private property en een public setget.
 
 **Methods**
 | Method | Access | Return | Description |
