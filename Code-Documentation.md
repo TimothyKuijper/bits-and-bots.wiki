@@ -55,7 +55,7 @@ De code bestaat uit drie hoofdcomponenten:
 
 ---
 
-## Overzicht van het systeem
+### Overzicht van het systeem
 
 Het systeem werkt volgens deze flow:
 
@@ -87,7 +87,7 @@ public struct Icon
 }
 ```
 
-## Verantwoordelijkheden
+### Verantwoordelijkheden
 
 * Opslaan van icon type
 * Opslaan van grid positie
@@ -113,9 +113,9 @@ public class IconData
 
 ---
 
-# Grid Systeem (`GridData`)
+## Grid Systeem (`GridData`)
 
-## Verantwoordelijkheid
+### Verantwoordelijkheid
 
 De `GridData` class beheert:
 
@@ -126,7 +126,7 @@ De `GridData` class beheert:
 
 ---
 
-## BuildGrid()
+### BuildGrid()
 
 De functie `BuildGrid()` vult alle lege plekken in de grid.
 
@@ -143,7 +143,7 @@ for (int y = 0; y < height; y++)
 }
 ```
 
-## Werking
+### Werking
 
 1. Loopt door alle grid posities
 2. Kiest random icon data
@@ -153,9 +153,9 @@ for (int y = 0; y < height; y++)
 
 ---
 
-# Input & Swapping (`IconSwitcher`)
+## Input & Swapping (`IconSwitcher`)
 
-## Verantwoordelijkheid
+### Verantwoordelijkheid
 
 Deze class beheert:
 
@@ -166,7 +166,7 @@ Deze class beheert:
 
 ---
 
-## Swipe Detectie
+### Swipe Detectie
 
 ```csharp
 private void CheckSwapDirection()
@@ -194,9 +194,9 @@ private void CheckSwapDirection()
 
 ---
 
-# Match Detectie
+## Match Detectie
 
-## Breadth First Search (BFS)
+### Breadth First Search (BFS)
 
 Het systeem gebruikt een BFS algoritme om matches te vinden.
 
@@ -217,7 +217,7 @@ while (toCheck.Count > 0)
 }
 ```
 
-## Waarom BFS?
+### Waarom BFS?
 
 Voordelen:
 
@@ -228,9 +228,9 @@ Voordelen:
 
 ---
 
-# Refill Systeem (`RefillGrid`)
+## Refill Systeem (`RefillGrid`)
 
-## Verantwoordelijkheid
+### Verantwoordelijkheid
 
 Het refill systeem:
 
@@ -252,7 +252,7 @@ while (populated.Count != 0)
 }
 ```
 
-## Werking
+### Werking
 
 1. Verzamelt bestaande icons
 2. Leegt de kolom
@@ -261,15 +261,13 @@ while (populated.Count != 0)
 
 ---
 
-## Events
+### Events
 
 Het systeem gebruikt Unity Events.
 
 ```csharp
 public static UnityEvent<int> onMatchMade = new();
 ```
-
-## Voordelen
 
 * Losse koppeling tussen systemen
 * Makkelijk uitbreidbaar
