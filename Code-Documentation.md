@@ -1,5 +1,4 @@
-# Features
-## Tick Systeem
+# Tick Systeem
 Het tick systeem is gemaakt om vijanden aanvalpatronen te geven. Je kan hiermee een lijst van damage/delay in een ScriptableObject zetten om makkelijk patronen te maken en te geven aan de vijanden.
 
 <img width="360" height="364" alt="image" src="https://github.com/user-attachments/assets/28caf041-ad95-412b-ad7e-b172eae51d33" />
@@ -56,7 +55,7 @@ De code bestaat uit drie hoofdcomponenten:
 
 ---
 
-# Overzicht van het systeem
+## Overzicht van het systeem
 
 Het systeem werkt volgens deze flow:
 
@@ -73,9 +72,9 @@ Het systeem werkt volgens deze flow:
 
 ---
 
-# Datastructuren
+## Datastructuren
 
-## Icon Struct
+### Icon Struct
 
 De `Icon` struct bevat alle runtime data van een grid element.
 
@@ -88,7 +87,7 @@ public struct Icon
 }
 ```
 
-### Verantwoordelijkheden
+## Verantwoordelijkheden
 
 * Opslaan van icon type
 * Opslaan van grid positie
@@ -144,7 +143,7 @@ for (int y = 0; y < height; y++)
 }
 ```
 
-### Werking
+## Werking
 
 1. Loopt door alle grid posities
 2. Kiest random icon data
@@ -218,7 +217,7 @@ while (toCheck.Count > 0)
 }
 ```
 
-### Waarom BFS?
+## Waarom BFS?
 
 Voordelen:
 
@@ -253,7 +252,7 @@ while (populated.Count != 0)
 }
 ```
 
-### Werking
+## Werking
 
 1. Verzamelt bestaande icons
 2. Leegt de kolom
@@ -262,7 +261,7 @@ while (populated.Count != 0)
 
 ---
 
-# Events
+## Events
 
 Het systeem gebruikt Unity Events.
 
@@ -278,7 +277,7 @@ public static UnityEvent<int> onMatchMade = new();
 
 ---
 
-# Animaties
+## Animaties
 
 Voor animaties wordt de **Yautl Tween Library** gebruikt.
 
