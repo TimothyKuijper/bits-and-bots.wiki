@@ -328,7 +328,7 @@ Er zijn 5 verschillende PartTypes:
 | --- | --- | --- | --- |
 | GetPartValue() | public | float | De huidige damage (value) die een onderdeel kan doen. Als het onderdeel kapot is wordt het * BreakModifier gedaan. |
 
-## Scaling
+## Scaling (PartUtility)
 
 [Onderdelen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-system) moeten geschaald kunnen worden op de speler zijn rang zodat de speler steeds sterkere onderdelen kan verkrijgen. Daarnaast moet de rarity van een onderdeel ook geschaald worden zodat sommige onderdelen duurder dan anderen zijn. Scaling word gedaan in de class [PartUtility](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartUtility.cs) via een statische methode, waardoor we van waar dan ook een een onderdeel omhoog of omlaag kunnen schalen. Deze class kan later eventueel ook gebruikt worden om meer behulpzame methodes te creëren voor het aanpassen van onderdelen.
 
@@ -396,4 +396,23 @@ Voor elk onderdeel op basis van [PartType](https://github.com/TimothyKuijper/bit
 
 ## Robot Builder
 
+De [RobotBuilder class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/RobotBuilder.cs) is gebouwd om makkelijk de hele set aan onderdelen van de speler als een robot op te slaan en laden.
+
+### Source
+
+[RobotBuilder class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/RobotBuilder.cs)
+
+**Properties**
+
+Elke [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) heeft zijn eigen private constant key string voor de savefile en een default part object.
+
+**Methods**
+| Method | Access | Return | Description |
+| --- | --- | --- | --- |
+| LoadRobot() | public | Robot | Geeft een [Robot](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs) terug bestaand uit onderdelen uit de savefile. Als er niks in de savefile staat worden de default onderdelen geladen |
+| ChangeRobot(part) | public | void | Verandert een onderdeel in de savefile met het gegeven onderdeel. | 
+
+## Problemen
+
+Dit is een component aangezien onderdelen als nieuwe instance gecreëerd en overschreven moeten worden. Aan het begin bestond deze class uit static methods maar er waren problemen met instancing vanuit statische methodes waardoor de minst overengineered optie was om het een component te maken.
 
