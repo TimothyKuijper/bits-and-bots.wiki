@@ -412,7 +412,7 @@ Elke [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Docume
 | LoadRobot() | public | Robot | Geeft een [Robot](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs) terug bestaand uit onderdelen uit de savefile. Als er niks in de savefile staat worden de default onderdelen geladen |
 | ChangeRobot(part) | public | void | Verandert een onderdeel in de savefile met het gegeven onderdeel. | 
 
-## Problemen
+### Problemen
 
 Dit is een component aangezien onderdelen als nieuwe instance gecreëerd en overschreven moeten worden. Aan het begin bestond deze class uit static methods maar er waren problemen met instancing vanuit statische methodes waardoor de minst overengineered optie was om het een component te maken.
 
