@@ -283,7 +283,7 @@ Voor animaties wordt de **Yautl Tween Library** gebruikt.
 transform.MoveTo(targetPosition, 1, EaseType.InCubic);
 ```
 
-# Part SYstem
+# Part System
 
 > Gemaakt en geschreven door Noah
 
@@ -291,7 +291,7 @@ transform.MoveTo(targetPosition, 1, EaseType.InCubic);
 
 Parts (onderdelen) bevatten data die nodig is om moeilijkheid en waardes voor in gevechten te calculeren. Elk part heeft ook een reden nodig om te onderhouden of upgraden. Daarnaast moeten de kosten van een onderdeel ook berekend worden. Een part is een ScriptrableObject, waardoor we makkelijk in de editor nieuwe onderdelen kunnen toevoegen en oude kunnen balanceren.
 
-Veel variabelen zijn in makkelijk om te zetten naar text data types, waardoor we direct met onze saving oplossing de speler hun onderdelen kunnen opslaan.
+Veel variabelen zijn in makkelijk om te zetten naar text data types, waardoor we direct met onze saving oplossing (thirdparty systeem [PersistentData](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/ThirdParty/Yakapedia/PersistentData.cs)) de speler hun onderdelen kunnen opslaan.
 
 - SCREENSHOT VAN PART SCRIPTABLE OBJECT
 
@@ -302,4 +302,20 @@ Veel variabelen zijn in makkelijk om te zetten naar text data types, waardoor we
 **Properties**
 | Variable | Access | Type | Description |
 | --- | --- | --- | --- |
-| PartType | public | enum | Enum dat alle types bevat die een onderdeel kan zijn. Reden hiervoor is om een web van inheritence te voorkomen en makkelijk is om aan te passen in editor. | | PartName | public | string | De naam van een onderdeel dat voor de speler zichtbaar is. Geeft wat persoonlijkheid aan elk onderdeel en onderscheid. |
+| PartType | public | enum | Enum dat alle types bevat die een onderdeel kan zijn. Reden hiervoor is om een web van inheritence te voorkomen en makkelijk is om aan te passen in editor. | 
+| PartName | public | string | De naam van een onderdeel dat voor de speler zichtbaar is. Geeft wat persoonlijkheid aan elk onderdeel en onderscheid. |
+| PartColor | public | string | Een kleur, dat voor de zelfde reden als de naam gebruikt word. Een string voor opslaan in HEX, om direct als text op te slaan. |
+| Type | public | PartType | Het type van een onderdeel. Gebruikt PartType (zie kolom 1). |
+| Rarity | public | integer | Wordt gebruikt om kosten van onderdeel te berekenen. |
+| Value | public | float | Wordt gebruikt als damage dat een onderdeel doet. |
+| BreakModifier | public | float | De * som waarde als een onderdeel kapot is (zie methods) |
+| MaxPartHealth | public | integer | De maximale gezondheid van een onderdeel. |
+| CurrentPartHealth | private | integer | De originele gezondheid van een onderdeel. Wordt intern gebruikt om de hudige gezondheid van een onderdeel op te slaan. |
+| PartHealth | public (set - get) | integer | De huidige gezondheid van een onderdeel. Deze is niet zichtbaar in de editor maar wel public, en word altijd gebruikt om de huidige gezondheid van een onderdeel in code te pakken van buiten. |
+| IsDamaged | public (get) | bool | Of een onderdeel zijn huidige gezondheid onder het maximaal is. |
+| IsBroken | public (get) | bool | Of een onderdeel zijn huidige gezondheid 0 is. |
+
+**Methods**
+| Method | Access | Return | Description |
+| --- | --- | --- | --- |
+| GetPartValue() | public | float | De huidige damage (value) die een onderdeel kan doen. Als het onderdeel kapot is wordt het keer BreakModifier gedaan. |
