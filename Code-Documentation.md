@@ -297,7 +297,7 @@ Veel variabelen zijn in makkelijk-om-te-zetten-naar-tekst data types, waardoor w
 
 ### Source
 
-[`Part` Class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Part.cs)
+[`Part`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Part.cs) class
 
 **Properties**
 | Variable | Access | Type | Description |
@@ -336,7 +336,7 @@ Er zijn 5 verschillende `PartTypes`:
 
 ### Source
 
-[`PartUtility` class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartUtility.cs)
+[`PartUtility`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartUtility.cs) class
 
 **Properties**
 | Variable | Access | Type | Description |
@@ -360,7 +360,7 @@ Er waren problemen met het scaling algoritme goed en eerlijk te krijgen zonder b
 
 ### Source
 
-[`PartCollection` class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartCollection.cs)
+[`PartCollection`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartCollection.cs) class
 
 **Properties**
 
@@ -378,11 +378,11 @@ Het belangrijkste van de variabelen is de Parts property, wat de algemene lijst 
 
 ## Robot
 
-Robots zijn een container van verschillende [onderdelen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-system) met één slot per [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source). Een [Robot](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs) is een volledig eigen class om nutteloze overhead te voorkomen.
+Robots zijn een container van verschillende [onderdelen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-system) met één slot per [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source). Een [Robot](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs) is een volledig eigen class om nutteloze overhead te voorkomen.
 
 ### Source
 
-[`Robot` class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs)
+[`Robot`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs) class
 
 **Properties**
 
@@ -400,7 +400,7 @@ De [`RobotBuilder` class](https://github.com/TimothyKuijper/bits-and-bots/blob/m
 
 ### Source
 
-[`RobotBuilder` class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/RobotBuilder.cs)
+[`RobotBuilder`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/RobotBuilder.cs) class
 
 **Properties**
 
