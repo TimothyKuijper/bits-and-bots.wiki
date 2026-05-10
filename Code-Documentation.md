@@ -291,13 +291,13 @@ transform.MoveTo(targetPosition, 1, EaseType.InCubic);
 
 `Parts` (onderdelen) bevatten data die nodig is om moeilijkheid en waardes voor in gevechten te calculeren. Elk onderdeel heeft ook een reden nodig om te onderhouden of upgraden. Daarnaast moeten de kosten van een onderdeel ook berekend worden. Een onderdeel is een `ScriptrableObject`, waardoor we makkelijk in de editor nieuwe onderdelen kunnen toevoegen en oude kunnen balanceren.
 
-Veel variabelen zijn in makkelijk-om-te-zetten-naar-tekst data types, waardoor we direct met onze saving oplossing (thirdparty systeem [PersistentData](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/ThirdParty/Yakapedia/PersistentData.cs)) de speler hun onderdelen kunnen opslaan.
+Veel variabelen zijn in makkelijk-om-te-zetten-naar-tekst data types, waardoor we direct met onze saving oplossing (thirdparty systeem [`PersistentData`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/ThirdParty/Yakapedia/PersistentData.cs)) de speler hun onderdelen kunnen opslaan.
 
 - SCREENSHOT VAN PART SCRIPTABLE OBJECT
 
 ### Source
 
-[Part Class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Part.cs)
+[`Part` Class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Part.cs)
 
 **Properties**
 | Variable | Access | Type | Description |
@@ -330,13 +330,13 @@ Er zijn 5 verschillende `PartTypes`:
 
 ## Scaling (PartUtility)
 
-[Onderdelen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-system) moeten geschaald kunnen worden op de speler zijn rang zodat de speler steeds sterkere onderdelen kan verkrijgen. Daarnaast moet de rarity van een onderdeel ook geschaald worden zodat sommige onderdelen duurder dan anderen zijn. Scaling word gedaan in de class [PartUtility](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartUtility.cs) via een statische methode, waardoor we van waar dan ook een een onderdeel omhoog of omlaag kunnen schalen. Deze class kan later eventueel ook gebruikt worden om meer behulpzame methodes te creëren voor het aanpassen van onderdelen.
+[Onderdelen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-system) moeten geschaald kunnen worden op de speler zijn rang zodat de speler steeds sterkere onderdelen kan verkrijgen. Daarnaast moet de rarity van een onderdeel ook geschaald worden zodat sommige onderdelen duurder dan anderen zijn. Scaling word gedaan in de class [`PartUtility`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartUtility.cs) via een statische methode, waardoor we van waar dan ook een een onderdeel omhoog of omlaag kunnen schalen. Deze class kan later eventueel ook gebruikt worden om meer behulpzame methodes te creëren voor het aanpassen van onderdelen.
 
 - SCREENSHOT VAN SCALING
 
 ### Source
 
-[PartUtility class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartUtility.cs)
+[`PartUtility` class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartUtility.cs)
 
 **Properties**
 | Variable | Access | Type | Description |
@@ -354,17 +354,17 @@ Er waren problemen met het scaling algoritme goed en eerlijk te krijgen zonder b
 
 ## Part Collection
 
-[Onderdelen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-system) moeten kunnen worden opgeslagen in een soort collectie van verschillende soorten. Hierdoor kunnen we makkelijk alle onderdelen pakken die de game bevat, precies of willekeurig. Een [PartCollection](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartCollection.cs) stamt net als onderdelen ook af van de `ScriptableObject` class, waardoor we in de editor makkelijk collecties van deze onderdelen kunnen maken.
+[Onderdelen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-system) moeten kunnen worden opgeslagen in een soort collectie van verschillende soorten. Hierdoor kunnen we makkelijk alle onderdelen pakken die de game bevat, precies of willekeurig. Een [`PartCollection`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartCollection.cs) stamt net als onderdelen ook af van de `ScriptableObject` class, waardoor we in de editor makkelijk collecties van deze onderdelen kunnen maken.
 
 - SCREENSHOT VAN PART COLLECTION IN EDITOR
 
 ### Source
 
-[PartCollection class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartCollection.cs)
+[`PartCollection` class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartCollection.cs)
 
 **Properties**
 
-Het belangrijkste van de variabelen is de Parts property, wat de algemene lijst is van een `PartCollection`. Deze is `public` en zichtbaar in de editor. Daarnaast hebben we voor elke soort [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) een `private` lijst die gebruikt worden om elk onderdeel van de algemene lijst te sorteren via hun type.
+Het belangrijkste van de variabelen is de Parts property, wat de algemene lijst is van een `PartCollection`. Deze is `public` en zichtbaar in de editor. Daarnaast hebben we voor elke soort [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) een `private` lijst die gebruikt worden om elk onderdeel van de algemene lijst te sorteren via hun type.
 
 **Methods**
 | Method | Access | Return | Description |
@@ -382,11 +382,11 @@ Robots zijn een container van verschillende [onderdelen](https://github.com/Timo
 
 ### Source
 
-[Robot class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs)
+[`Robot` class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs)
 
 **Properties**
 
-Voor elk onderdeel op basis van [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) is er een `private` property en een public `setget`.
+Voor elk onderdeel op basis van [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) is er een `private` property en een public `setget`.
 
 **Methods**
 | Method | Access | Return | Description |
@@ -396,15 +396,15 @@ Voor elk onderdeel op basis van [PartType](https://github.com/TimothyKuijper/bit
 
 ## Robot Builder
 
-De [RobotBuilder class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/RobotBuilder.cs) is gebouwd om makkelijk de hele set aan onderdelen van de speler als een robot op te slaan en laden.
+De [`RobotBuilder` class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/RobotBuilder.cs) is gebouwd om makkelijk de hele set aan onderdelen van de speler als een robot op te slaan en laden.
 
 ### Source
 
-[RobotBuilder class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/RobotBuilder.cs)
+[`RobotBuilder` class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/RobotBuilder.cs)
 
 **Properties**
 
-Elke [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) heeft zijn eigen `private constant` key string voor de savefile en een default part object.
+Elke [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) heeft zijn eigen `private constant` key string voor de savefile en een default part object.
 
 **Methods**
 | Method | Access | Return | Description |
@@ -414,7 +414,7 @@ Elke [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Docume
 
 ### Problemen
 
-Dit is een component aangezien onderdelen als nieuwe instance gecreëerd en overschreven moeten worden, zonder instancing overschreef dit de originele ScriptableObjects. De [saving oplossing](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/ThirdParty/Yakapedia/PersistentData.cs) van ons project moest ook aangepast worden om [ScriptableObjects te laden uit de file system](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/ThirdParty/Yakapedia/PersistentData.cs#L71) door een nieuwe methode toe te voegen.
+Dit is een component aangezien onderdelen als nieuwe instance gecreëerd en overschreven moeten worden, zonder instancing overschreef dit de originele `ScriptableObjects`. De [saving oplossing](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/ThirdParty/Yakapedia/PersistentData.cs) van ons project moest ook aangepast worden om [`ScriptableObjects` te laden uit de file system](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/ThirdParty/Yakapedia/PersistentData.cs#L71) door een nieuwe methode toe te voegen.
 
 Aan het begin bestond deze class uit `static` methods maar er waren problemen met instancing vanuit statische methodes waardoor de minst overengineered optie was om het een component te maken.
 
