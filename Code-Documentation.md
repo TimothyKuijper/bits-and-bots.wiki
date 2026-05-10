@@ -414,5 +414,7 @@ Elke [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Docume
 
 ### Problemen
 
-Dit is een component aangezien onderdelen als nieuwe instance gecreëerd en overschreven moeten worden. Aan het begin bestond deze class uit static methods maar er waren problemen met instancing vanuit statische methodes waardoor de minst overengineered optie was om het een component te maken.
+Dit is een component aangezien onderdelen als nieuwe instance gecreëerd en overschreven moeten worden, zonder instancing overschreef dit de originele ScriptableObjects. De [saving oplossing](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/ThirdParty/Yakapedia/PersistentData.cs) van ons project moest ook aangepast worden om [ScriptableObjects te laden uit de file system](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/ThirdParty/Yakapedia/PersistentData.cs#L71) door een nieuwe methode toe te voegen.
+
+Aan het begin bestond deze class uit static methods maar er waren problemen met instancing vanuit statische methodes waardoor de minst overengineered optie was om het een component te maken.
 
