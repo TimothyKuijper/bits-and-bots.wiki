@@ -289,7 +289,7 @@ transform.MoveTo(targetPosition, 1, EaseType.InCubic);
 
 ## Part Objects
 
-Parts (onderdelen) bevatten data die nodig is om moeilijkheid en waardes voor in gevechten te calculeren. Elk onderdeel heeft ook een reden nodig om te onderhouden of upgraden. Daarnaast moeten de kosten van een onderdeel ook berekend worden. Een onderdeel is een ScriptrableObject, waardoor we makkelijk in de editor nieuwe onderdelen kunnen toevoegen en oude kunnen balanceren.
+`Parts` (onderdelen) bevatten data die nodig is om moeilijkheid en waardes voor in gevechten te calculeren. Elk onderdeel heeft ook een reden nodig om te onderhouden of upgraden. Daarnaast moeten de kosten van een onderdeel ook berekend worden. Een onderdeel is een `ScriptrableObject`, waardoor we makkelijk in de editor nieuwe onderdelen kunnen toevoegen en oude kunnen balanceren.
 
 Veel variabelen zijn in makkelijk-om-te-zetten-naar-tekst data types, waardoor we direct met onze saving oplossing (thirdparty systeem [PersistentData](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/ThirdParty/Yakapedia/PersistentData.cs)) de speler hun onderdelen kunnen opslaan.
 
@@ -302,20 +302,20 @@ Veel variabelen zijn in makkelijk-om-te-zetten-naar-tekst data types, waardoor w
 **Properties**
 | Variable | Access | Type | Description |
 | --- | --- | --- | --- |
-| PartType | public | enum | Enum dat alle types bevat die een onderdeel kan zijn. Reden hiervoor is om een web van inheritence te voorkomen en makkelijk is om aan te passen in editor. | 
-| PartName | public | string | De naam van een onderdeel dat voor de speler zichtbaar is. Geeft wat persoonlijkheid aan elk onderdeel en onderscheid. |
-| PartColor | public | string | Een kleur, dat voor de zelfde reden als de naam gebruikt word. Een string voor opslaan in HEX, om direct als text op te slaan. |
-| Type | public | PartType | Het type van een onderdeel. Gebruikt PartType (zie kolom 1). |
-| Rarity | public | integer | Wordt gebruikt om kosten van onderdeel te berekenen. |
-| Value | public | float | Wordt gebruikt als damage dat een onderdeel doet. |
-| BreakModifier | public | float | De * som waarde als een onderdeel kapot is (zie methods) |
-| MaxPartHealth | public | integer | De maximale gezondheid van een onderdeel. |
-| CurrentPartHealth | private | integer | De originele gezondheid van een onderdeel. Wordt intern gebruikt om de hudige gezondheid van een onderdeel op te slaan. |
-| PartHealth | public setget | integer | De huidige gezondheid van een onderdeel. Deze is niet zichtbaar in de editor maar wel public, en word altijd gebruikt om de huidige gezondheid van een onderdeel in code te pakken van buiten. |
-| IsDamaged | public get | bool | Of een onderdeel zijn huidige gezondheid onder het maximaal is. |
-| IsBroken | public get | bool | Of een onderdeel zijn huidige gezondheid 0 is. |
+| `PartType` | `public` | `enum` | `Enum` dat alle types bevat die een onderdeel kan zijn. Reden hiervoor is om een web van inheritence te voorkomen en makkelijk is om aan te passen in editor. | 
+| `PartName` | `public` | `string` | De naam van een onderdeel dat voor de speler zichtbaar is. Geeft wat persoonlijkheid aan elk onderdeel en onderscheid. |
+| `PartColor` | `public` | `string` | Een kleur, dat voor de zelfde reden als de naam gebruikt word. Een `string` voor opslaan in HEX, om direct als text op te slaan. |
+| `Type` | `public` | `PartType` | Het type van een onderdeel. Gebruikt `PartType` (zie kolom 1). |
+| `Rarity` | `public` | `integer` | Wordt gebruikt om kosten van onderdeel te berekenen. |
+| `Value` | `public` | `float` | Wordt gebruikt als damage dat een onderdeel doet. |
+| `BreakModifier` | `public` | `float` | De * som waarde als een onderdeel kapot is (zie methods) |
+| `MaxPartHealth` | `public` | `integer` | De maximale gezondheid van een onderdeel. |
+| `CurrentPartHealth` | `private` | `integer` | De originele gezondheid van een onderdeel. Wordt intern gebruikt om de huidige gezondheid van een onderdeel op te slaan. |
+| `PartHealth` | `public setget` | `integer` | De huidige gezondheid van een onderdeel. Deze is niet zichtbaar in de editor maar wel `public`, en word altijd gebruikt om de huidige gezondheid van een onderdeel in code te pakken van buiten. |
+| `IsDamaged` | `public get` | `bool` | Of een onderdeel zijn huidige gezondheid onder het maximaal is. |
+| `IsBroken` | `public get` | `bool` | Of een onderdeel zijn huidige gezondheid 0 is. |
 
-Er zijn 5 verschillende PartTypes:
+Er zijn 5 verschillende `PartTypes`:
 
 * Head
 * Weapon
@@ -326,7 +326,7 @@ Er zijn 5 verschillende PartTypes:
 **Methods**
 | Method | Access | Return | Description |
 | --- | --- | --- | --- |
-| GetPartValue() | public | float | De huidige damage (value) die een onderdeel kan doen. Als het onderdeel kapot is wordt het * BreakModifier gedaan. |
+| `GetPartValue()` | `public` | `float` | De huidige damage (value) die een onderdeel kan doen. Als het onderdeel kapot is wordt het * BreakModifier gedaan. |
 
 ## Scaling (PartUtility)
 
@@ -341,12 +341,12 @@ Er zijn 5 verschillende PartTypes:
 **Properties**
 | Variable | Access | Type | Description |
 | --- | --- | --- | --- |
-| ScalingScale | private constant | float | De intensiteit van het opschalen van een onderdeel |
+| `ScalingScale` | `private constant` | `float` | De intensiteit van het opschalen van een onderdeel. |
 
 **Methods**
 | Method | Access | Return | Description |
 | --- | --- | --- | --- |
-| ScalePart(part, scaling) | public static | Part | Scaled het gegeven onderdeel met de gegeven scaling. De teruggegeven waarde is het product hiervan. |
+| `ScalePart(part, scaling)` | `public static` | `Part` | Scaled het gegeven onderdeel met de gegeven scaling. De teruggegeven waarde is het product hiervan. |
 
 ### Problemen
 
@@ -354,7 +354,7 @@ Er waren problemen met het scaling algoritme goed en eerlijk te krijgen zonder b
 
 ## Part Collection
 
-[Onderdelen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-system) moeten kunnen worden opgeslagen in een soort collectie van verschillende soorten. Hierdoor kunnen we makkelijk alle onderdelen pakken die de game bevat, precies of willekeurig. Een [PartCollection](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartCollection.cs) stamt net als onderdelen ook af van de ScriptableObject class, waardoor we in de editor makkelijk collecties van deze onderdelen kunnen maken.
+[Onderdelen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-system) moeten kunnen worden opgeslagen in een soort collectie van verschillende soorten. Hierdoor kunnen we makkelijk alle onderdelen pakken die de game bevat, precies of willekeurig. Een [PartCollection](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartCollection.cs) stamt net als onderdelen ook af van de `ScriptableObject` class, waardoor we in de editor makkelijk collecties van deze onderdelen kunnen maken.
 
 - SCREENSHOT VAN PART COLLECTION IN EDITOR
 
@@ -364,17 +364,17 @@ Er waren problemen met het scaling algoritme goed en eerlijk te krijgen zonder b
 
 **Properties**
 
-Het belangrijkste van de variabelen is de Parts property, wat de algemene lijst is van een PartCollection. Deze is public en zichtbaar in de editor. Daarnaast hebben we voor elke soort [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) een private lijst die gebruikt worden om elk onderdeel van de algemene lijst te sorteren via hun type.
+Het belangrijkste van de variabelen is de Parts property, wat de algemene lijst is van een `PartCollection`. Deze is `public` en zichtbaar in de editor. Daarnaast hebben we voor elke soort [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) een `private` lijst die gebruikt worden om elk onderdeel van de algemene lijst te sorteren via hun type.
 
 **Methods**
 | Method | Access | Return | Description |
 | --- | --- | --- | --- |
-| ReorderTypes() | private | void | Zet alle onderdelen in Parts in hun eigen gesorteerde lijst door type. Elke keer dat de PartCollection word aangepast in de editor word deze methode aangeroepen. |
-| GetPartListByType(type) | public | List<Part> | Geeft een van de gesorteerde lijsten terug op basis van de gegeven PartType. |
-| GetPart(index, list) | public | Part | Geeft een onderdeel terug op basis van hun index uit de meegegeven lijst. |
-| GetRandomPart() | public | Part | Geeft een willekeurig onderdeel terug uit de algemene Parts lijst. |
-| GetPartByType(index, type) | public | Part | Geeft het onderdeel terug op basis van hun index en type. |
-| GetRandomPartByType(index, type) | public | Part | Geeft een willekeurig onderdeel terug op basis van de gegeven PartType. |
+| `ReorderTypes()` | `private` | `void` | Zet alle onderdelen in Parts in hun eigen gesorteerde lijst door type. Elke keer dat de `PartCollection` word aangepast in de editor word deze methode aangeroepen. |
+| `GetPartListByType(type)` | `public` | `List<Part>` | Geeft een van de gesorteerde lijsten terug op basis van de gegeven `PartType`. |
+| `GetPart(index, list)` | `public` | `Part` | Geeft een onderdeel terug op basis van hun index uit de meegegeven lijst. |
+| `GetRandomPart()` | `public` | `Part` | Geeft een willekeurig onderdeel terug uit de algemene `Parts` lijst. |
+| `GetPartByType(index, type)` | `public` | `Part` | Geeft het onderdeel terug op basis van hun index en type. |
+| `GetRandomPartByType(index, type)` | `public` | `Part` | Geeft een willekeurig onderdeel terug op basis van de gegeven `PartType`. |
 
 ## Robot
 
@@ -386,13 +386,13 @@ Robots zijn een container van verschillende [onderdelen](https://github.com/Timo
 
 **Properties**
 
-Voor elk onderdeel op basis van [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) is er een private property en een public setget.
+Voor elk onderdeel op basis van [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) is er een `private` property en een public `setget`.
 
 **Methods**
 | Method | Access | Return | Description |
 | --- | --- | --- | --- |
-| GetTotalRarity() | public | integer | Geeft de totale rarity van alle onderdelen in de robot bij elkaar terug. |
-| GetTotalValue() | public | float | Geeft de totale value van alle onderdelen in de robot bij elkaar terug. Gebruikt de methode [GetPartValue()](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) van onderdelen zodat hun gezondheid benut wordt in de berekening. |
+| `GetTotalRarity()` | `public` | `integer` | Geeft de totale rarity van alle onderdelen in de robot bij elkaar terug. |
+| `GetTotalValue()` | `public` | `float` | Geeft de totale value van alle onderdelen in de robot bij elkaar terug. Gebruikt de methode [GetPartValue()](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) van onderdelen zodat hun gezondheid benut wordt in de berekening. |
 
 ## Robot Builder
 
@@ -404,17 +404,17 @@ De [RobotBuilder class](https://github.com/TimothyKuijper/bits-and-bots/blob/mai
 
 **Properties**
 
-Elke [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) heeft zijn eigen private constant key string voor de savefile en een default part object.
+Elke [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) heeft zijn eigen `private constant` key string voor de savefile en een default part object.
 
 **Methods**
 | Method | Access | Return | Description |
 | --- | --- | --- | --- |
-| LoadRobot() | public | Robot | Geeft een [Robot](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs) terug bestaand uit onderdelen uit de savefile. Als er niks in de savefile staat worden de default onderdelen geladen |
-| ChangeRobot(part) | public | void | Verandert een onderdeel in de savefile met het gegeven onderdeel. | 
+| `LoadRobot()` | `public` | `Robot` | Geeft een [Robot](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs) terug bestaand uit onderdelen uit de savefile. Als er niks in de savefile staat worden de default onderdelen geladen |
+| `ChangeRobot(part)` | `public` | `void` | Verandert een onderdeel in de savefile met het gegeven onderdeel. | 
 
 ### Problemen
 
 Dit is een component aangezien onderdelen als nieuwe instance gecreëerd en overschreven moeten worden, zonder instancing overschreef dit de originele ScriptableObjects. De [saving oplossing](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/ThirdParty/Yakapedia/PersistentData.cs) van ons project moest ook aangepast worden om [ScriptableObjects te laden uit de file system](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/ThirdParty/Yakapedia/PersistentData.cs#L71) door een nieuwe methode toe te voegen.
 
-Aan het begin bestond deze class uit static methods maar er waren problemen met instancing vanuit statische methodes waardoor de minst overengineered optie was om het een component te maken.
+Aan het begin bestond deze class uit `static` methods maar er waren problemen met instancing vanuit statische methodes waardoor de minst overengineered optie was om het een component te maken.
 
