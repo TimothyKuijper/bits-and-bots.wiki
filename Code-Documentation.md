@@ -340,6 +340,31 @@ Veel variabelen zijn in makkelijk-om-te-zetten-naar-tekst data types, waardoor w
 | --- | --- | --- | --- |
 | ScalePart(part, scaling) | public static | Part | Scaled het gegeven onderdeel met de gegeven scaling. De teruggegeven waarde is het product hiervan. |
 
-## Problemen
+### Problemen
 
-Ik had problemen met het scaling algoritme goed en eerlijk te krijgen zonder bugs. Bijvoorbeeld onderdelen met hogere waardes veel te sterk konden worden. 
+Er waren problemen met het scaling algoritme goed en eerlijk te krijgen zonder bugs. Bijvoorbeeld onderdelen met hogere waardes veel te sterk konden worden.
+
+## Part Collection
+
+[Onderdelen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-system) moeten kunnen worden opgeslagen in een soort collectie van verschillende soorten. Hierdoor kunnen we makkelijk alle onderdelen pakken die de game bevat, precies of willekeurig. Een [PartCollection](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartCollection.cs) stamt net als onderdelen ook af van de ScriptableObject class, waardoor we in de editor makkelijk collecties van deze onderdelen kunnen maken.
+
+- SCREENSHOT VAN PART COLLECTION IN EDITOR
+
+### Source
+
+[PartCollection class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartCollection.cs)
+
+**Properties**
+
+Het belangrijkste van de variabelen is de Parts property, wat de algemene lijst is van een PartCollection. Deze is public en zichtbaar in de editor. Daarnaast hebben we voor elke soort [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) een hardcoded private lijst die gebruikt worden om elk onderdeel van de algemene lijst te sorteren via hun type.
+
+**Methods**
+| Method | Access | Return | Description |
+| --- | --- | --- | --- |
+| ReorderTypes() | private | void | Zet alle onderdelen in Parts in hun eigen gesorteerde lijst door type. Elke keer dat de PartCollection word aangepast in de editor word deze methode aangeroepen. |
+| GetPartListByType(type) | public | List<Part> | Geeft een van de gesorteerde lijsten terug op basis van de gegeven PartType. |
+| GetPart(index, list) | public | Part | Geeft een onderdeel terug op basis van hun index uit de meegegeven lijst. |
+| GetRandomPart() | public | Part | Geeft een willekeurig onderdeel terug uit de algemene Parts lijst. |
+| GetPartByType(index, type) | public | Part | Geeft het onderdeel terug op basis van hun index en type. |
+| GetRandomPartByType(index, type) | public | Part | Geeft een willekeurig onderdeel terug op basis van de gegeven PartType. |
+ 
