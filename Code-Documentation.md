@@ -364,7 +364,7 @@ Er waren problemen met het scaling algoritme goed en eerlijk te krijgen zonder b
 
 **Properties**
 
-Het belangrijkste van de variabelen is de Parts property, wat de algemene lijst is van een `PartCollection`. Deze is `public` en zichtbaar in de editor. Daarnaast hebben we voor elke soort [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) een `private` lijst die gebruikt worden om elk onderdeel van de algemene lijst te sorteren via hun type.
+Het belangrijkste van de variabelen is de `Parts` property, wat de algemene lijst is van een `PartCollection`. Deze is `public` en zichtbaar in de editor. Daarnaast hebben we voor elke soort [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) een `private` lijst die gebruikt worden om elk onderdeel van de algemene lijst te sorteren via hun type.
 
 **Methods**
 | Method | Access | Return | Description |
