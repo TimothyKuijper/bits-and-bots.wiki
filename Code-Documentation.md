@@ -289,9 +289,9 @@ transform.MoveTo(targetPosition, 1, EaseType.InCubic);
 
 ## Part Objects
 
-Parts (onderdelen) bevatten data die nodig is om moeilijkheid en waardes voor in gevechten te calculeren. Elk part heeft ook een reden nodig om te onderhouden of upgraden. Daarnaast moeten de kosten van een onderdeel ook berekend worden. Een part is een ScriptrableObject, waardoor we makkelijk in de editor nieuwe onderdelen kunnen toevoegen en oude kunnen balanceren.
+Parts (onderdelen) bevatten data die nodig is om moeilijkheid en waardes voor in gevechten te calculeren. Elk onderdeel heeft ook een reden nodig om te onderhouden of upgraden. Daarnaast moeten de kosten van een onderdeel ook berekend worden. Een onderdeel is een ScriptrableObject, waardoor we makkelijk in de editor nieuwe onderdelen kunnen toevoegen en oude kunnen balanceren.
 
-Veel variabelen zijn in makkelijk om te zetten naar text data types, waardoor we direct met onze saving oplossing (thirdparty systeem [PersistentData](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/ThirdParty/Yakapedia/PersistentData.cs)) de speler hun onderdelen kunnen opslaan.
+Veel variabelen zijn in makkelijk-om-te-zetten-naar-tekst data types, waardoor we direct met onze saving oplossing (thirdparty systeem [PersistentData](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/ThirdParty/Yakapedia/PersistentData.cs)) de speler hun onderdelen kunnen opslaan.
 
 - SCREENSHOT VAN PART SCRIPTABLE OBJECT
 
@@ -311,11 +311,35 @@ Veel variabelen zijn in makkelijk om te zetten naar text data types, waardoor we
 | BreakModifier | public | float | De * som waarde als een onderdeel kapot is (zie methods) |
 | MaxPartHealth | public | integer | De maximale gezondheid van een onderdeel. |
 | CurrentPartHealth | private | integer | De originele gezondheid van een onderdeel. Wordt intern gebruikt om de hudige gezondheid van een onderdeel op te slaan. |
-| PartHealth | public (set - get) | integer | De huidige gezondheid van een onderdeel. Deze is niet zichtbaar in de editor maar wel public, en word altijd gebruikt om de huidige gezondheid van een onderdeel in code te pakken van buiten. |
-| IsDamaged | public (get) | bool | Of een onderdeel zijn huidige gezondheid onder het maximaal is. |
-| IsBroken | public (get) | bool | Of een onderdeel zijn huidige gezondheid 0 is. |
+| PartHealth | public setget | integer | De huidige gezondheid van een onderdeel. Deze is niet zichtbaar in de editor maar wel public, en word altijd gebruikt om de huidige gezondheid van een onderdeel in code te pakken van buiten. |
+| IsDamaged | public get | bool | Of een onderdeel zijn huidige gezondheid onder het maximaal is. |
+| IsBroken | public get | bool | Of een onderdeel zijn huidige gezondheid 0 is. |
 
 **Methods**
 | Method | Access | Return | Description |
 | --- | --- | --- | --- |
-| GetPartValue() | public | float | De huidige damage (value) die een onderdeel kan doen. Als het onderdeel kapot is wordt het keer BreakModifier gedaan. |
+| GetPartValue() | public | float | De huidige damage (value) die een onderdeel kan doen. Als het onderdeel kapot is wordt het * BreakModifier gedaan. |
+
+## Scaling
+
+[Onderdelen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-system) moeten geschaald kunnen worden op de speler zijn rang zodat de speler steeds sterkere onderdelen kan verkrijgen. Daarnaast moet de rarity van een onderdeel ook geschaald worden zodat sommige onderdelen duurder dan anderen zijn. Scaling word gedaan in de class [PartUtility](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartUtility.cs) via een statische methode, waardoor we van waar dan ook een een onderdeel omhoog of omlaag kunnen schalen. Deze class kan later eventueel ook gebruikt worden om meer behulpzame methodes te creëren voor het aanpassen van onderdelen.
+
+- SCREENSHOT VAN SCALING
+
+### Source
+
+[PartUtility class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartUtility.cs)
+
+**Properties**
+| Variable | Access | Type | Description |
+| --- | --- | --- | --- |
+| ScalingScale | private constant | float | De intensiteit van het opschalen van een onderdeel |
+
+**Methods**
+| Method | Access | Return | Description |
+| --- | --- | --- | --- |
+| ScalePart(part, scaling) | public static | Part | Scaled het gegeven onderdeel met de gegeven scaling. De teruggegeven waarde is het product hiervan. |
+
+## Problemen
+
+Ik had problemen met het scaling algoritme goed en eerlijk te krijgen zonder bugs. Bijvoorbeeld onderdelen met hogere waardes veel te sterk konden worden. 
