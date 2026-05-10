@@ -315,6 +315,14 @@ Veel variabelen zijn in makkelijk-om-te-zetten-naar-tekst data types, waardoor w
 | IsDamaged | public get | bool | Of een onderdeel zijn huidige gezondheid onder het maximaal is. |
 | IsBroken | public get | bool | Of een onderdeel zijn huidige gezondheid 0 is. |
 
+Er zijn 5 verschillende PartTypes:
+
+* Head
+* Weapon
+* Body
+* MovementModule
+* Cpu
+
 **Methods**
 | Method | Access | Return | Description |
 | --- | --- | --- | --- |
@@ -356,7 +364,7 @@ Er waren problemen met het scaling algoritme goed en eerlijk te krijgen zonder b
 
 **Properties**
 
-Het belangrijkste van de variabelen is de Parts property, wat de algemene lijst is van een PartCollection. Deze is public en zichtbaar in de editor. Daarnaast hebben we voor elke soort [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) een hardcoded private lijst die gebruikt worden om elk onderdeel van de algemene lijst te sorteren via hun type.
+Het belangrijkste van de variabelen is de Parts property, wat de algemene lijst is van een PartCollection. Deze is public en zichtbaar in de editor. Daarnaast hebben we voor elke soort [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) een private lijst die gebruikt worden om elk onderdeel van de algemene lijst te sorteren via hun type.
 
 **Methods**
 | Method | Access | Return | Description |
@@ -367,4 +375,25 @@ Het belangrijkste van de variabelen is de Parts property, wat de algemene lijst 
 | GetRandomPart() | public | Part | Geeft een willekeurig onderdeel terug uit de algemene Parts lijst. |
 | GetPartByType(index, type) | public | Part | Geeft het onderdeel terug op basis van hun index en type. |
 | GetRandomPartByType(index, type) | public | Part | Geeft een willekeurig onderdeel terug op basis van de gegeven PartType. |
- 
+
+## Robot
+
+Robots zijn een container van verschillende [onderdelen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-system) met één slot per [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source). Een [Robot](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs) is een volledig eigen class om nutteloze overhead te voorkomen.
+
+### Source
+
+[Robot class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs)
+
+**Properties**
+
+Voor elk [PartType](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source). Een [Robot](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs) is een private property en een public setget.
+
+**Methods**
+| Method | Access | Return | Description |
+| --- | --- | --- | --- |
+| GetTotalRarity() | public | integer | Geeft de totale rarity van alle onderdelen in de robot bij elkaar terug. |
+| GetTotalValue() | public | float | Geeft de totale value van alle onderdelen in de robot bij elkaar terug. Gebruikt de methode [GetPartValue()](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) van onderdelen zodat hun gezondheid benut wordt in de berekening. |
+
+## Robot Builder
+
+
