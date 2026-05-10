@@ -282,3 +282,24 @@ Voor animaties wordt de **Yautl Tween Library** gebruikt.
 ```csharp
 transform.MoveTo(targetPosition, 1, EaseType.InCubic);
 ```
+
+# Part SYstem
+
+> Gemaakt en geschreven door Noah
+
+## Part Objects
+
+Parts (onderdelen) bevatten data die nodig is om moeilijkheid en waardes voor in gevechten te calculeren. Elk part heeft ook een reden nodig om te onderhouden of upgraden. Daarnaast moeten de kosten van een onderdeel ook berekend worden. Een part is een ScriptrableObject, waardoor we makkelijk in de editor nieuwe onderdelen kunnen toevoegen en oude kunnen balanceren.
+
+Veel variabelen zijn in makkelijk om te zetten naar text data types, waardoor we direct met onze saving oplossing de speler hun onderdelen kunnen opslaan.
+
+- SCREENSHOT VAN PART SCRIPTABLE OBJECT
+
+### Source
+
+[Part Class](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Part.cs)
+
+**Properties**
+| Variable | Access | Type | Description |
+| --- | --- | --- | --- |
+| PartType | public | enum | Enum dat alle types bevat die een onderdeel kan zijn. Reden hiervoor is om een web van inheritence te voorkomen en makkelijk is om aan te passen in editor. | | PartName | public | string | De naam van een onderdeel dat voor de speler zichtbaar is. Geeft wat persoonlijkheid aan elk onderdeel en onderscheid. |
