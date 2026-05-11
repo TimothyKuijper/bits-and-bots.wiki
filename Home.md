@@ -1,7 +1,5 @@
 <p align="center"><img width="540" height="360" alt="logo" src="https://github.com/user-attachments/assets/0e2b6627-c96f-4d98-8a46-a998271b980d" /></p>
 
-Hier vind je de links naar de volgende producten:
-
 * [Agile Planning](https://github.com/TimothyKuijper/bits-and-bots/wiki/Agile-Planning)
 * [Asset Conventions](https://github.com/TimothyKuijper/bits-and-bots/wiki/Asset-Conventions)
 * [Code Conventions](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Conventions)
@@ -11,6 +9,7 @@ Hier vind je de links naar de volgende producten:
 * [Notulen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Notulen)
 * [Pipeline](https://github.com/TimothyKuijper/bits-and-bots/wiki/Pipeline)
 * [Style Guide](https://github.com/TimothyKuijper/bits-and-bots/wiki/Style-Guide)
+* [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Conventions)
 * [Test Footage](https://github.com/TimothyKuijper/bits-and-bots/wiki/Testfootage)
 
 ### Werkprocessen (Moeten we kunnen afvinken voor einde 3de sprint)
