@@ -409,7 +409,7 @@ Elke [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Docu
 **Methods**
 | Method | Access | Return | Description |
 | --- | --- | --- | --- |
-| `LoadRobot()` | `public` | `Robot` | Geeft een [Robot](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs) terug bestaand uit onderdelen uit de savefile. Als er niks in de savefile staat worden de default onderdelen geladen |
+| `LoadRobot()` | `public` | `Robot` | Geeft een [`Robot`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs) terug bestaand uit onderdelen uit de savefile. Als er niks in de savefile staat worden de default onderdelen geladen. |
 | `ChangeRobot(part)` | `public` | `void` | Verandert een onderdeel in de savefile met het gegeven onderdeel. | 
 
 ### Problemen
@@ -424,7 +424,27 @@ Aan het begin bestond deze class uit `static` methods maar er waren problemen me
 
 ## Base Menu
 
-De BaseMenu
+De [`BaseMenu`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/BaseMenu.cs) class is ontworpen om als het hoofd object van een menu te dienen. Hiermee kun je het menu in zijn geheel vervagen om het te verstoppen of te laten zien via een simpele method.
+
+### Source
+
+[`BaseMenu`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/BaseMenu.cs) class
+
+**Properties**
+| Variable | Access | Type | Description |
+| --- | --- | --- | --- |
+| `startInactive` | `private` | `bool` | Of de menu op start van de scene uit moet staan. |
+| `fadeTime` | `private` | `float` | Hoe lang het vervagen van het menu moet duren. |
+| `fadeEase` | `private` | `EaseType` | De easing van het vervagen. |
+| `FadeComplete` | `public` | `UnityEvent<bool>` | Het `UnityEvent` als het vervagen klaar is. De bool geeft mee of het weg of in vaagt. |
+| `OnShow` | `public` | `UnityEvent` | Het `UnityEvent` als het menu verschijnt. |
+| `OnHide` | `public` | `UnityEvent` | Het `UnityEvent` als het menu verstopt is. |
+| `_canvasGroup` | `private` | `CanvasGroup` | Het `CanvasGroup` component dat gebruikt wordt om het gehele menu te vervagen. |
+| `_isTransitioning` | `private` | `bool` | `true` tijdens het vagen van het menu. |
+
+**Methods**
+| Method | Access | Return | Description |
+| --- | --- | --- | --- |
 
 # Garage Scene
 
