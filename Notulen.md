@@ -1,23 +1,455 @@
 # Sprint 1
-## Week 1: 18/3 - 20/3
-<img width="2490" height="800" alt="image" src="https://github.com/user-attachments/assets/a8073b79-c76b-4eca-97af-151bf4e51fec" />
 
+## Week 1: 18/3 - 20/3
+
+### 18 Maart
+
+| Naam    | Status                                    | Gisteren gedaan | Vandaag doen                                          | Vandaag gedaan                             | Notities Standup | Notities Standdown |
+| ------- | ----------------------------------------- | --------------- | ----------------------------------------------------- | ------------------------------------------ | ---------------- | ------------------ |
+| Timothy | $\color{green}{\text{Aanwezig}}$ |                 | Trello opzetten                                       | Trello gemaakt en gedeeld                  |                  |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ |                 | Mechanical game ideeën bedenken                       | Meegeholpen met game ideeën bedenken       |                  |                    |
+| Teffer  | $\color{red}{\text{Afwezig}}$    |                 |                                                       |                                            |                  |                    |
+| Noah    | $\color{red}{\text{Afwezig}}$    |                 |                                                       |                                            |                  |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ |                 | Documentatie artists opzetten en game ideeën bedenken | Basis game concept uitgewerkt in photoshop |                  |                    |
+| Delainy | $\color{green}{\text{Aanwezig}}$ |                 | Documentatie artists opzetten en game ideeën bedenken | Game ideeën bedacht en uitgewerkt          |                  |                    |
+| Ahmet   | $\color{green}{\text{Aanwezig}}$ |                 | Documentatie artists opzetten en game ideeën bedenken | Game ideeën bedacht en uitgewerkt          |                  |                    |
+| Renzo   | $\color{green}{\text{Aanwezig}}$ |                 | Documentatie artists opzetten en game ideeën bedenken | Game ideeën bedacht en uitgewerkt          |                  |                    |
+
+### 19 Maart
+
+| Naam    | Status                                    | Gisteren gedaan                           | Vandaag doen                                                           | Vandaag gedaan                                                | Notities Standup | Notities Standdown |
+| ------- | ----------------------------------------- | ----------------------------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------- | ---------------- | ------------------ |
+| Timothy | $\color{green}{\text{Aanwezig}}$ | Trello gemaakt met labels                 | Engels examen voorbereiden                                             | Miro en game design                                           |                  |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | Meegeholpen met het game idee             | Game design                                                            | Tijdlijn gemaakt voor scrum taken en deel game design         |                  |                    |
+| Teffer  | $\color{orange}{\text{Te laat}}$ |                                           | Wiskunde keuzedeel maken                                               | Aan wiskunde keuzedeel gezeten                                |                  |                    |
+| Noah    | $\color{green}{\text{Aanwezig}}$ |                                           | Game design                                                            | Ideeën verder uitgewerkt                                      |                  |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | Documentatie en game concept uitgeschetst | Moodboard, styleguide, en persona maken                                | Verder gewerkt aan het moodboard                              |                  |                    |
+| Delainy | $\color{green}{\text{Aanwezig}}$ | Het game idee verzonnen met de robot      | Persoonlijke documentatie opzetten en verder de game uitwerken         | Meegeholpen aan de Miro                                       |                  |                    |
+| Ahmet   | $\color{red}{\text{Afwezig}}$    | Game ideeën bedacht en uitgewerkt         |                                                                        | Miro, roadmap gemaakt en geholpen met de persona              |                  |                    |
+| Renzo   | $\color{orange}{\text{Te laat}}$ | Game ideeën bedacht en uitgewerkt         | Ook persoonlijke documentatie opzetten en alvast concepten uitschetsen | Reference boards en persona gemaakt en meegeholepn aan design |                  |                    |
+
+### 20 Maart
+
+| Naam    | Status                                    | Gisteren gedaan                     | Vandaag doen                               | Vandaag gedaan                                     | Notities Standup | Notities Standdown |
+| ------- | ----------------------------------------- | ----------------------------------- | ------------------------------------------ | -------------------------------------------------- | ---------------- | ------------------ |
+| Timothy | $\color{green}{\text{Aanwezig}}$ | Miro en game design                 | GitHub opzetten                            | GitHub opgezet                                     |                  |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | Scrum taken en opzet                | Unity project opzetten                     | Unity project opgezet                              |                  |                    |
+| Teffer  | $\color{orange}{\text{Te laat}}$ | Wiskunde keuzedeel                  |                                            | GitHub repo gepulled                               |                  |                    |
+| Noah    | $\color{green}{\text{Aanwezig}}$ | Game design en ideeën               | GDD maken                                  | GDD opgezet                                        |                  |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | Moodboard en styleguide gemaakt     | Styleguide uitwerken                       | Schetsen robot gemaakt en styleguide               |                  |                    |
+| Delainy | $\color{green}{\text{Aanwezig}}$ | Game idee uitgewerkt en miro        | Cicerio helpen met de styleguide           | Concept art en styleguide                          |                  |                    |
+| Ahmet   | $\color{green}{\text{Aanwezig}}$ | Persona gemaakt                     | Ook helpen met styleguide en visual design | Renzo geholpen met begin van de icons              |                  |                    |
+| Renzo   | $\color{green}{\text{Aanwezig}}$ | Reference boards en persona gemaakt | Battle bar concepts maken                  | Setting van de game en battle bar concepts gemaakt |                  |                    |
 
 ## Week 2: 23/3 - 27/3
-<img width="1582" height="1300" alt="image" src="https://github.com/user-attachments/assets/64f63fc5-a333-450a-8b05-4a721e765c8d" />
 
+### 23 Maart
+
+| Naam    | Status                                    | Gisteren gedaan                                 | Vandaag doen                                                       | Vandaag gedaan                                    | Notities Standup | Notities Standdown |
+| ------- | ----------------------------------------- | ----------------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------- | ---------------- | ------------------ |
+| Timothy | $\color{orange}{\text{Te laat}}$ | GitHub opgezet                                  | Beginnen met match 3 grid in unity                                 | Begonnen met match 3 grid in unity                |                  |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | Unity project gemaakt en mooi gemaakt           | Trello verder uitwerken met kaartjes en beginnen met de battle bar | Begonnen met battle bar in unity                  |                  |                    |
+| Teffer  | $\color{green}{\text{Aanwezig}}$ |                                                 | Wiki maken net zoals de template van erwin                         | Wiki opgezet met paginas                          |                  |                    |
+| Noah    | $\color{red}{\text{Afwezig}}$    |                                                 |                                                                    |                                                   |                  |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | Styleguide opgezet en concepten main body robot | Robot onderdelen concepten en styleguide                           | Robot 3D model gemaakt en concepten in Miro       |                  |                    |
+| Delainy | $\color{green}{\text{Aanwezig}}$ | Styleguide                                      | Robot concepten schetsen                                           | Robot thumbnail verwerkt en betere schets gemaakt |                  |                    |
+| Ahmet   | $\color{red}{\text{Afwezig}}$    |                                                 |                                                                    |                                                   |                  |                    |
+| Renzo   | $\color{green}{\text{Aanwezig}}$ | Styleguide en concepten                         | UI concepten schetsen                                              | Concept art gemaakt voor match 3 icons            |                  |                    |
+
+### 24 Maart
+
+| Naam    | Status                                    | Gisteren gedaan                                   | Vandaag doen                                                        | Vandaag gedaan                                              | Notities Standup | Notities Standdown |
+| ------- | ----------------------------------------- | ------------------------------------------------- | ------------------------------------------------------------------- | ----------------------------------------------------------- | ---------------- | ------------------ |
+| Timothy | $\color{red}{\text{Afwezig}}$    | Begonnen met match 3 grid in unity                |                                                                     |                                                             |                  |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | Battle bar opzet in unity                         | Battle bar grotendeels afmaken en scrum taken verplaatsen naar Miro | Battle bar afgemaakt en wat juice toegevoegd                |                  |                    |
+| Teffer  | $\color{orange}{\text{Te laat}}$ | Wiki opgezet met paginas                          |                                                                     |                                                             |                  |                    |
+| Noah    | $\color{green}{\text{Aanwezig}}$ | Thuis gewerkt aan de GDD                          | Verder werken aan de GDD                                            | Verdergewerkt aan de GDD                                    |                  |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | Robot modelen                                     | Verder met de robot zijn armen                                      | Robot armen afgemaakt en gekeken naar stijl (textures enzo) |                  |                    |
+| Delainy | $\color{red}{\text{Afwezig}}$    | Robot thumbnail verwerkt en betere schets gemaakt |                                                                     |                                                             |                  |                    |
+| Ahmet   | $\color{red}{\text{Afwezig}}$    |                                                   |                                                                     |                                                             |                  |                    |
+| Renzo   | $\color{red}{\text{Afwezig}}$    | Concept art gemaakt voor match 3 icons            |                                                                     |                                                             |                  |                    |
+
+### 25 Maart
+
+| Naam    | Status                                    | Gisteren gedaan                                             | Vandaag doen                                       | Vandaag gedaan                                                          | Notities Standup | Notities Standdown |
+| ------- | ----------------------------------------- | ----------------------------------------------------------- | -------------------------------------------------- | ----------------------------------------------------------------------- | ---------------- | ------------------ |
+| Timothy | $\color{white}{\text{Ziek}}$       |                                                             |                                                    |                                                                         |                  |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | Battle bar afgemaakt en wat juice toegevoegd                | Kijken naar een beter save systeem dan PlayerPrefs | Save system geimport                                                    |                  |                    |
+| Teffer  | $\color{green}{\text{Aanwezig}}$ |                                                             | README opzetten GitHub                             | Een beetje readme opgezet in eigen branch                               |                  |                    |
+| Noah    | $\color{green}{\text{Aanwezig}}$ | Verdergewerkt aan de GDD                                    | Beginnen aan part system                           | Part system begonnen en onderzoek gedaan                                |                  |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | Robot armen afgemaakt en gekeken naar stijl (textures enzo) | Verder met de robot en styleguide afmaken          | Beetje gewerkt aan de robot en feedback verwerkt documentatie           |                  |                    |
+| Delainy | $\color{green}{\text{Aanwezig}}$ |                                                             | Beginnen met model verwerken in blender            | Documentatie met cicerio en beoordeling bekeken en begonnen met blender |                  |                    |
+| Ahmet   | $\color{green}{\text{Aanwezig}}$ |                                                             | UI concepten                                       | Concept art gemaakt van UI en persona verbeterd                         |                  |                    |
+| Renzo   | $\color{green}{\text{Aanwezig}}$ |                                                             | Verder met concepten match 3 icons                 | Concept art gemaakt UI en persona verbeterd met Ahmet                   |                  |                    |
+
+### 26 Maart
+
+| Naam    | Status                                    | Gisteren gedaan                                      | Vandaag doen                            | Vandaag gedaan                                                                 | Notities Standup | Notities Standdown |
+| ------- | ----------------------------------------- | ---------------------------------------------------- | --------------------------------------- | ------------------------------------------------------------------------------ | ---------------- | ------------------ |
+| Timothy | $\color{green}{\text{Aanwezig}}$ |                                                      | Verder aan le grid                      | Match 3 grid verder gewerkt                                                    |                  |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | Save system geimport                                 | Main menu concept                       | Pull requests gemaakt voor battle bar en Noah zijn PR's gereviewed en gemerged |                  |                    |
+| Teffer  | $\color{red}{\text{Afwezig}}$    |                                                      |                                         |                                                                                |                  |                    |
+| Noah    | $\color{green}{\text{Aanwezig}}$ | Part systeem opzetten voor de toekomst               | Scene transition                        | Audio components en gitignore geimport en bezig met part systeem               |                  |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | Documentatie verbeterd en aan de robot gewerkt       | Verder met de robot en stylegude        | Robot textures gemaakt                                                         |                  |                    |
+| Delainy | $\color{green}{\text{Aanwezig}}$ | Verdergewerkt aan robot en geholpen met documentatie | Verder met robot                        | Aan robot gewerkt                                                              |                  |                    |
+| Ahmet   | $\color{white}{\text{Ziek}}$       |                                                      |                                         |                                                                                |                  |                    |
+| Renzo   | $\color{green}{\text{Aanwezig}}$ | Concept match 3 gemaakt en persona visuals aangepast | Concept art voor build mode environment | Concept gemaakt voor build mode environment en match 3 icons                   |                  |                    |
+
+### 27 Maart
+
+| Naam    | Status                                    | Gisteren gedaan                                          | Vandaag doen                                                | Vandaag gedaan                                     | Notities Standup | Notities Standdown |
+| ------- | ----------------------------------------- | -------------------------------------------------------- | ----------------------------------------------------------- | -------------------------------------------------- | ---------------- | ------------------ |
+| Timothy | $\color{red}{\text{Afwezig}}$    | Verder gewerkt aan het match 3 grid                      |                                                             |                                                    |                  |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | Veel PR's                                                | Tick systeem en GitHub README                               | Game design overhaul overleg en begin Tick systeem |                  |                    |
+| Teffer  | $\color{orange}{\text{Te laat}}$ |                                                          |                                                             | README GitHub                                      |                  |                    |
+| Noah    | $\color{orange}{\text{Te laat}}$ | Begonnen met part systeem                                |                                                             | game design overleg en part system                 |                  |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | Robot textures gemaakt                                   | Verder met detailing voor de robot textures en documentatie | Robot benen gemaakt                                |                  |                    |
+| Delainy | $\color{orange}{\text{Te laat}}$ | Aan robot gewerkt                                        | Verder aan de robot                                         |                                                    |                  |                    |
+| Ahmet   | $\color{white}{\text{Ziek}}$       |                                                          |                                                             |                                                    |                  |                    |
+| Renzo   | $\color{orange}{\text{Te laat}}$ | Build environment concept gemaakt en match 3 icons in 3d | Concepten icons modelen en beginnen met environment model   |                                                    |                  |                    |
 
 ## Week 3: 30/3 - 3/4
-<img width="1582" height="1300" alt="image" src="https://github.com/user-attachments/assets/3e310c92-76c1-48cf-90f0-8cc6f95012c2" />
 
+### 30 Maart
 
-## Week 4: 6/4 - 10/4 
-<img width="1580" height="1300" alt="image" src="https://github.com/user-attachments/assets/dbfb086a-b1e9-4f08-b5cc-d9a8da971b9b" />
+| Naam    | Status                                    | Gisteren gedaan                                         | Vandaag doen                                | Vandaag gedaan                                                   | Notities Standup       | Notities Standdown |
+| ------- | ----------------------------------------- | ------------------------------------------------------- | ------------------------------------------- | ---------------------------------------------------------------- | ---------------------- | ------------------ |
+| Timothy | $\color{green}{\text{Aanwezig}}$ | Icon swapping in match 3 grid start                     | Proberen icon swapping afmaken              | Grid systeem icon swapping gemaakt                               |                        |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | Begin tick systeem                                      | Tick systeem afmaken mergen met battle bar  | Verder gewekt aan het tick systeem en gemerged met de battle bar | TRELLO STORY POINTS!!! |                    |
+| Teffer  | $\color{orange}{\text{Te laat}}$ | Aan de readme gewerkt                                   | Verder aan readme en wiki                   | README afgemaakt (mockup files)                                  | Morgen base af         |                    |
+| Noah    | $\color{orange}{\text{Te laat}}$ | Aan de part system gewerkt en game design gesprek       | Verder aan de part system                   | Gewerkt aan de part system                                       |                        |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | Gewerkt aan de main body textures en benen van de robot | Verder met de benen modelen van de robot    | Benen afgemaakt en bezig met textures                            |                        |                    |
+| Delainy | $\color{green}{\text{Aanwezig}}$ | Gewerkt aan enemy robot                                 | Verder werken aan enemy robot armen modelen | Robot model bijna af                                             |                        |                    |
+| Ahmet   | $\color{green}{\text{Aanwezig}}$ | Icons en trello fixen                                   | Tile concepting                             | Renzo geholpen en concept garage gemaakt                         |                        |                    |
+| Renzo   | $\color{green}{\text{Aanwezig}}$ | Models gemaakt voor match icons                         | Concepten voor totaal beeld UI              | Concept gemaakt voor geheel plaatje                              |                        |                    |
+
+### 31 Maart
+
+| Naam    | Status | Gisteren gedaan | Vandaag doen | Vandaag gedaan | Notities Standup | Notities Standdown |
+| ------- | ------ | --------------- | ------------ | -------------- | ---------------- | ------------------ |
+| Timothy |        |                 |              |                |                  |                    |
+| Ferron  |        |                 |              |                |                  |                    |
+| Teffer  |        |                 |              |                |                  |                    |
+| Noah    |        |                 |              |                |                  |                    |
+| Cicerio |        |                 | Vrije dag    |                |                  |                    |
+| Delainy |        |                 |              |                |                  |                    |
+| Ahmet   |        |                 |              |                |                  |                    |
+| Renzo   |        |                 |              |                |                  |                    |
+
+### 1 April
+
+| Naam    | Status                                    | Gisteren gedaan                   | Vandaag doen                               | Vandaag gedaan                                             | Notities Standup | Notities Standdown |
+| ------- | ----------------------------------------- | --------------------------------- | ------------------------------------------ | ---------------------------------------------------------- | ---------------- | ------------------ |
+| Timothy | $\color{green}{\text{Aanwezig}}$ | Match swapping gemaakt            | Maken van een match afmaken                | Gewerkt aan het matchen van icons                          |                  |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | Verder gewerkt aan de tick system | Tick system afgemaakt                      | Tick systeem afgemaakt en gepushed                         |                  |                    |
+| Teffer  | $\color{orange}{\text{Te laat}}$ | README afgemaakt                  | Wiki polishen                              | Gitflow netter gemaakt                                     |                  |                    |
+| Noah    | $\color{green}{\text{Aanwezig}}$ | Part system                       | Part system test scene maken               | Setup scene example voor de parts en rerollen              |                  |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | Robot benen UV unwrapped          | Verder met been/arm textures voor de robot | Textures uitwerken voor de robot arm en rig in robot gezet |                  |                    |
+| Delainy | $\color{green}{\text{Aanwezig}}$ | Armen enemy robot afgemaakt       | Enemy robot afmaken                        | Enemy robot base model af                                  |                  |                    |
+| Ahmet   | $\color{green}{\text{Aanwezig}}$ | Aan UI tiles gewerkt              | Match border concepten maken               | Match border concepten gemaakt                             |                  |                    |
+| Renzo   | $\color{green}{\text{Aanwezig}}$ | UI concepten gemaakt              | Verder aan environment concepten           | Garage concept gemaakt                                     |                  |                    |
+
+### 2 April
+
+| Naam    | Status                                    | Gisteren gedaan                   | Vandaag doen                           | Vandaag gedaan                                         | Notities Standup | Notities Standdown                      |
+| ------- | ----------------------------------------- | --------------------------------- | -------------------------------------- | ------------------------------------------------------ | ---------------- | --------------------------------------- |
+| Timothy | $\color{orange}{\text{Te laat}}$ | Gewerkt aan het mathcen van Icons | matchen van icons                      | bugs opgelost in het matching system                   |                  |                                         |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | Tick system gepushed              | Environment ScriptableObjects          | gewerkt aan de environment presents/scriptable objects |                  | wilt morgen een test scene klaar hebben |
+| Teffer  | $\color{red}{\text{Afwezig}}$    |                                   |                                        |                                                        |                  |                                         |
+| Noah    | $\color{red}{\text{Afwezig}}$    |                                   |                                        | test scene verder ontwikkeld                           |                  |                                         |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | Rig gemaakt voor robot            | Alle textures robot afmaken            | heeft aan textures en documentatie gewerkt             |                  |                                         |
+| Delainy | $\color{green}{\text{Aanwezig}}$ | Enemy robot base model afgemaakt  | Verder met details voor de enemy robot | details van de robot afgemaakt                         |                  | gaat morgen beginnen aan unwrappen      |
+| Ahmet   | $\color{green}{\text{Aanwezig}}$ | Match border concepten gemaakt    | Environment concepten maken            | concept art voor environment gemaakt                   |                  |                                         |
+| Renzo   | $\color{red}{\text{Afwezig}}$    |                                   |                                        |                                                        |                  |                                         |
+
+### 3 April
+
+| Naam    | Status                                    | Gisteren gedaan                        | Vandaag doen                                                      | Vandaag gedaan                                                           | Notities Standup | Notities Standdown |
+| ------- | ----------------------------------------- | -------------------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------ | ---------------- | ------------------ |
+| Timothy | $\color{green}{\text{Aanwezig}}$ | paar bugs opgelost voor match 3 grid   | proberen match 3 systeem af te maken                              | Match 3 werkt! met bugs                                                  |                  |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | Gewerkt aan environment presets        | Environment presets afmaken en test scene klaarhebben voor een MR | Testscene zonder MR :(, maar wel coole battle bar shader gemaakt         |                  |                    |
+| Teffer  | $\color{orange}{\text{Te laat}}$ |                                        | Verder met de wiki                                                | Notulen in wiki gezet                                                    |                  |                    |
+| Noah    | $\color{green}{\text{Aanwezig}}$ | Gewerkt aan test scene for part system | ? Part saving / documentatie                                      |                                                                          |                  |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | Gewerkt aan de textures voor de robot  | Vandaag hetzelfde, verder aan de robot textures                   | Torso en benen gefixed robot en paar animatie veranderingen bij de armen |                  |                    |
+| Delainy | $\color{orange}{\text{Te laat}}$ |                                        | UV unwrapping voor enemy robot                                    | Halverwege~ met UV unwrappen                                             |                  |                    |
+| Ahmet   | $\color{green}{\text{Aanwezig}}$ | Concept art gemaakt voor arena         | Detail toevoegen aan arena concept art                            | Detailed arena concept art gemaakt                                       |                  |                    |
+| Renzo   | $\color{orange}{\text{Te laat}}$ |                                        | finishing touches concept garage                                  |                                                                          |                  |                    |
+
+## Week 4: 6/4 - 10/4
+
+### 6 April
+
+| Naam    | Status | Gisteren gedaan | Vandaag doen | Vandaag gedaan | Notities Standup | Notities Standdown |
+| ------- | ------ | --------------- | ------------ | -------------- | ---------------- | ------------------ |
+| Timothy |        |                 |              |                |                  |                    |
+| Ferron  |        |                 |              |                |                  |                    |
+| Teffer  |        |                 |              |                |                  |                    |
+| Noah    |        |                 |              |                |                  |                    |
+| Cicerio |        |                 | 2de Paasdag  |                |                  |                    |
+| Delainy |        |                 |              |                |                  |                    |
+| Ahmet   |        |                 |              |                |                  |                    |
+| Renzo   |        |                 |              |                |                  |                    |
+
+### 7 April
+
+| Naam    | Status | Gisteren gedaan | Vandaag doen | Vandaag gedaan | Notities Standup                  | Notities Standdown |
+| ------- | ------ | --------------- | ------------ | -------------- | --------------------------------- | ------------------ |
+| Timothy |        |                 |              |                |                                   |                    |
+| Ferron  |        |                 |              |                | Battlebar examples in miro zetten |                    |
+| Teffer  |        |                 |              |                |                                   |                    |
+| Noah    |        |                 |              |                |                                   |                    |
+| Cicerio |        |                 | Thuiswerkdag |                |                                   |                    |
+| Delainy |        |                 |              |                |                                   |                    |
+| Ahmet   |        |                 |              |                |                                   |                    |
+| Renzo   |        |                 |              |                |                                   |                    |
+
+### 8 April
+
+| Naam    | Status                                    | Gisteren gedaan                | Vandaag doen                                                      | Vandaag gedaan                                                    | Notities Standup                                        | Notities Standdown |
+| ------- | ----------------------------------------- | ------------------------------ | ----------------------------------------------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------- | ------------------ |
+| Timothy | $\color{green}{\text{Aanwezig}}$ |                                | floodfill opnieuw implementen voor grid                           | bugs geprobeerd optelossen voor het hervullen van de match 3 grid |                                                         |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | Shader gemaakt voor battle bar | Noah helpen met save system en battle bar met shader laten werken | Documentatie en battle bar laten werken met de shader             | Moet 2 uur eerder weg ivm sollicitatiegesprek voor werk |                    |
+| Teffer  | $\color{green}{\text{Aanwezig}}$ | functioneel onterp en notulen  | engels examen en pipeline voor wiki                               | pipelne + technishe ontwerp                                       |                                                         |                    |
+| Noah    | $\color{green}{\text{Aanwezig}}$ | engels en nederlands examen    | save system                                                       | parts system                                                      |                                                         |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | blockout voor robot animatie   | al de artists hun documentatie                                    | Documentatie                                                      |                                                         |                    |
+| Delainy | $\color{orange}{\text{Te laat}}$ | ge uv unwrapped                | documentatie afmaken                                              | Documentatie                                                      |                                                         |                    |
+| Ahmet   | $\color{orange}{\text{Te laat}}$ |                                | documentatie afmaken                                              | Documentatie                                                      |                                                         |                    |
+| Renzo   | $\color{orange}{\text{Te laat}}$ | concept art garage bijna af    | documentatie afmaken                                              | Documentatie                                                      |                                                         |                    |
+
+### 9 April
+
+| Naam    | Status                                    | Gisteren gedaan              | Vandaag doen                | Vandaag gedaan                 | Notities Standup | Notities Standdown |
+| ------- | ----------------------------------------- | ---------------------------- | --------------------------- | ------------------------------ | ---------------- | ------------------ |
+| Timothy | $\color{orange}{\text{Te laat}}$ | bugs opgelost voor match 3   | documentatie en match 3     | match 3 bugs en documentatie   |                  |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | documentatie en battle       | playtesting en documentatie | documentatie                   |                  |                    |
+| Teffer  | $\color{green}{\text{Aanwezig}}$ | pipeline + technisch ontwerp | documentatie                | documentatie                   |                  |                    |
+| Noah    | $\color{green}{\text{Aanwezig}}$ | part systeem                 | documentatie                | documentatie                   |                  |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | documentatie                 | documentatie                | documentatie                   |                  |                    |
+| Delainy | $\color{green}{\text{Aanwezig}}$ | documentatie                 | documentatie                | documentatie                   |                  |                    |
+| Ahmet   | $\color{orange}{\text{Te laat}}$ | documentatie                 | documentatie                | documentatie en muziekje maken |                  |                    |
+| Renzo   | $\color{orange}{\text{Te laat}}$ | documentatie                 | documentatie                | documentatie                   |                  |                    |
+
+### 10 April
+
+| Naam    | Status                                    | Gisteren gedaan             | Vandaag doen                         | Vandaag gedaan                             | Notities Standup | Notities Standdown |
+| ------- | ----------------------------------------- | --------------------------- | ------------------------------------ | ------------------------------------------ | ---------------- | ------------------ |
+| Timothy | $\color{orange}{\text{Te laat}}$ | Match 3 verder werken       | Verder met match 3                   | Sprint voorbereiding                       |                  |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | Documentatie                | ? Timothy helpen met de match 3      | Sprint voorbereiding                       |                  |                    |
+| Teffer  | $\color{green}{\text{Aanwezig}}$ | Documentatie                | Wederom wiskunde                     | Sprint voorbereiding                       |                  |                    |
+| Noah    | $\color{green}{\text{Aanwezig}}$ | Documentatie en presentatie | Documenteren                         | Sprint voorbereiding retrospective doc     |                  |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | Documentatie en presentatie | Sprint documenteren                  | Sprint voorbereiding en inverse kinematics |                  |                    |
+| Delainy | $\color{green}{\text{Aanwezig}}$ | Documentatie                | Enemy robot unwrappen                | Sprint voorbereiding                       |                  |                    |
+| Ahmet   | $\color{green}{\text{Aanwezig}}$ | Documentatie                | Muziek aan het maken en documenteren | Sprint voorbereiding                       |                  |                    |
+| Renzo   | $\color{green}{\text{Aanwezig}}$ | Documentatie                | Concept art voor de garage           | Sprint voorbereiding                       |                  |                    |
 
 # Sprint 2
 
-## Week 5: 13/4 - 17/4 
-<img width="1572" height="1300" alt="image" src="https://github.com/user-attachments/assets/f7801b44-b50f-45eb-96f4-ddb09fcec44c" />
+## Week 5: 13/4 - 17/4
+
+### 13 April
+
+| Naam    | Status                                    | Gisteren gedaan                                                                             | Vandaag doen                                             | Vandaag gedaan                                                                          | Notities Standup            | Notities Standdown |
+| ------- | ----------------------------------------- | ------------------------------------------------------------------------------------------- | -------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------- | ------------------ |
+| Timothy | $\color{green}{\text{Aanwezig}}$ |                                                                                             | match 3 systeem AFMAKEN                                  | basis match 3 systeem af met animated swapping                                          | (HET MOET AF)               |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | sprint voorbereiding                                                                        | trello revisiten en sprint 1 systems in github zetten    | trello opgeschoond en nieuwe userstories gemaakt                                        |                             |                    |
+| Teffer  | $\color{orange}{\text{Te laat}}$ |                                                                                             | retro in wiki zetten en userstory maken voor coin system | notulen in github, sprint retro en game idee geupdate                                   | hulp van noah               |                    |
+| Noah    | $\color{green}{\text{Aanwezig}}$ | uitgeschreven retro + docs part system                                                      | trello taken kijken en garage scene en documentatie      | gewerkt aan de blockout van de garage in unity en persoonlijke documentatie doorgekeken |                             |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | documentatie voor de sprint review/retro en rig robot verder uitgewerkt                     | delainy helpen met de enemy robot en animaties daarvoor  | delainy geholpen met de enemy robot en match 3 grid gemaakt in 3d                       |                             |                    |
+| Delainy | $\color{green}{\text{Aanwezig}}$ | groepsdocumentatie artists (feedback verwerkt)                                              | verder met de enemy robot design                         | model van robot verbeterd                                                               | hulp van cicerio            |                    |
+| Ahmet   | $\color{red}{\text{Afwezig}}$    |                                                                                             |                                                          |                                                                                         |                             |                    |
+| Renzo   | $\color{green}{\text{Aanwezig}}$ | gewerkt aan concept art garage en retro en cicerio/ahmet geholpen met taken voor 2de sprint | beginnen met ui models en battle bar                     | battle bar en icons gemodeld                                                            | cicerio nodig voor feedback |                    |
+
+### 14 April
+
+| Naam    | Status                                    | Gisteren gedaan | Vandaag doen | Vandaag gedaan                                                                   | Notities Standup | Notities Standdown |
+| ------- | ----------------------------------------- | --------------- | ------------ | -------------------------------------------------------------------------------- | ---------------- | ------------------ |
+| Timothy |                                           |                 |              |                                                                                  |                  |                    |
+| Ferron  |                                           |                 |              |                                                                                  |                  |                    |
+| Teffer  |                                           |                 |              |                                                                                  |                  |                    |
+| Noah    | $\color{green}{\text{Aanwezig}}$ |                 |              | aan de main menu / garage unity blockout en achtergrond systemen gemaakt voor ui |                  |                    |
+| Cicerio |                                           |                 |              |                                                                                  |                  |                    |
+| Delainy |                                           |                 |              |                                                                                  |                  |                    |
+| Ahmet   |                                           |                 |              |                                                                                  |                  |                    |
+| Renzo   |                                           |                 |              |                                                                                  |                  |                    |
+
+### 15 April
+
+| Naam    | Status                                    | Gisteren gedaan                                                                  | Vandaag doen                                                                                      | Vandaag gedaan                                                           | Notities Standup                 | Notities Standdown |
+| ------- | ----------------------------------------- | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ | -------------------------------- | ------------------ |
+| Timothy | $\color{orange}{\text{Te laat}}$ | laatste bug opgelost grid systeem                                                | documentatie voor het grid systeem                                                                | begonnen aan documentatie                                                |                                  |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | trello opgeschoond en userstories gemaakt                                        | technisch ontwerp features in github zetten                                                       | github wiki verbeterd en begonnen aan persoonlijke documentatie          |                                  |                    |
+| Teffer  | $\color{red}{\text{Afwezig}}$    |                                                                                  |                                                                                                   |                                                                          |                                  |                    |
+| Noah    | $\color{green}{\text{Aanwezig}}$ | aan de main menu / garage unity blockout en achtergrond systemen gemaakt voor ui | verder met ui blockout en systemen interactable maken en zelfdocumentatie en minimale refactoring | aan de ui en gameflow gewerkt                                            | cicerio helpen met ui art design |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | animaties van de main player robot                                               | verder aan de vechtanimaties van de robot en werken aan de UI van de garage scene                 | 3d models geimport en win/match screen in unity                          | ahmet en noah voor ui design     |                    |
+| Delainy | $\color{green}{\text{Aanwezig}}$ | model van de enemy robot verbeterd in topology en uv geunwrapped                 | verder met uv unwrappen en beginnen met of texturen of riggen                                     | unwrapping enemy robot en rigging                                        |                                  |                    |
+| Ahmet   | $\color{green}{\text{Aanwezig}}$ |                                                                                  | userstories maken voor art in trello                                                              | trello gedaan voor art en begin gemaakt environment arena                |                                  |                    |
+| Renzo   | $\color{red}{\text{Afwezig}}$    |                                                                                  |                                                                                                   | ovw examen voorbereiding en fan model en icons gemaakt en in teams gezet |                                  |                    |
+
+### 16 April
+
+| Naam    | Status                                    | Gisteren gedaan                                                 | Vandaag doen                                       | Vandaag gedaan                                                                | Notities Standup                              | Notities Standdown |
+| ------- | ----------------------------------------- | --------------------------------------------------------------- | -------------------------------------------------- | ----------------------------------------------------------------------------- | --------------------------------------------- | ------------------ |
+| Timothy | $\color{red}{\text{Afwezig}}$    |                                                                 |                                                    | documentatie en opschoning van het match 3 systeem                            |                                               |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | github wiki verbeterd en begonnen aan persoonlijke documentatie | tick system en battle bar en shader docs maken     | documentatie tick & battle bar systeem & styleguide in github                 | locked in met oortjes werken!                 |                    |
+| Teffer  | $\color{orange}{\text{Te laat}}$ |                                                                 |                                                    | begonnen met user story en money system                                       |                                               |                    |
+| Noah    | $\color{green}{\text{Aanwezig}}$ | bezig met de ui en transitions                                  | verder werken aan de ui en part ui                 | verder gewerkt aan ui (item receiving)                                        | ferron vragen over mening                     |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | grid en lose/win screen afgemaakt en in unity gezet             | kijk naar wat voor ui er nog gemaakt moet worden   | part belt gemaakt en win/lose screen afgemaakt en bezig met main menu buttons | noah vragen over design                       |                    |
+| Delainy | $\color{green}{\text{Aanwezig}}$ | unwrapping enemy robot en rigging                               |                                                    | bezig met riggen en weightpainten van enemy robot                             |                                               |                    |
+| Ahmet   | $\color{red}{\text{Afwezig}}$    |                                                                 |                                                    | arena blockout gemaakt en nu bezig met assets                                 |                                               |                    |
+| Renzo   | $\color{green}{\text{Aanwezig}}$ | eigen keuzedeel afgemaakt en icons modelen                      | laatste icon modelen en uv unwrappen en textureren | alle items uv-unwrapped en textures battle bar gemaakt                        | cicerio vragen voor feedback en github vragen |                    |
+
+### 17 April
+
+| Naam    | Status                                    | Gisteren gedaan                                                                                             | Vandaag doen                                                                                                                                                         | Vandaag gedaan                                                             | Notities Standup | Notities Standdown |
+| ------- | ----------------------------------------- | ----------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------------- | ------------------ |
+| Timothy | $\color{orange}{\text{Te laat}}$ | paar bugs opgelost in the match 3 grid                                                                      | laatste issues oplossen                                                                                                                                              | paar problemen opgelost maar wel nog wat te doen                           |                  |                    |
+| Ferron  | $\color{white}{\text{Ziek}}$       | docs geschreven voor tick/battle bar systeem en github wiki even wat meer opgevult                          | perongeluk de shader van de battle bar verwijderd, dus ik ga eerst even die weer maken, en dan wil ik vandaag alles bij elkaar rapen om de echte game scene te maken | shader opnieuw gemaakt en ben begonnen met de arena scene in elkaar zetten |                  |                    |
+| Teffer  | $\color{orange}{\text{Te laat}}$ | Basic money system                                                                                          | Nederlands exam                                                                                                                                                      | nederlands exam gefailed                                                   |                  |                    |
+| Noah    | $\color{orange}{\text{Te laat}}$ | Bezig geweest met wat van de stat display van parts afmaken                                                 | Bezig met polish van part hb bar en wat zelfdoc                                                                                                                      | Polish van de part hp bar en wat zelfdoc                                   |                  |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ |                                                                                                             |                                                                                                                                                                      |                                                                            |                  |                    |
+| Delainy | $\color{green}{\text{Aanwezig}}$ | aan de enemy rig gewerkt, afgemaakt                                                                         | Weight paint enemy robot afmaken                                                                                                                                     | Weight paint enemy robot semi afgekregen, aan eigen documentatie gewerkt   |                  |                    |
+| Ahmet   | $\color{red}{\text{Afwezig}}$    |                                                                                                             |                                                                                                                                                                      |                                                                            |                  |                    |
+| Renzo   | $\color{green}{\text{Aanwezig}}$ | Alle icon models uv-unwrapped en de VS-bar uv-unwrapped en getextured. Model is af moet alleen nog in Unity | Documentatie; vooral eigen documentatie. Eigen layout maken documentatie                                                                                             | Eigen layout documentatie af.                                              |                  |                    |
+
+## Week 6: 20/4 - 24/4
+
+### 20 April
+
+| Naam    | Status                                    | Gisteren gedaan                                                               | Vandaag doen                                                      | Vandaag gedaan                                                                | Notities Standup                 | Notities Standdown |
+| ------- | ----------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------------------- | -------------------------------- | ------------------ |
+| Timothy | $\color{green}{\text{Aanwezig}}$ | racing conditions opgelost                                                    | game object in grid ipv sprites en isSwapping bool toevoegen      | grid data geupdate, isswapping toegevoegd en begonnen implementen icon models | documentatie als er tijd over is |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | ziek, arena scene gemaakt                                                     | battle bar tweenen, en match 3 laten werken met de battle bar     | arena scene battle bar laten tweenen en match 3 werkt                         |                                  |                    |
+| Teffer  | $\color{red}{\text{Afwezig}}$    |                                                                               |                                                                   |                                                                               |                                  |                    |
+| Noah    | $\color{green}{\text{Aanwezig}}$ | paar ui dingen gepolished                                                     | garage scene functioneel afmaken                                  | save file gefixed voor scriptable objects voor het part systeem               |                                  |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ |                                                                               |                                                                   | vecht animaties voor de player robot gemaakt en in unity                      |                                  |                    |
+| Delainy | $\color{green}{\text{Aanwezig}}$ | robot weightpainting semi-afgekregen, en verder gegaan met eigen documentatie | enemy robot texturen                                              | beginnetje kunnen maken aan enemy textures                                    |                                  |                    |
+| Ahmet   | $\color{red}{\text{Afwezig}}$    |                                                                               |                                                                   | betonbarriere getextured om de arena                                          |                                  |                    |
+| Renzo   | $\color{green}{\text{Aanwezig}}$ | eigen documentatie, 10 paginas gemaakt met eigen thema                        | battle bar model in unity zetten, icons in één texture map zetten | icon in één texturemap gedaan behalve 2 icons                                 |                                  |                    |
+
+### 21 April
+
+| Naam    | Status                                    | Gisteren gedaan                               | Vandaag doen                                                                   | Vandaag gedaan                                                                                                     | Notities Standup | Notities Standdown |
+| ------- | ----------------------------------------- | --------------------------------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------ | ---------------- | ------------------ |
+| Timothy | $\color{red}{\text{Afwezig}}$    |                                               |                                                                                |                                                                                                                    |                  |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | Battle bar laten tweenen met de nieuwe shader | Arena scéne afmaken en kijken met Noah hoe het gelijmd kan worden met de garge | Mergen bleek uiteindelijk toch te groot, gewerkt aan arena scene en Noah geholpen met garage scene UI mooier maken |                  |                    |
+| Teffer  | $\color{green}{\text{Aanwezig}}$ |                                               |                                                                                | Bezig geweest met wiskunde keuzedeel                                                                               |                  |                    |
+| Noah    | $\color{green}{\text{Aanwezig}}$ | Gewerkt aan part deel van UI afmaken          | Geld systemen implementeren voor UI en wat andere dingen afmaken               | geld systeem gemaakt, ui tweens verbeterd en nog veel kleine tweaks                                                |                  |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | vecht animaties gemaakt player robot          | gemeld afwezig voor familie uitje                                              |                                                                                                                    |                  |                    |
+| Delainy | $\color{green}{\text{Aanwezig}}$ |                                               |                                                                                |                                                                                                                    |                  |                    |
+| Ahmet   | $\color{red}{\text{Afwezig}}$    |                                               |                                                                                |                                                                                                                    |                  |                    |
+| Renzo   | $\color{red}{\text{Afwezig}}$    |                                               |                                                                                |                                                                                                                    |                  |                    |
+
+### 22 April
+
+| Naam    | Status                                    | Gisteren gedaan                                                                                                    | Vandaag doen                                                                                                                           | Vandaag gedaan                                                                                                                  | Notities Standup                | Notities Standdown                                                                  |
+| ------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- | ----------------------------------------------------------------------------------- |
+| Timothy | $\color{green}{\text{Aanwezig}}$ | isswapping toegevoegd                                                                                              | de grid systeem toevoegen aan arena en garage scene                                                                                    |                                                                                                                                 | noah en ferron vragen voor impl |                                                                                     |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | Mergen bleek uiteindelijk toch te groot, gewerkt aan arena scene en Noah geholpen met garage scene UI mooier maken | battle bar shader vragen aan artists en samen met noah (en timothy) arena scene bij de garage scene toeveoegen voor demo build vrijdag |                                                                                                                                 | afwezig bij standdown           |                                                                                     |
+| Teffer  | $\color{green}{\text{Aanwezig}}$ |                                                                                                                    | noah helpt met money systeem uitleggen en beginnen rank up system                                                                      | Besproken over hoe de rank up system gaat werken en een user story er voor gemaakt                                              |                                 |                                                                                     |
+| Noah    | $\color{green}{\text{Aanwezig}}$ | geld systeem gemaakt, ui tweens verbeterd en nog veel kleine tweaks                                                | documentatie schrijven garage scene, pr maken en ferron helpen met scenes bij elkaar zetten                                            | Gewerkt aan wat zelf doc en samen gekeken met Ferron naar de battle scene. Daarnaast ook een PR gemaakt voor de garage scene.   |                                 |                                                                                     |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | gewerkt aan animaties voor player robot                                                                            | de animaties van de player robot waren te snel, fixen en in unity zetten                                                               | de robot met animaties in unity gezet en gewerkt aan de rank icons                                                              | paart art dingen vragen         |                                                                                     |
+| Delainy | $\color{green}{\text{Aanwezig}}$ | bezig geweest met enemy textures                                                                                   | proberen enemy textures afmaken                                                                                                        | enemy robot textures half afgekregen                                                                                            |                                 | robot textures in blender zetten en dan een pose op de enemy robot maken voor unity |
+| Ahmet   | $\color{green}{\text{Aanwezig}}$ | tribune texture gemaakt en tv scherm asset                                                                         | arena platform texturen en arena populaten, vooral texturen                                                                            | arena platform getectured. populaten is gelukt maar aanpassingen maken                                                          | feedback nodig                  | style aanpassingen maken aan de tribune.                                            |
+| Renzo   | $\color{green}{\text{Aanwezig}}$ | persoonlijke documentatie                                                                                          | material icons, environment garage uitwerken (blockout is er al)                                                                       | Icon's textures afgemaakt met de behulp van Timothy alles op unity gezet. Begonnen met garage scene; tv en wrench al gemoddeld. | feedback nodig                  | Verder garage maken                                                                 |
+
+### 23 April
+
+| Naam    | Status                                    | Gisteren gedaan                                        | Vandaag doen                                                  | Vandaag gedaan                                                                              | Notities Standup | Notities Standdown |
+| ------- | ----------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ---------------- | ------------------ |
+| Timothy |                                           |                                                        |                                                               |                                                                                             |                  |                    |
+| Ferron  |                                           |                                                        | WALIBI!!!!!!!!!!!!                                            | YIPPIEEE WALIBI!!!!!!                                                                       |                  |                    |
+| Teffer  |                                           |                                                        |                                                               |                                                                                             |                  |                    |
+| Noah    |                                           |                                                        |                                                               |                                                                                             |                  |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | robot animatie gedaan                                  | icon textures icons                                           |                                                                                             |                  |                    |
+| Delainy | $\color{green}{\text{Aanwezig}}$ | enemy textures                                         | enemy tectures puntjes op de i. enemy in unity zetten         | textures presentatie ready/semi afgemaakt en enemy robot een pose gegeven en in unity gezet |                  |                    |
+| Ahmet   | $\color{green}{\text{Aanwezig}}$ | Platform afgemaakt tribune gewerkt                     | tribune afmaken textures en population. beeldscherm texturen. | Textures beeldscherm gemaakt, mensjes gemaakt en alles van arena in unity gezet             |                  |                    |
+| Renzo   | $\color{green}{\text{Aanwezig}}$ | Icons afgemaakt en in unity gezet. begonnen aan garage | vandaag zo ver mogelijk komen voor de garage                  | Heb garage model afgemaakt en op unity gezet alleen nog UV's en textures                    |                  |                    |
+
+### 24 April
+
+| Naam    | Status                                    | Gisteren gedaan                                                                             | Vandaag doen                                 | Vandaag gedaan                               | Notities Standup | Notities Standdown |
+| ------- | ----------------------------------------- | ------------------------------------------------------------------------------------------- | -------------------------------------------- | -------------------------------------------- | ---------------- | ------------------ |
+| Timothy | $\color{green}{\text{Aanwezig}}$ |                                                                                             | dingen aangepast aan berekening grid systeem | dingen aangepast aan berekening grid systeem |                  |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ |                                                                                             | hele game demo gemaakt                       | game demo afgemaakt voor ramses              |                  |                    |
+| Teffer  | $\color{green}{\text{Aanwezig}}$ |                                                                                             |                                              |                                              |                  |                    |
+| Noah    | $\color{green}{\text{Aanwezig}}$ |                                                                                             |                                              |                                              |                  |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ |                                                                                             | sprint retro docs                            | sprint retro docs gemaakt                    |                  |                    |
+| Delainy | $\color{green}{\text{Aanwezig}}$ | textures presentatie ready/semi afgemaakt en enemy robot een pose gegeven en in unity gezet | groepsdocumentatie art gewerkt feedback      | groepsdocumentatie bijgewerkt                |                  |                    |
+| Ahmet   | $\color{green}{\text{Aanwezig}}$ | Textures beeldscherm gemaakt, mensjes gemaakt en alles van arena in unity gezet             |                                              |                                              |                  |                    |
+| Renzo   | $\color{green}{\text{Aanwezig}}$ | Heb garage model afgemaakt en op unity gezet alleen nog UV's en textures                    | uv unwrappen                                 | un geunwrapped                               |                  |                    |
+
+## Week 7: 27/4 - 1/5
+
+Schoolvrij
+
+# Sprint 3
+
+## Week 8: 4/5 - 8/5
+
+### 4 Mei
+
+| Naam    | Status | Gisteren gedaan | Vandaag doen | Vandaag gedaan | Notities Standup | Notities Standdown |
+| ------- | ------ | --------------- | ------------ | -------------- | ---------------- | ------------------ |
+| Timothy |        |                 | Feestdag     |                |                  |                    |
+| Ferron  |        |                 | Feestdag     |                |                  |                    |
+| Teffer  |        |                 | Feestdag     |                |                  |                    |
+| Noah    |        |                 | Feestdag     |                |                  |                    |
+| Cicerio |        |                 | Feestdag     |                |                  |                    |
+| Delainy |        |                 | Feestdag     |                |                  |                    |
+| Ahmet   |        |                 | Feestdag     |                |                  |                    |
+| Renzo   |        |                 | Feestdag     |                |                  |                    |
+
+### 5 Mei
+
+| Naam    | Status | Gisteren gedaan | Vandaag doen | Vandaag gedaan | Notities Standup | Notities Standdown |
+| ------- | ------ | --------------- | ------------ | -------------- | ---------------- | ------------------ |
+| Timothy |        |                 | Thuiswerkdag |                |                  |                    |
+| Ferron  |        |                 | Thuiswerkdag |                |                  |                    |
+| Teffer  |        |                 | Thuiswerkdag |                |                  |                    |
+| Noah    |        |                 | Thuiswerkdag |                |                  |                    |
+| Cicerio |        |                 | Thuiswerkdag |                |                  |                    |
+| Delainy |        |                 | Thuiswerkdag |                |                  |                    |
+| Ahmet   |        |                 | Thuiswerkdag |                |                  |                    |
+| Renzo   |        |                 | Thuiswerkdag |                |                  |                    |
+
+### 6 Mei
+
+| Naam    | Status                                    | Gisteren gedaan | Vandaag doen                                       | Vandaag gedaan                          | Notities Standup | Notities Standdown |
+| ------- | ----------------------------------------- | --------------- | -------------------------------------------------- | --------------------------------------- | ---------------- | ------------------ |
+| Timothy | $\color{green}{\text{Aanwezig}}$ |                 | documentatie in de wiki zetten                     | documentatie in de wiki gezet           |                  |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ |                 | technisch ontwerp in de wiki                       | technisch ontwerp verbeterd             |                  |                    |
+| Teffer  | $\color{green}{\text{Aanwezig}}$ |                 | rank up system afmaken                             | rank up system afgemaakt                |                  |                    |
+| Noah    | $\color{white}{\text{Ziek}}$       |                 |                                                    |                                         |                  |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ |                 | kijken welke documentatie nog af moet              | stand up and downs in de word doc gezet |                  |                    |
+| Delainy | $\color{green}{\text{Aanwezig}}$ |                 | documentatie, mijn eigen documentatie              | aan eigen documentatie gewerkt          |                  |                    |
+| Ahmet   | $\color{red}{\text{Afwezig}}$    |                 |                                                    |                                         |                  |                    |
+| Renzo   | $\color{green}{\text{Aanwezig}}$ |                 | aan persoonlijke documentatie werken en WVO werken | aan WVO gewerkt                         |                  |                    |
+
+### 7 Mei
+
+| Naam    | Status                                    | Gisteren gedaan                         | Vandaag doen                                              | Vandaag gedaan                                                    | Notities Standup | Notities Standdown |
+| ------- | ----------------------------------------- | --------------------------------------- | --------------------------------------------------------- | ----------------------------------------------------------------- | ---------------- | ------------------ |
+| Timothy | $\color{green}{\text{Aanwezig}}$ | documentatie in wiki gezet              | out of bounds bug oplossen match 3                        | OOB bug aan gewerkt                                               |                  | Nog niet af!       |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ | technisch ontwerp verbeterd             | Delen van de wiki vertalen naar het Nederlands            | code conventions is nu nederlands                                 |                  |                    |
+| Teffer  | $\color{green}{\text{Aanwezig}}$ | rank up system afgemaakt                | rank up systeem in de scene zetten                        | aan wiskunde keuzedeel gezeten                                    |                  |                    |
+| Noah    | $\color{green}{\text{Aanwezig}}$ | Documentatie verfijnen                  | Engels examen en documentatie in wiki zetten              | Engels examen gemaakt                                             |                  |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ | stand up and downs in de word doc gezet | Styleguide document en sprint planning documentatie       | Styleguide document en sprint planning documentatie               |                  |                    |
+| Delainy | $\color{green}{\text{Aanwezig}}$ | aan eigen documentatie gewerkt          | aan de groepsdocumentatie, sprint refinement en marketing | aan de groepsdocumentatie, sprint refinement en marketing gewerkt |                  |                    |
+| Ahmet   | $\color{white}{\text{Ziek}}$       |                                         |                                                           |                                                                   |                  |                    |
+| Renzo   | $\color{green}{\text{Aanwezig}}$ | aan WVO gewerkt                         | werken aan de styleguide                                  | styleguide ingevult                                               |                  |                    |
+
+### 8 Mei
+
+| Naam    | Status                                    | Gisteren gedaan | Vandaag doen                                                | Vandaag gedaan                                  | Notities Standup                        | Notities Standdown |
+| ------- | ----------------------------------------- | --------------- | ----------------------------------------------------------- | ----------------------------------------------- | --------------------------------------- | ------------------ |
+| Timothy | $\color{green}{\text{Aanwezig}}$ |                 | pr maken voor out of bounds issue match 3                   | pr gemaakt voor out of bounds issue match 3     |                                         |                    |
+| Ferron  | $\color{green}{\text{Aanwezig}}$ |                 | documentatie // wiki                                        | meer documentatie vertaald                      |                                         |                    |
+| Teffer  | $\color{orange}{\text{Te laat}}$ |                 | rank system mergen                                          | rank system gemerged en in garage scene gewerkt |                                         |                    |
+| Noah    | $\color{orange}{\text{Te laat}}$ |                 | teffer helpen met mergen en werken aan kleine code dingetje | teffer geholpen met rank system                 | dit weekend documentatie in wiki zetten |                    |
+| Cicerio | $\color{green}{\text{Aanwezig}}$ |                 | persoonlijke documentatie                                   | persoonlijke documentatie                       |                                         |                    |
+| Delainy | $\color{white}{\text{Ziek}}$       |                 |                                                             |                                                 |                                         |                    |
+| Ahmet   | $\color{white}{\text{Ziek}}$       |                 |                                                             |                                                 |                                         |                    |
+| Renzo   | $\color{orange}{\text{Te laat}}$ |                 | persoonlijke documentatie                                   | persoonlijke documentatie                       |                                         |                    |
 
 
 ----------
