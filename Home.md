@@ -1,4 +1,4 @@
-# Welcome to the bits-and-bots wiki!
+<p align="center"><img width="540" height="360" alt="logo" src="https://github.com/user-attachments/assets/0e2b6627-c96f-4d98-8a46-a998271b980d" /></p>
 
 Hier vind je de links naar de volgende producten:
 
