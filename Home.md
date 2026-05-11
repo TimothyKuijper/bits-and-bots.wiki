@@ -9,7 +9,7 @@
 * [Notulen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Notulen)
 * [Pipeline](https://github.com/TimothyKuijper/bits-and-bots/wiki/Pipeline)
 * [Style Guide](https://github.com/TimothyKuijper/bits-and-bots/wiki/Style-Guide)
-* [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Conventions)
+* [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp)
 * [Test Footage](https://github.com/TimothyKuijper/bits-and-bots/wiki/Testfootage)
 
 ### Werkprocessen (Moeten we kunnen afvinken voor einde 3de sprint)
