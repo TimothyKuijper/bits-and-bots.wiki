@@ -418,3 +418,15 @@ Dit is een component aangezien onderdelen als nieuwe instance gecreëerd en over
 
 Aan het begin bestond deze class uit `static` methods maar er waren problemen met instancing vanuit statische methodes waardoor de minst overengineered optie was om het een component te maken.
 
+# UI Baseclasses
+
+> Gemaakt en geschreven door Noah
+
+## Base Menu
+
+De BaseMenu
+
+# Garage Scene
+
+> Gemaakt en geschreven door Noah
+
