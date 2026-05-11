@@ -1,4 +1,6 @@
-<p align="center"><img width="540" height="360" alt="logo" src="https://github.com/user-attachments/assets/0e2b6627-c96f-4d98-8a46-a998271b980d" /></p>
+<p align="center">
+<img width="900" height="400" alt="2026_05_11_0it_Kleki" src="https://github.com/user-attachments/assets/6b4c41cf-7e67-46c3-a282-0f1728d2073f" />
+</p>
 
 * [Agile Planning](https://github.com/TimothyKuijper/bits-and-bots/wiki/Agile-Planning) $\color{red}{\text{Nog niet af!}}$
 * [Asset Conventions](https://github.com/TimothyKuijper/bits-and-bots/wiki/Asset-Conventions)
