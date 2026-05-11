@@ -451,6 +451,20 @@ Schoolvrij
 | Ahmet   | $\color{white}{\text{Ziek}}$       |                 |                                                             |                                                 |                                         |                    |
 | Renzo   | $\color{orange}{\text{Te laat}}$ |                 | persoonlijke documentatie                                   | persoonlijke documentatie                       |                                         |                    |
 
+## Week 9: 11/5 - 15/5
+
+### 11 Mei
+
+Naam | Status | Gisteren gedaan | Vandaag doen | Vandaag gedaan | Notities Standup | Notities Standdown
+-- | -- | -- | -- | -- | -- | --
+Timothy | $\color{green}{\text{Aanwezig}}$ | oob error gefixed | kijken naar de emtpy cell issue | onderzoek gedaan naar empty cell issue |   |  
+Ferron | $\color{green}{\text{Aanwezig}}$ | documentatie vertaald | notulen naar markdown veranderen | notulen compleet in markdown gezet |   |  
+Teffer | $\color{red}{\text{Afwezig}}$ |   |   |   |   |  
+Noah | $\color{green}{\text{Aanwezig}}$ | gewerkt aan code docs part system | begin maken met ui docs in wiki zetten | bugs gefixed en begin ui docs gemaakt |   |  
+Cicerio | $\color{green}{\text{Aanwezig}}$ | persoonlijke documentatie | verder aan persoonlijke documentatie | gewerkt aan persoonlijke documentatie |   |
+Delainy | $\color{green}{\text{Aanwezig}}$ | documentatie | documentatie | documentatie |   |  
+Ahmet | $\color{green}{\text{Aanwezig}}$ | arena scene | arena scene | arena scene lights |   |  
+Renzo | $\color{green}{\text{Aanwezig}}$ | persoonlijke documentatie | persoonlijke documentatie | aan intheek gewerkt BUAS |   |  
 
 ----------
 
