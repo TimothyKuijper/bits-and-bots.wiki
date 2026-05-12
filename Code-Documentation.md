@@ -428,7 +428,7 @@ De [`MoneyBag`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets
 
 ### Source
 
-[`MoneyBag`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/MoneySystem/MoneyBag.cs)
+[`MoneyBag`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/MoneySystem/MoneyBag.cs) class
 
 Waarom de naam `MoneyBag`? Deze vraag werd aan ons voorgeschoteld, en ons antwoord: het is geen wallet omdat het geen pasjes bevat!
 
