@@ -485,7 +485,7 @@ In de [oude versie](https://github.com/TimothyKuijper/bits-and-bots/blob/eab0a8a
 * Objecten die niet actief zijn roepen geen `Awake()` en `Start()` af op hun normale order in onze testing (het ligt iets dieper maar we houden het even kort). Dit creëerde problemen met execution orders enzovoort tijdens development.
 * Er moesten een aantal methods gemaakt worden voor deze methode, wat meer tijd koste- helaas was het al te laat.
 
-In onze oplossing gebruiken we het `CanvasGroup` component, waarmee we makkelijk het alpha waarde van het gehele menu kunnen aanpassen en elementen niet werkende stellen zonder ze volledig uit te zetten met `SetActive()`.
+In onze oplossing gebruiken we het `CanvasGroup` component, waarmee we makkelijk het alpha waarde van het gehele menu kunnen aanpassen met `_canvasGroup.alpha` en elementen niet werkende stellen zonder ze volledig uit te zetten met `_canvasGroup.interactable`.
 
 ## Scene Button
 
