@@ -348,7 +348,7 @@ Er zijn 5 verschillende `PartTypes`:
 | --- | --- | --- | --- |
 | `ScalePart(part, scaling)` | `public static` | `Part` | Scaled het gegeven onderdeel met de gegeven scaling. De teruggegeven waarde is het product hiervan. |
 
-### Problemen
+### Development
 
 Er waren problemen met het scaling algoritme goed en eerlijk te krijgen zonder bugs. Bijvoorbeeld onderdelen met hogere waardes veel te sterk konden worden.
 
@@ -412,7 +412,7 @@ Elke [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Docu
 | `LoadRobot()` | `public` | `Robot` | Geeft een [`Robot`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs) terug bestaand uit onderdelen uit de savefile. Als er niks in de savefile staat worden de default onderdelen geladen. |
 | `ChangeRobot(part)` | `public` | `void` | Verandert een onderdeel in de savefile met het gegeven onderdeel. | 
 
-### Problemen
+### Development
 
 Dit is een component aangezien onderdelen als nieuwe instance gecreëerd en overschreven moeten worden, zonder instancing overschreef dit de originele `ScriptableObjects`. De [saving oplossing](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/ThirdParty/Yakapedia/PersistentData.cs) van ons project moest ook aangepast worden om [`ScriptableObjects` te laden uit de file system](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/ThirdParty/Yakapedia/PersistentData.cs#L71) door een nieuwe methode toe te voegen.
 
@@ -477,7 +477,7 @@ De [`BaseMenu`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets
 | `HideMenu()` | `public` | `void` | Vervaagt het menu om het te verstoppen. |
 | `FadeMenu()` | `private` | `IEnumerator` | Een coroutine om het menu te vervagen op basis van de gegeven bool `fadeOut`. |
 
-### Problemen
+### Development
 
 In de [oude versie](https://github.com/TimothyKuijper/bits-and-bots/blob/eab0a8a60c15609a0ad5cb97ed528e03c2f462e2/Assets/Scripts/UI/BaseMenu.cs) van de class tijdens productie gebruikte we `SetActive()` om het menu uit te zetten en `for` loops om elementen te vervagen. Dit creëerde meerdere race conditions voor menu's die afstamde van `BaseMenu` oftewel de methode was niet erg consistent. Bijvoorbeeld:
 
