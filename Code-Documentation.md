@@ -445,6 +445,19 @@ De [`BaseMenu`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets
 **Methods**
 | Method | Access | Return | Description |
 | --- | --- | --- | --- |
+| `ShowMenu()` | `public` | `void` | Vaagt het menu in om het te laten zien. |
+| `HideMenu()` | `public` | `void` | Vervaagt het menu om het te verstoppen. |
+| `FadeMenu()` | `private` | `IEnumerator` | Een coroutine om het menu te vervagen op basis van de gegeven bool `fadeOut`. |
+
+### Problemen
+
+In de [oude versie](https://github.com/TimothyKuijper/bits-and-bots/blob/eab0a8a60c15609a0ad5cb97ed528e03c2f462e2/Assets/Scripts/UI/BaseMenu.cs) van de class tijdens productie gebruikte we `SetActive()` om het menu uit te zetten en `for` loops om elementen te vervagen. Dit creëerde meerdere race conditions voor menu's die afstamde van `BaseMenu` oftewel de methode was niet erg consistent. Bijvoorbeeld:
+
+* Menu's met icons die van kleur veranderen moesten dit altijd doen **voor** `ShowMenu()`. Dit gaf moeilijkheden met development.
+* Objecten die niet actief zijn roepen geen `Awake()` en `Start()` af op hun normale order in onze testing (het ligt iets dieper maar we houden het even kort). Dit creëerde problemen met execution orders enzovoort tijdens development.
+* Er moesten een aantal methods gemaakt worden voor deze methode, wat meer tijd koste- helaas was het al te laat.
+
+In onze oplossing gebruiken we het `CanvasGroup` component, waarmee we makkelijk het alpha waarde van het gehele menu kunnen aanpassen en elementen niet werkende stellen zonder ze uit te zetten met `SetActive()`.
 
 # Garage Scene
 
