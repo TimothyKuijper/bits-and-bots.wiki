@@ -489,7 +489,7 @@ Een class die gebruikt maakt van `Slider` om een bar (voor bijvoorbeeld een heal
 **Properties**
 | Variable | Access | Type | Description |
 | --- | --- | --- | --- |
-| `fillImage` | `private` | `Image` | De texture van de bar die door twee segmenten gedeeld word. |
+| `fillImage` | `private` | `Image` | De texture van de bar die door **2** segmenten gedeeld word. |
 | `_slider` | `private` | `Slider` | `Slider` die gebruikt word voor de bar. |
 | `_rectTransform` | `private` | `RectTransform` | Het `RectTransform` componnent van de gehele `Slider`. |
 
