@@ -470,7 +470,6 @@ Een [`SceneButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/As
 [`SceneButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/SceneButton.cs) class
 
 **Properties**
-
 | Variable | Access | Type | Description |
 | --- | --- | --- | --- |
 | `transitionPlayer` | `private` | `TransitionPlayer` | De gebruikte [`TransitionPlayer`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Utility/Transitioning/TransitionPlayer.cs) om van scene te wisselen. |
@@ -479,13 +478,45 @@ Een [`SceneButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/As
 
 ## Segment Slider
 
-Een class die gebruikt maakt van `slider` om een bar te creëren die uit segmenten bestaat op basis van zijn `value` (huidige waarde) en `maxValue`.
+Een class die gebruikt maakt van `Slider` om een bar (voor bijvoorbeeld een health-bar) te creëren die uit segmenten bestaat op basis van zijn `maxValue`. Handig om `integer` waardes duidelijk te maken aan de speler.
 
 - VOORBEELD PIC
 
 ### Source
 
+[`SegmentSlider`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/SegmentSlider.cs) class
 
+**Properties**
+| Variable | Access | Type | Description |
+| --- | --- | --- | --- |
+| `fillImage` | `private` | `Image` | De texture van de bar die door twee segmenten gedeeld word. |
+| `_slider` | `private` | `Slider` | `Slider` die gebruikt word voor de bar. |
+| `_rectTransform` | `private` | `RectTransform` | Het `RectTransform` componnent van de gehele `Slider`. |
+
+**Methods**
+| Method | Access | Return | Description |
+| --- | --- | --- | --- |
+| `SetSegments()` | `public` | `void` | Gebruikt de `fillImage` om de `Slider` zijn texture correct te zetten en delen op basis van de max waarde. Word ook aangeroepen telkens als de waarde van de `Slider` verandert; als de `maxValue` aangepast wordt en `value` ligt daarboven schalen we de texture automatisch hierdoor. |
+
+### Waarom geen shader?
+
+Shaders draaien op de GPU en worden bijna constant gedraaid. Dit is gewoon een manier om het systeem te versimpelen. Dit script kan altijd in de toekomst nog makkelijk aangepast worden om ook eventueel shader overlays toe te voegen en textures met meer segmenten te ondersteunen.
+
+## World Button
+
+[`WorldButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/WorldButton.cs) is een class die ons toe staat om zelf afstammende knoppen te bouwen die bestaan in world space, **zonder** de overhead die de normale Unity `Button` class toevoegt zoals `RectTransform`. _Het is wel belangrijk_ om te onthouden dat je een `PhysicsRaycast` component aan de camera **moet** toevoegen om deze knoppen te laten werken.
+
+### Source
+
+[`WorldButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/WorldButton.cs) class
+
+`WorldButton` gebruikt de `IPointerDownHandler` interface om als knop te werken.
+
+**Properties**
+| Variable | Access | Type | Description |
+| --- | --- | --- | --- |
+| `OnPressed` | `public` | `UnityEvent` | Word aangeroepen wanneer de knop is ingedrukt. |
+| `CanBePressed` | `public` | `bool` | Of de knop ingedrukt kan worden. |
 
 # Garage Scene
 
