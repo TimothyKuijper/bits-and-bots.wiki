@@ -550,3 +550,24 @@ Shaders draaien op de GPU en worden bijna constant gedraaid. Dit is gewoon een m
 
 > Gemaakt en geschreven door Noah
 
+# Transition Player
+
+> Gemaakt en geschreven door Noah
+
+De [`TransitionPlayer`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Utility/Transitioning/TransitionPlayer.cs) is een class gemaakt om [`Wiper`](https://github.com/TimothyKuijper/bits-and-bots/tree/main/Assets/ThirdParty/Wiper) (een thirdparty systeem) te gebruiken om van scene te wisselen wanneer de transitie klaar is na het starten ervan. Het is ook handig om input uit te zetten terwijl het van scene wisselt.
+
+### Source
+
+[`TransitionPlayer`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Utility/Transitioning/TransitionPlayer.cs) class
+
+**Properties**
+| Variable | Access | Type | Description |
+| --- | --- | --- | --- |
+| `_eventSystem` | `private` | `EventSystem` | Het `EventSystem` in de scene. Wordt benut om menu input uit te zetten tijdens het wisselen van scene.
+| `_transition` | `private` | `Transition` | De `Wiper` transition object in de scene. |
+
+**Methods**
+| Method | Access | Return | Description |
+| --- | --- | --- | --- |
+| `TransitionToScene(nextScene)` | `public` | `void` | Kan aangeroepen worden om van scene te wisselen. Kan een `string` _of_ `integer` nemen. |
+
