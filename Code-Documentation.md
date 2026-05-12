@@ -418,6 +418,34 @@ Dit is een component aangezien onderdelen als nieuwe instance gecreëerd en over
 
 Aan het begin bestond deze class uit `static` methods maar er waren problemen met instancing vanuit statische methodes waardoor de minst overengineered optie was om het een component te maken.
 
+# Gameplay Overige
+
+## Money Bag
+
+> Gemaakt en geschreven door Noah
+
+De [`MoneyBag`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/MoneySystem/MoneyBag.cs) class heeft een aantal `static` methods. Hierdoor kunnen we van waar dan ook altijd geld geven en pakken door middel van te praten met de speler hun savefile via [`PersistentData`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/ThirdParty/Yakapedia/PersistentData.cs).
+
+### Source
+
+[`MoneyBag`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/MoneySystem/MoneyBag.cs)
+
+Waarom de naam `MoneyBag`? Deze vraag werd aan ons voorgeschoteld, en ons antwoord: het is geen wallet omdat het geen pasjes bevat!
+
+**Properties**
+| Variable | Access | Type | Description |
+| --- | --- | --- | --- |
+| `MoneyKey` | `private constant` | `string` | De key in de savefile van het geld. |
+| `BaseMoneyAmount` | `private constant` | `integer` | Het standaard hoeveelheid geld van de speler als hun het spel beginnen voor de eerste keer. |
+| `CurrentMoney` | `public static get` | `integer` | Het huidige aantal geld van de speler. |
+
+**Methods**
+| Method | Access | Return | Description |
+| --- | --- | --- | --- |
+| `Add(amount)` | `public static` | `void` | Voegt het `amount` toe aan het huidige hoeveelheid geld van de speler. |
+| `HasEnough(checkSum)` | `public static` | `bool` | Of de speler zijn geld hetzelfde of meer dan de `checkSum` is. |
+| `Remove(amount)` | `public static` | `void` | Haalt het `amount` van de speler hun geld af. |
+
 # UI Baseclasses
 
 > Gemaakt en geschreven door Noah
