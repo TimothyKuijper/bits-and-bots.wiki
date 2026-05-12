@@ -457,7 +457,35 @@ In de [oude versie](https://github.com/TimothyKuijper/bits-and-bots/blob/eab0a8a
 * Objecten die niet actief zijn roepen geen `Awake()` en `Start()` af op hun normale order in onze testing (het ligt iets dieper maar we houden het even kort). Dit creëerde problemen met execution orders enzovoort tijdens development.
 * Er moesten een aantal methods gemaakt worden voor deze methode, wat meer tijd koste- helaas was het al te laat.
 
-In onze oplossing gebruiken we het `CanvasGroup` component, waarmee we makkelijk het alpha waarde van het gehele menu kunnen aanpassen en elementen niet werkende stellen zonder ze uit te zetten met `SetActive()`.
+In onze oplossing gebruiken we het `CanvasGroup` component, waarmee we makkelijk het alpha waarde van het gehele menu kunnen aanpassen en elementen niet werkende stellen zonder ze volledig uit te zetten met `SetActive()`.
+
+## Scene Button
+
+Een [`SceneButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/SceneButton.cs) is een button die gebruikt maakt van de standaard `Button` class van Unity om met de [`TransitionPlayer`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Utility/Transitioning/TransitionPlayer.cs) van scene te wisselen wanneer het geklikt/ getapt wordt.
+
+- GIF VAN GEBRUIK
+
+### Source
+
+[`SceneButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/SceneButton.cs) class
+
+**Properties**
+
+| Variable | Access | Type | Description |
+| --- | --- | --- | --- |
+| `transitionPlayer` | `private` | `TransitionPlayer` | De gebruikte [`TransitionPlayer`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Utility/Transitioning/TransitionPlayer.cs) om van scene te wisselen. |
+| `sceneString` | `private` | `string` | `string` van de scene waar naartoe gewisseld word. _Als_ deze value leeg is, word `sceneIndex` gebruikt. |
+| `sceneIndex` | `private` | `integer` | `integer` van de scene waar naartoe gewisseld word. |
+
+## Segment Slider
+
+Een class die gebruikt maakt van `slider` om een bar te creëren die uit segmenten bestaat op basis van zijn `value` (huidige waarde) en `maxValue`.
+
+- VOORBEELD PIC
+
+### Source
+
+
 
 # Garage Scene
 
