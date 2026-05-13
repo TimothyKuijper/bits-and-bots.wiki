@@ -17,7 +17,19 @@ Tick patterns zijn een lijst van 'Ticks', iedere tick heeft een float voor Damag
 | `Damage` | `public` | `float` | Hoeveel damage deze 'attack' doet tegen de speler |
 | `Duration` | `public` | `float` | Hoelang het duurt voordat de volgende `Tick` wordt opgeroepen |
 
-Hier is een voorbeeld van een script die een `ParticleSystem` afspeelt op de maat van de TickPattern
+
+## Tick Runner
+
+De TickRunner is een script die `TickPattern`s afspeelt en een UnityEvent execute.
+
+### [`TickRunner`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/TickSystem/TickRunner.cs)
+| Variable | Access | Type | Description |
+| -- | -- | -- | -- |
+| `OnAttack` | `public` | `UnityEvent<float>` | Het UnityEvent dat wordt ge-execute als er een Tick afspeelt, met als float de damage * de damageMultiplier |
+| `tickPattern` | `private` | `TickPattern` | De ScriptableObject die wordt afgespeelt |
+| `speedMultiplier` | `private` | `TickPattern` | Met hoeveel de speed van de tick wordt vermenigvuldigt |
+| `damageMultiplier` | `private` | `TickPattern` | Met hoeveel de damage van de tick wordt vermenigvuldigt |
+| `_runTickCoroutine` | `private` | `Coroutine` | De Coroutine die de TickPattern afspeelt |
 
 <img width="366" height="436" alt="579105169-1154af3a-c622-4822-befe-306bf88d111e" src="https://github.com/user-attachments/assets/7b1b8d10-0991-41ab-80d3-9750ca1fa027" />
 
