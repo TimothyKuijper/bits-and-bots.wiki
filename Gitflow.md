@@ -13,6 +13,8 @@ Branch namen worden volledig met kleine letters geschreven zonder spaties, gebru
 ## Pull requests
 Pull requests worden alleen aangemaakt als de nieuwe feature/hotfix is getest, pull requests kunnen alleen worden gemerged door iemand *anders*, je kan niet je eigen branches mergen.
 
+Je hoeft je niet in eerste instantie te houden aan de [Code Conventions](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Conventions), zolang deze maar later worden aangepast in een improvement userstory.
+
 ## Merge conflicts
 Kies bij een merge conflict altijd voor de nieuwste files, probeer alle logica te waarborgen en zorg er voor dat er niks breekt, merge altijd eerst develop naar jouw branch voordat je een pull request maakt om merge conflicts te voorkomen
 
