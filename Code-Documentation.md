@@ -293,7 +293,7 @@ transform.MoveTo(targetPosition, 1, EaseType.InCubic);
 
 Veel variabelen zijn in makkelijk-om-te-zetten-naar-tekst data types, waardoor we direct met onze saving oplossing (thirdparty systeem [`PersistentData`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/ThirdParty/Yakapedia/PersistentData.cs)) de speler hun onderdelen kunnen opslaan.
 
-- SCREENSHOT VAN PART SCRIPTABLE OBJECT
+<img width="483" height="302" alt="image" src="https://github.com/user-attachments/assets/f70a8970-9975-4733-8150-782f49f32b1a" />
 
 ### Source
 
@@ -332,7 +332,7 @@ Er zijn 5 verschillende `PartTypes`:
 
 [Onderdelen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-system) moeten geschaald kunnen worden op de speler zijn rang zodat de speler steeds sterkere onderdelen kan verkrijgen. Daarnaast moet de rarity van een onderdeel ook geschaald worden zodat sommige onderdelen duurder dan anderen zijn. Scaling word gedaan in de class [`PartUtility`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartUtility.cs) via een statische methode, waardoor we van waar dan ook een een onderdeel omhoog of omlaag kunnen schalen. Deze class kan later eventueel ook gebruikt worden om meer behulpzame methodes te creëren voor het aanpassen van onderdelen.
 
-- SCREENSHOT VAN SCALING
+<img width="600" height="350" alt="20260402-1226-11 6294967" src="https://github.com/user-attachments/assets/82aa9eb6-5ae6-40dd-9c0a-c77274d05577" />
 
 ### Source
 
@@ -356,7 +356,7 @@ Er waren problemen met het scaling algoritme goed en eerlijk te krijgen zonder b
 
 [Onderdelen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-system) moeten kunnen worden opgeslagen in een soort collectie van verschillende soorten. Hierdoor kunnen we makkelijk alle onderdelen pakken die de game bevat, precies of willekeurig. Een [`PartCollection`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartCollection.cs) stamt net als onderdelen ook af van de `ScriptableObject` class, waardoor we in de editor makkelijk collecties van deze onderdelen kunnen maken.
 
-- SCREENSHOT VAN PART COLLECTION IN EDITOR
+<img width="480" height="301" alt="image" src="https://github.com/user-attachments/assets/f50c282c-dcc2-4e8f-bf51-5d789606b340" />
 
 ### Source
 
@@ -491,7 +491,7 @@ In onze oplossing gebruiken we het `CanvasGroup` component, waarmee we makkelijk
 
 Een [`SceneButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/SceneButton.cs) is een button die gebruikt maakt van de standaard `Button` class van Unity om met de [`TransitionPlayer`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Utility/Transitioning/TransitionPlayer.cs) van scene te wisselen wanneer het geklikt/ getapt wordt.
 
-- GIF VAN GEBRUIK
+<img width="284" height="503" alt="20260513-0757-07 6246186" src="https://github.com/user-attachments/assets/c3726946-a16a-48dd-9af5-04c145986647" />
 
 ### Source
 
@@ -508,7 +508,7 @@ Een [`SceneButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/As
 
 Een class die gebruikt maakt van `Slider` om een bar (voor bijvoorbeeld een health-bar) te creëren die uit segmenten bestaat op basis van zijn `maxValue`. Handig om `integer` waardes duidelijk te maken aan de speler.
 
-- VOORBEELD PIC
+<img width="436" height="280" alt="image" src="https://github.com/user-attachments/assets/cc5c411b-c19b-45ad-abc1-ddc6d9ab99f5" />
 
 ### Source
 
