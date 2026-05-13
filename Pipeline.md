@@ -7,6 +7,10 @@
 | Lead Art     | Cicerio   | Let op dat alle models en textures correct in Unity staan|
 | Scrum Master | Ferron    | Schrijft en checkt de Trello board, Noteert de Standup en Standdowns |
 | Klant        | Ramses    | Opdrachtgever |
+| Artist       | Renzo     | Maakt art |
+| Artist       | Delainy   | Maakt art |
+| Developer    | Noah      | Programmeur |
+| Developer    | Teffer    | Programmeur |
 
 ## Engine
 * Unity version 2023.2.22f1
