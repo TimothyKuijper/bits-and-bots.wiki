@@ -1,25 +1,26 @@
-# Language and Casing
-All assets are typed in English as it's the primary language used across assets and the engine itself.
+# Taal en Casing
+
+Alle assets zijn in het Engels
 
 
-## General Assets
+## Generieke Assets
 
-Folders are always PascalCased, same for all other Unity related files that are not art (for example everything from URP, Prefabs, ScriptableObjects, etc.)
+Mappen zijn altijd PascalCased, dit is ook het geval voor alle andere Unity gerelateerde bestanden die niet art zijn. (bijvoorbeeld alles can URP, ScriptableObjects, etc.)
 
 Scenes also follow PascalCasing, but are required to be in the root `Scenes` folder, test scene and art scenes need to be in `Scenes/Tests` and `Scenes/Art` respectively
+Scenes zijn ook altijd PascalCased, maar vereisen dat ze in de `Assets/Scenes` map staan. Test en art scenes moeten in de `Scenes/Tests` of `Scenes/Art` folder staan.
 
 
-## Development Specific Assets
+## Development Specifieke Assets
 
-All .cs (C#) files are typed in PascalCase, for example a part display example will be called `PartDisplayExample.cs`
+Alle C# scripts gebruiken PascalCasing, bijvoorbeeld `PartDisplayExample.cs`
 
-Every system and its associated scripts need to be in a seperate folder, when making a grid system, all scripts need to be in a `Grid` folder
+Ieder systeem en zijn scripts moeten in een aparte folder, als je een grid systeem maakt, moeten alle scripts in een `Grid` map
 
+## Art Specifieke Assets
 
-## Art Specific Assets
+Alle art gerelateerde assets houden zich aan `Prefix_BaseAssetName_Type_Suffix`, behalve voor Shader Graphs, die gebruiken PascalCasing. Bijvoorbeeld een blockout voor de arena scene zou `ArenaBlockout_Model` heten. Textures voor dit model zouden bijvoorbeeld `ArenaBlockout_Texture_Diffuse` en `ArenaBlockout_Texture_Roughness` heten.
 
-All art related hold to `Prefix_BaseAssetName_Type_Suffix`, except for ShaderGraphs, which use PascalCasing. For example a blockout for the arena would be called `ArenaBlockout_Model`, textures for this model could be called `ArenaBlockout_Texture_Diffuse` and `ArenaBlockout_Texture_Roughness`
+In het geval dat er test assets zijn, prefix deze met `Test_`, bijvoorbeeld `Test_ArenaBlockout_Material_InverseColors`
 
-In the case of testing materials or duplicates, prefix the asset name with `Test_`, for example `Test_ArenaBlockout_Material_InverseColors`
-
-As to not clutter filenames, we will not use asset name modifiers as described in the [Unity Style Guide](https://github.com/justinwasilenko/Unity-Style-Guide#42-asset-name-modifiers)
+Om bestanden niet een te lange naam te geven, houden wij ons niet aan de asset name modifiers als beschreven in de [Unity Style Guide](https://github.com/justinwasilenko/Unity-Style-Guide#42-asset-name-modifiers)
