@@ -1,9 +1,11 @@
 ## Branches
 
-* `main` branch
-* `develop` branch
-* `feature/` branches
-* `hotfix/` branches
+Prefix Voorbeeld | Uitleg 
+:-----------|:------------
+main                  | Op de main branch staat de huidige release versie van de game.
+develop                 | Hier zit altijd de laatste, gemergde versie van ons project in. Je kan niet pushen naar develop, je kan alleen mergen naar develop
+feature/branch-name     | Feature branches worden aangemaakt voor User Stories. De branch naam vertegenwoordigd wat de feature toevoegd. Voorbeeld: `feature/level-reloader`
+hotfix/branch-name      | Hotfix branches zijn voor kleine aanpassingen, voornamelijk gebruikt voor het fixen van bugs. Levensduur van hotfix branches is minder dan 4 dagen. Voorbeeld: `hotfix/grab-after-reload`
 
 ### Branches Aanmaken
 Nieuwe branches worden **altijd** aangemaakt met develop als basis.
@@ -17,10 +19,3 @@ Je hoeft je niet in eerste instantie te houden aan de [Code Conventions](https:/
 
 ## Merge conflicts
 Kies bij een merge conflict altijd voor de nieuwste files, probeer alle logica te waarborgen en zorg er voor dat er niks breekt, merge altijd eerst develop naar jouw branch voordat je een pull request maakt om merge conflicts te voorkomen
-
-Prefix Voorbeeld | Uitleg 
-:-----------|:------------
-main                  | Op de main branch staat de huidige release versie van de game.
-develop                 | Hier zit altijd de laatste, gemergde versie van ons project in. Je kan niet pushen naar develop, je kan alleen mergen naar develop
-feature/branch-name     | Feature branches worden aangemaakt voor User Stories. De branch naam vertegenwoordigd wat de feature toevoegd. Voorbeeld: `feature/level-reloader`
-hotfix/branch-name      | Hotfix branches zijn voor kleine aanpassingen, voornamelijk gebruikt voor het fixen van bugs. Levensduur van hotfix branches is minder dan één dag. Voorbeeld: `hotfix/grab-after-reload`
