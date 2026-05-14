@@ -75,7 +75,7 @@ Als een onderdeel kapot is kan deze slechter of beter worden op basis van de _br
 
 ## Nieuwe Onderdelen
 
-Als je een nieuw onderdeel koopt met [geld](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#money-system) word het huidige onderdeel van datzelfde type vervangen.
+Als je een nieuw onderdeel koopt met [geld](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#money-system) word het huidige onderdeel van datzelfde type vervangen. Nieuwe onderdelen worden geschaald op de huidige [rang]() van de speler.
 
 ## Visual Sheet
 
