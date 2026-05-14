@@ -1,7 +1,7 @@
 # Main Menu
 > Geschreven door Noah
 
-Zie [hier]() voor de logica van het systeem.
+Zie [hier](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#garage-scene) voor de logica van het volledige menu.
 
 ## Start Scherm
 
@@ -41,7 +41,7 @@ Origineel was de healthbar van onderdelen een herhaalde texture, waardoor het ge
 
 Het onderdelen systeem is verantwoordelijk om de speler te verbeteren buiten hun ervaring. Dit zorgt ervoor dat de spelers altijd betere onderdelen zullen halen om bijvoorbeeld een grotere voorsprong te hebben op vijanden _of_ meer zekerheid hebben van hun kracht op lange termijn.
 
-Zie [hier]() voor de logica van het systeem.
+Zie [hier](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#garage-scene) voor de logica van het systeem.
 
 ## Verschillende Onderdelen
 
@@ -50,32 +50,30 @@ Er zijn **5** verschillende soorten onderdelen, wat vast staat aan **5** onderde
 * Hoofd
 * Lichaam
 * Wapen
-* Bewegings Module
+* Beweging Module
 * CPU
-
-- FOTO COMPILATIE VAN ELK ONDERDEEL TYPE IN DE UI
 
 ## Statistieken
 
 Elk onderdeel heeft een:
 
-* Naam
+* _Naam & Kleur_ - Onbelangrijk voor gameplay. Onderscheid onderdelen van elkaar.
 * _Rarity_ - Hoe duur is een onderdeel om te kopen en onderhouden?
 * _Value_ - Hoe veel schade doet dit onderdeel?
 * _Gezondheid_ - Is mijn onderdeel kapot of niet?
 * _Break Modifier_ - Als mijn onderdeel kapot is, doe * dit de value (Dit is **niet** zichtbaar voor spelers)
 
-Zie [hier]() voor een beeld van hoe een onderdeel in het menu eruitziet.
+Zie [hier](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#garage-scene) voor een beeld van hoe een onderdeel in het menu eruitziet.
 
 ## Onderdeel Gezondheid
 
-Als een onderdeel niet meer genoeg gezondheid heeft, is deze kapot. Het kan nog gerepareerd worden maar dit kost geld op basis van hoe hoog de [rarity]() van een onderdeel is. De reden waarom een onderdeel zijn break modifier nooit laten zien wordt is puur zodat spelers verrast kunnen worden of moeten leren welk onderdeel wat kan.
+Als een onderdeel niet meer genoeg gezondheid heeft, is deze kapot. Het kan nog gerepareerd worden maar dit kost [geld](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#money-system) op basis van hoe hoog de [rarity](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#statistieken) van een onderdeel is. De reden waarom een onderdeel zijn break modifier nooit laten zien wordt is puur zodat spelers verrast kunnen worden of moeten leren welk onderdeel wat kan.
 
+Als je een onderdeel repareert wordt zijn gezondheid volledig herstelt.
 
+## Nieuwe Onderdelen
 
-## Geld
-
-Dit staat vast aan de [money system]()
+Als je een nieuw onderdeel koopt met [geld](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#money-system) word het huidige onderdeel van datzelfde type vervangen.
 
 ## Visual Sheet
 
@@ -83,9 +81,15 @@ Dit staat vast aan de [money system]()
 
 > Geschreven door Noah
 
+Zie [hier](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#money-bag) voor de logica van het systeem.
+
 ## Hoe krijg je geld?
 
+Geld wordt verkregen door middel van winnen. Als je een [gevecht]() wint krijg je geld.
+
 ## Wat kan ik met geld doen?
+
+Met geld kun je nieuwe onderdelen [kopen] of huidige [repareren](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#onderdeel-gezondheid).
 
 ### Repareren
 
