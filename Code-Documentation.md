@@ -286,12 +286,6 @@ Shaders draaien op de GPU en worden bijna constant gedraaid. Dit is gewoon een m
 
 ## [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#main-menu)
 
-## Scene
-
-Aangezien ons menu werkt als een camera die we tussen punten bewegen, is het belangrijk om de hierarchy schoon te houden en alles te sorteren tussen 2D menu en 3D achtergrond.
-
-- DIE IMAGE VAN ONENOTE
-
 ## Menu Camera Pathing
 
 In het menu navigeren we de camera naar een nieuwe plek als we op bepaalde knoppen drukken, hiervoor is de [`MenuCameraPathing`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/MenuCameraPathing.cs) class ontworpen. We gebruiken hiervoor een gewone lijst van `Transform`s en navigeren via het [`Yautl`](https://github.com/TimothyKuijper/bits-and-bots/tree/main/Assets/ThirdParty/Yautl) tween systeem hiertussen. Aangezien menu's uit en aan moeten gaan op basis van waar de camera is kunnen deze mee gegeven worden.
@@ -318,16 +312,6 @@ In het menu navigeren we de camera naar een nieuwe plek als we op bepaalde knopp
 
 Het is makkelijker om snel mee te werken en heeft uit zichzelf al zichtbare elementen in de editor. Het houd de code ook simpel en vrij om eventueel later een eigen pad systeem te implementeren. We besparen tijd met het gewoon _KISS_ (_Keep It Simple Stupid_) te houden.
 
-### Editor
-
-Onze `MenuCameraPathing` component staat op onze hoofd camera. Hier in de [`PathPoints`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#menucamerapathing) lijst slepen we de verschillende `Transform`s.
-
-- FOTO VAN DE MENUCAMERAPATHING COMPONENT
-
-Onze `pathPoints` zetten we als kinderen van een aparte `gameObject`.
-
-- FOTO VAN PATH POINTS IN HIERARCHY
-
 ## Menu Transfer Button
 
 De [`MenuTransferButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/MenuTransferButton.cs) class zorgt ervoor dat als we op deze knoppen drukken we gebruik maken van de gegeven [`MenuCameraPathing`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#menu-camera-pad) om tussen [`BaseMenu`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#base-menu)s te navigeren.
@@ -337,6 +321,36 @@ De [`MenuTransferButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/m
 **Properties**
 | Variabel | Toegang | Type | Beschrijving |
 | --- | --- | --- | --- |
+| `menuCameraPath` | `private` | `MenuCameraPathing` | De [`MenuCameraPathing`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#menu-camera-pad) die gebruikt wordt om te veranderen van menu. |
+| `cameraPoint` | `private` | `integer` | Index van het volgende punt van `menuCameraPath`. |
+| `myMenu` | `private` | `BaseMenu` | Het menu dat gesloten wordt. |
+| `nextMenu` | `private` | `BaseMenu` | Het menu dat geopend wordt. |
+
+## Menu's
+
+Alle menu's zijn afgestamd van de [`BaseMenu`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#base-menu) class om makkelijk tussen ze te wisselen. Aangezien het begin menu niet verschillende werkende elementen nodig heeft is deze zelf een `BaseMenu`.
+
+Menu's zijn in een soort _OOP_ (Object Oriented Programming) manier ontwikkelt, dit is menu's centraal op te bouwen. Het maakt het ook makkelijker om snel ze aan te passen op basis van hun huidige staat en creëert een schone scene.
+
+### Part Screen
+
+-
+
+#### [`PartScreen`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartsScreen.cs)
+
+### Part Manage Screen
+
+-
+
+#### [`PartManageScreen`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartManageScreen.cs)
+
+## Part Button
+
+-
+
+## Part Roll Button
+
+-
 
 # Transition Player
 
