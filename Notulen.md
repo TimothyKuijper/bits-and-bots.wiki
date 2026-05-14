@@ -524,7 +524,8 @@ Noah | $\color{green}{\text{Aanwezig}}$ | informatie in github wiki gezet | nog 
 Cicerio | $\color{green}{\text{Aanwezig}}$ | persoonlijke documentatie | art sheets maken van eigen werk | art sheets gemaakt |   |  
 Delainy | $\color{green}{\text{Aanwezig}}$ | persoonlijke documentatie | proberen rig enemy robot af krijgen | enemy robot rig gewerkt |   |  
 Ahmet | $\color{green}{\text{Aanwezig}}$ | lights aan arena scene geprobeerd toe te voegen | art sheets, persoonlijke documentatie | persoonlijke documentatoe |   |  
-Renzo | $\color{green}{\text{Aanwezig}}$ | intheek buas | model intheek afmaken, dan verder textures garage scene | intheek gewerkt en begonnen garage textures |   |  </details>
+Renzo | $\color{green}{\text{Aanwezig}}$ | intheek buas | model intheek afmaken, dan verder textures garage scene | intheek gewerkt en begonnen garage textures |   |  
+</details>
 
 ----------
 
