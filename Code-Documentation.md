@@ -350,7 +350,20 @@ Menu's zijn in een soort _OOP_ (Object Oriented Programming) manier ontwikkelt, 
 
 ## Part Roll Button
 
--
+De [`PartRollButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartRollButton.cs) is een knop waar als op gedrukt wordt een willekeurig onderdeel pakt uit de gegeven [`PartCollection`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-collection) en deze geeft aan [`PartScreen`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-screen) om te laten zien.
+
+- GIF VAN PART ROLL BUTTON DIE INGEDRUKT WORDT
+
+### [`PartRollButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartRollButton.cs)
+
+**Properties**
+| Variabel | Toegang | Type | Beschrijving |
+| --- | --- | --- | --- |
+| `cost` | `private` | `integer` | Hoe veel geld het rollen voor een nieuw onderdeel kost. |
+| `partCollection` | `private` | `PartCollection` | De `PartCollection` waar een willekeurig onderdeel uit gepakt wordt. |
+| `partScreen` | `private` | `PartScreen` | De `PartScreen` waar [`ComparePart(part)`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartsScreen.cs#L54) op geroepen word. |
+| `OnEnough` | `public` | `UnityEvent` | Invoked wanneer de speler genoeg geld heeft. |
+| `OnNotEnough` | `public` | `UnityEvent` | Invoked wanneer de speler **niet** genoeg geld heeft. |
 
 # Transition Player
 
