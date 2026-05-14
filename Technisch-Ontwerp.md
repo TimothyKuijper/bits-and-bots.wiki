@@ -89,11 +89,11 @@ Geld wordt verkregen door middel van winnen. Als je een [gevecht]() wint krijg j
 
 ## Wat kan ik met geld doen?
 
-Met geld kun je nieuwe onderdelen [kopen] of huidige [repareren](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#onderdeel-gezondheid).
+Met geld kun je nieuwe onderdelen [kopen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#nieuwe-onderdelen) of huidige [repareren](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#onderdeel-gezondheid).
 
-### Repareren
+## Hoe houd ik mijn geld?
 
-### Nieuwe Onderdelen Kopen
+-
 
 ## Visual Sheet
 
