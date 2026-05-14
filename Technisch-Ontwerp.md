@@ -31,4 +31,22 @@ In het geval dat een speler rolt voor een nieuw onderdeel zult ditzelfde scherm 
 
 Origineel was de healthbar van onderdelen een herhaalde texture, waardoor het geen definitieve lengte had. Je zag het verschil via kleuren in de bar. Dit vonden sommigen moeilijk te lezen dus het werd vervangen met een bar die in segmenten gezet word en gepropt in de lengte van het element, samen met cijfer elementen die het verschil laten zien tussen het oude en het nieuwe onderdeel.
 
+## Visual Sheet
+
+# Part System
+
+> Geschreven door Noah
+
+## Systeem
+
+## Visual Sheet
+
+# Money System
+
+> Geschreven door Noah
+
+## Systeem
+
+## Visual Sheet
+
 
