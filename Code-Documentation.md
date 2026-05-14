@@ -7,13 +7,13 @@ Tick patterns zijn een lijst van 'Ticks', iedere tick heeft een float voor Damag
 <img width="340" height="410" alt="image" src="https://github.com/user-attachments/assets/28a7dd25-a629-4ecb-b0da-6421a333c99c" />
 
 ### [`TickPattern`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/TickSystem/TickPattern.cs)
-**Properties**
+#### Properties
 | Variabel | Toegang | Type | Beschrijving |
 | --- | --- | --- | --- |
 | `Ticks` | `public` | `List<Tick>` | Een lijst aan ticks |
 
 ### [`Tick`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/TickSystem/Tick.cs)
-**Properties**
+#### Properties
 | Variabel | Toegang | Type | Beschrijving |
 | --- | --- | --- | --- |
 | `Damage` | `public` | `float` | Hoeveel damage deze 'attack' doet tegen de speler |
@@ -27,7 +27,7 @@ De TickRunner is een script die `TickPattern`s afspeelt en een UnityEvent execut
 <img width="366" height="436" alt="579105169-1154af3a-c622-4822-befe-306bf88d111e" src="https://github.com/user-attachments/assets/7b1b8d10-0991-41ab-80d3-9750ca1fa027" />
 
 ### [`TickRunner`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/TickSystem/TickRunner.cs)
-**Properties**
+#### Properties
 | Variabel | Toegang | Type | Beschrijving |
 | --- | --- | --- | --- |
 | `OnAttack` | `public` | `UnityEvent<float>` | Het UnityEvent dat wordt ge-execute als er een Tick afspeelt, met als float de damage * de damageMultiplier |
@@ -52,7 +52,7 @@ Veel variabelen zijn in makkelijk-om-te-zetten-naar-tekst data types, waardoor w
 
 ### [`Part`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Part.cs)
 
-**Properties**
+#### Properties
 | Variabel | Toegang | Type | Beschrijving |
 | --- | --- | --- | --- |
 | `PartType` | `public` | `enum` | `Enum` dat alle types bevat die een onderdeel kan zijn. Reden hiervoor is om een web van inheritence te voorkomen en makkelijk is om aan te passen in editor. | 
@@ -76,7 +76,7 @@ Er zijn 5 verschillende `PartTypes`:
 * MovementModule
 * Cpu
 
-**Methods**
+#### Methods
 | Method | Toegang | Return | Beschrijving |
 | --- | --- | --- | --- |
 | `GetPartValue()` | `public` | `float` | De huidige damage (value) die een onderdeel kan doen. Als het onderdeel kapot is wordt het * BreakModifier gedaan. |
@@ -89,12 +89,12 @@ Er zijn 5 verschillende `PartTypes`:
 
 ### [`PartUtility`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartUtility.cs)
 
-**Properties**
+#### Properties
 | Variabel | Toegang | Type | Beschrijving |
 | --- | --- | --- | --- |
 | `ScalingScale` | `private constant` | `float` | De intensiteit van het opschalen van een onderdeel. |
 
-**Methods**
+#### Methods
 | Method | Toegang | Return | Beschrijving |
 | --- | --- | --- | --- |
 | `ScalePart(part, scaling)` | `public static` | `Part` | Scaled het gegeven onderdeel met de gegeven scaling. De teruggegeven waarde is het product hiervan. |
@@ -111,11 +111,11 @@ Er waren problemen met het scaling algoritme goed en eerlijk te krijgen zonder b
 
 ### [`PartCollection`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/PartCollection.cs)
 
-**Properties**
+#### Properties
 
 Het belangrijkste van de variabelen is de `Parts` property, wat de algemene lijst is van een `PartCollection`. Deze is `public` en zichtbaar in de editor. Daarnaast hebben we voor elke soort [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part) een `private` lijst die gebruikt worden om elk onderdeel van de algemene lijst te sorteren via hun type.
 
-**Methods**
+#### Methods
 | Method | Toegang | Return | Beschrijving |
 | --- | --- | --- | --- |
 | `ReorderTypes()` | `private` | `void` | Zet alle onderdelen in Parts in hun eigen gesorteerde lijst door type. Elke keer dat de `PartCollection` word aangepast in de editor word deze methode aangeroepen. |
@@ -131,11 +131,11 @@ Robots zijn een container van verschillende [onderdelen](https://github.com/Timo
 
 ### [`Robot`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs)
 
-**Properties**
+#### Properties
 
 Voor elk onderdeel op basis van [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part) is er een `private` property en een public `setget`.
 
-**Methods**
+#### Methods
 | Method | Toegang | Return | Beschrijving |
 | --- | --- | --- | --- |
 | `GetTotalRarity()` | `public` | `integer` | Geeft de totale rarity van alle onderdelen in de robot bij elkaar terug. |
@@ -147,11 +147,11 @@ De [`RobotBuilder`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/As
 
 ### [`RobotBuilder`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/RobotBuilder.cs)
 
-**Properties**
+#### Properties
 
 Elke [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part) heeft zijn eigen `private constant` key string voor de savefile en een default part object.
 
-**Methods**
+#### Methods
 | Method | Toegang | Return | Beschrijving |
 | --- | --- | --- | --- |
 | `LoadRobot()` | `public` | `Robot` | Geeft een [`Robot`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs) terug bestaand uit onderdelen uit de savefile. Als er niks in de savefile staat worden de default onderdelen geladen. |
@@ -177,14 +177,14 @@ De [`MoneyBag`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets
 
 Waarom de naam `MoneyBag`? Deze vraag werd aan ons voorgeschoteld, en ons antwoord: het is geen wallet omdat het geen pasjes bevat!
 
-**Properties**
+#### Properties
 | Variabel | Toegang | Type | Beschrijving |
 | --- | --- | --- | --- |
 | `MoneyKey` | `private constant` | `string` | De key in de savefile van het geld. |
 | `BaseMoneyAmount` | `private constant` | `integer` | Het standaard hoeveelheid geld van de speler als hun het spel beginnen voor de eerste keer. |
 | `CurrentMoney` | `public static get` | `integer` | Het huidige aantal geld van de speler. |
 
-**Methods**
+#### Methods
 | Method | Toegang | Return | Beschrijving |
 | --- | --- | --- | --- |
 | `Add(amount)` | `public static` | `void` | Voegt het `amount` toe aan het huidige hoeveelheid geld van de speler. |
@@ -200,8 +200,7 @@ Waarom de naam `MoneyBag`? Deze vraag werd aan ons voorgeschoteld, en ons antwoo
 De [`BaseMenu`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/BaseMenu.cs) class is ontworpen om als het hoofd object van een menu te dienen. Hiermee kun je het menu in zijn geheel vervagen om het te verstoppen of te laten zien via een simpele method.
 
 ### [`BaseMenu`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/BaseMenu.cs)
-
-**Properties**
+#### Properties
 | Variabel | Toegang | Type | Beschrijving |
 | --- | --- | --- | --- |
 | `startInactive` | `private` | `bool` | Of de menu op start van de scene uit moet staan. |
@@ -213,7 +212,7 @@ De [`BaseMenu`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets
 | `_canvasGroup` | `private` | `CanvasGroup` | Het `CanvasGroup` component dat gebruikt wordt om het gehele menu te vervagen. |
 | `_isTransitioning` | `private` | `bool` | `true` tijdens het vagen van het menu. |
 
-**Methods**
+#### Methods
 | Method | Toegang | Return | Beschrijving |
 | --- | --- | --- | --- |
 | `ShowMenu()` | `public` | `void` | Vaagt het menu in om het te laten zien. |
@@ -238,7 +237,7 @@ Een [`SceneButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/As
 
 ### [`SceneButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/SceneButton.cs)
 
-**Properties**
+#### Properties
 | Variabel | Toegang | Type | Beschrijving |
 | --- | --- | --- | --- |
 | `transitionPlayer` | `private` | `TransitionPlayer` | De gebruikte [`TransitionPlayer`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Utility/Transitioning/TransitionPlayer.cs) om van scene te wisselen. |
@@ -253,14 +252,14 @@ Een class die gebruikt maakt van `Slider` om een bar (voor bijvoorbeeld een heal
 
 ### [`SegmentSlider`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/SegmentSlider.cs)
 
-**Properties**
+#### Properties
 | Variabel | Toegang | Type | Beschrijving |
 | --- | --- | --- | --- |
 | `fillImage` | `private` | `Image` | De texture van de bar die door **2** segmenten gedeeld word. |
 | `_slider` | `private` | `Slider` | `Slider` die gebruikt word voor de bar. |
 | `_rectTransform` | `private` | `RectTransform` | Het `RectTransform` componnent van de gehele `Slider`. |
 
-**Methods**
+#### Methods
 | Method | Toegang | Return | Beschrijving |
 | --- | --- | --- | --- |
 | `SetSegments()` | `public` | `void` | Gebruikt de `fillImage` om de `Slider` zijn texture correct te zetten en delen op basis van de max waarde. Word ook aangeroepen telkens als de waarde van de `Slider` verandert; als de `maxValue` aangepast wordt en `value` ligt daarboven schalen we de texture automatisch hierdoor. |
@@ -277,7 +276,7 @@ Shaders draaien op de GPU en worden bijna constant gedraaid. Dit is gewoon een m
 
 `WorldButton` gebruikt de `IPointerDownHandler` interface om als knop te werken.
 
-**Properties**
+#### Properties
 | Variabel | Toegang | Type | Beschrijving |
 | --- | --- | --- | --- |
 | `OnPressed` | `public` | `UnityEvent` | Word aangeroepen wanneer de knop is ingedrukt. |
@@ -297,7 +296,7 @@ In het menu navigeren we de camera naar een nieuwe plek als we op bepaalde knopp
 
 ### [`MenuCameraPathing`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/MenuCameraPathing.cs)
 
-**Properties**
+#### Properties
 | Variabel | Toegang | Type | Beschrijving |
 | --- | --- | --- | --- |
 | `pathPoints` | `private` | `List<Transform>` | De `Transforms` waartussen de camera beweegt. |
@@ -306,7 +305,7 @@ In het menu navigeren we de camera naar een nieuwe plek als we op bepaalde knopp
 | `startAtFirst` | `private` | `bool` | Of de camera op de plek van de eerste `Transform` in de lijst begint. |
 | `_isTransitioning` | `private` | `bool` | Of de camera momenteel in een transitie beweging zit. |
 
-**Methods**
+#### Methods
 | Method | Toegang | Return | Beschrijving |
 | --- | --- | --- | --- |
 | `MoveToPosition(transIndex, starterMenu, endMenu)` | `private` | `void` | Beweegt de camera naar de meegegeven index van die `Transform`. Roept `HideMenu()` op [`BaseMenu`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#base-menu) `starterMenu` en `ShowMenu()` op `endMenu` wanneer de transitie klaar is. |
@@ -321,7 +320,7 @@ De [`MenuTransferButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/m
 
 ### [`MenuTransferButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/MenuTransferButton.cs)
 
-**Properties**
+#### Properties
 | Variabel | Toegang | Type | Beschrijving |
 | --- | --- | --- | --- |
 | `menuCameraPath` | `private` | `MenuCameraPathing` | De [`MenuCameraPathing`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#menu-camera-pad) die gebruikt wordt om te veranderen van menu. |
@@ -359,7 +358,7 @@ De [`PartRollButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/
 
 ### [`PartRollButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartRollButton.cs)
 
-**Properties**
+#### Properties
 | Variabel | Toegang | Type | Beschrijving |
 | --- | --- | --- | --- |
 | `cost` | `private` | `integer` | Hoe veel geld het rollen voor een nieuw onderdeel kost. |
@@ -376,13 +375,13 @@ De [`TransitionPlayer`](https://github.com/TimothyKuijper/bits-and-bots/blob/mai
 
 ### [`TransitionPlayer`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Utility/Transitioning/TransitionPlayer.cs)
 
-**Properties**
+#### Properties
 | Variabel | Toegang | Type | Beschrijving |
 | --- | --- | --- | --- |
 | `_eventSystem` | `private` | `EventSystem` | Het `EventSystem` in de scene. Wordt benut om menu input uit te zetten tijdens het wisselen van scene.
 | `_transition` | `private` | `Transition` | De `Wiper` transition object in de scene. |
 
-**Methods**
+#### Methods
 | Method | Toegang | Return | Beschrijving |
 | --- | --- | --- | --- |
 | `TransitionToScene(nextScene)` | `public` | `void` | Kan aangeroepen worden om van scene te wisselen. Kan een `string` _of_ `integer` nemen. |
