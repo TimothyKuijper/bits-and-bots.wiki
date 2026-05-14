@@ -7,13 +7,13 @@ Tick patterns zijn een lijst van 'Ticks', iedere tick heeft een float voor Damag
 <img width="340" height="410" alt="image" src="https://github.com/user-attachments/assets/28a7dd25-a629-4ecb-b0da-6421a333c99c" />
 
 ### [`TickPattern`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/TickSystem/TickPattern.cs)
-| Variable | Access | Type | Description |
-| -- | -- | -- | -- |
+| Variabel | Toegang | Type | Beschrijving |
+| --- | --- | --- | --- |
 | `Ticks` | `public` | `List<Tick>` | Een lijst aan ticks |
 
 ### [`Tick`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/TickSystem/Tick.cs)
-| Variable | Access | Type | Description |
-| -- | -- | -- | -- |
+| Variabel | Toegang | Type | Beschrijving |
+| --- | --- | --- | --- |
 | `Damage` | `public` | `float` | Hoeveel damage deze 'attack' doet tegen de speler |
 | `Duration` | `public` | `float` | Hoelang het duurt voordat de volgende `Tick` wordt opgeroepen |
 
@@ -23,8 +23,8 @@ Tick patterns zijn een lijst van 'Ticks', iedere tick heeft een float voor Damag
 De TickRunner is een script die `TickPattern`s afspeelt en een UnityEvent execute.
 
 ### [`TickRunner`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/TickSystem/TickRunner.cs)
-| Variable | Access | Type | Description |
-| -- | -- | -- | -- |
+| Variabel | Toegang | Type | Beschrijving |
+| --- | --- | --- | --- |
 | `OnAttack` | `public` | `UnityEvent<float>` | Het UnityEvent dat wordt ge-execute als er een Tick afspeelt, met als float de damage * de damageMultiplier |
 | `tickPattern` | `private` | `TickPattern` | De ScriptableObject die wordt afgespeelt |
 | `speedMultiplier` | `private` | `TickPattern` | Met hoeveel de speed van de tick wordt vermenigvuldigt |
