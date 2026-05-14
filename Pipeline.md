@@ -33,13 +33,13 @@
 
 ## Development Implementation
 
-Code wordt gemaakt in een _feature/feature-naam_ of `hotfix/hotfix-naam` branch, die wordt **alleen** door middel van een pull request gemerged in de [develop](https://github.com/TimothyKuijper/bits-and-bots/tree/develop) branch.
+Code wordt gemaakt in een `feature/feature-naam` of `hotfix/hotfix-naam` branch, die wordt **alleen** door middel van een pull request gemerged in de [develop](https://github.com/TimothyKuijper/bits-and-bots/tree/develop) branch.
 
 [main](https://github.com/TimothyKuijper/bits-and-bots/tree/main) branch wordt **alleen** gebruikt voor releases, waar alle code werkt en het spel speelbaar is.
 
 ## Art Implementation
 
-Art wordt via een _feature/art-naam_ branch gepusht, waarna een merge request naar [develop](https://github.com/TimothyKuijper/bits-and-bots/tree/develop) gemaakt kan worden waar anderen checken of het aan de [asset conventions](https://github.com/TimothyKuijper/bits-and-bots/wiki/Asset-Conventions) voldoet.
+Art wordt via een `feature/art-naam` branch gepusht, waarna een merge request naar [develop](https://github.com/TimothyKuijper/bits-and-bots/tree/develop) gemaakt kan worden waar anderen checken of het aan de [asset conventions](https://github.com/TimothyKuijper/bits-and-bots/wiki/Asset-Conventions) voldoet.
 
 Art wordt in kleine delen gepusht om snel in de game te komen.
 
