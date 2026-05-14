@@ -1,6 +1,8 @@
 # Main Menu
 > Geschreven door Noah
 
+Zie [hier]() voor de logica van het systeem.
+
 ## Start Scherm
 
 Het start scherm is altijd het start punt van de speler als hun de game openen of terug komen na een gevecht. Hier kun je weer een gevecht starten, je robot aanpassen of wat opties veranderen.
@@ -37,7 +39,43 @@ Origineel was de healthbar van onderdelen een herhaalde texture, waardoor het ge
 
 > Geschreven door Noah
 
-## Systeem
+Het onderdelen systeem is verantwoordelijk om de speler te verbeteren buiten hun ervaring. Dit zorgt ervoor dat de spelers altijd betere onderdelen zullen halen om bijvoorbeeld een grotere voorsprong te hebben op vijanden _of_ meer zekerheid hebben van hun kracht op lange termijn.
+
+Zie [hier]() voor de logica van het systeem.
+
+## Verschillende Onderdelen
+
+Er zijn **5** verschillende soorten onderdelen, wat vast staat aan **5** onderdelen waar de robot van de speler uit bestaat. Elk heeft dezelfde soort statistieken maar kan verschillen met anderen in zijn klas.
+
+* Hoofd
+* Lichaam
+* Wapen
+* Bewegings Module
+* CPU
+
+- FOTO COMPILATIE VAN ELK ONDERDEEL TYPE IN DE UI
+
+## Statistieken
+
+Elk onderdeel heeft een:
+
+* Naam
+* _Rarity_ - Hoe duur is een onderdeel om te kopen en onderhouden?
+* _Value_ - Hoe veel schade doet dit onderdeel?
+* _Gezondheid_ - Is mijn onderdeel kapot of niet?
+* _Break Modifier_ - Als mijn onderdeel kapot is, doe * dit de value (Dit is **niet** zichtbaar voor spelers)
+
+Zie [hier]() voor een beeld van hoe een onderdeel in het menu eruitziet.
+
+## Onderdeel Gezondheid
+
+Als een onderdeel niet meer genoeg gezondheid heeft, is deze kapot. Het kan nog gerepareerd worden maar dit kost geld op basis van hoe hoog de [rarity]() van een onderdeel is. De reden waarom een onderdeel zijn break modifier nooit laten zien wordt is puur zodat spelers verrast kunnen worden of moeten leren welk onderdeel wat kan.
+
+
+
+## Geld
+
+Dit staat vast aan de [money system]()
 
 ## Visual Sheet
 
@@ -45,7 +83,13 @@ Origineel was de healthbar van onderdelen een herhaalde texture, waardoor het ge
 
 > Geschreven door Noah
 
-## Systeem
+## Hoe krijg je geld?
+
+## Wat kan ik met geld doen?
+
+### Repareren
+
+### Nieuwe Onderdelen Kopen
 
 ## Visual Sheet
 
