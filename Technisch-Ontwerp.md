@@ -1,7 +1,7 @@
 # Main Menu
 > Geschreven door Noah
 
-Zie [hier](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#garage-scene) voor de logica van het volledige menu.
+## [Code](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#garage-scene)
 
 ## Start Scherm
 
@@ -41,7 +41,7 @@ Origineel was de healthbar van onderdelen een herhaalde texture, waardoor het ge
 
 Het onderdelen systeem is verantwoordelijk om de speler te verbeteren buiten hun ervaring. Dit zorgt ervoor dat de spelers altijd betere onderdelen zullen halen om bijvoorbeeld een grotere voorsprong te hebben op vijanden _of_ meer zekerheid hebben van hun kracht op lange termijn.
 
-Zie [hier](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-system) voor de logica van het systeem.
+## [Code](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-system)
 
 ## Verschillende Onderdelen
 
@@ -83,7 +83,7 @@ Als je een nieuw onderdeel koopt met [geld](https://github.com/TimothyKuijper/bi
 
 > Geschreven door Noah
 
-Zie [hier](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#money-bag) voor de logica van het systeem.
+## [Code](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#money-bag)
 
 ## Hoe krijg je geld?
 
