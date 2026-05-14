@@ -466,6 +466,20 @@ Delainy | $\color{green}{\text{Aanwezig}}$ | documentatie | documentatie | docum
 Ahmet | $\color{green}{\text{Aanwezig}}$ | arena scene | arena scene | arena scene lights |   |  
 Renzo | $\color{green}{\text{Aanwezig}}$ | persoonlijke documentatie | persoonlijke documentatie | aan intheek gewerkt BUAS |   |  
 
+
+### 12 Mei
+
+Naam | Status | Gisteren gedaan | Vandaag doen | Vandaag gedaan | Notities Standup | Notities Standdown
+-- | -- | -- | -- | -- | -- | --
+Timothy | $\color{orange}{\text{Te laat}}$ | oob issue opgelost match 3 | naar andere bugs kijken | tweens aan vallende tiles toegevoegd |   |  
+Ferron | $\color{green}{\text{Aanwezig}}$ | Wiki docs | meer wiki docs, asset conventions en gameplay features | meer docs vertaald en tick system doc gemaakt |   |  
+Teffer | $\color{orange}{\text{Te laat}}$ | rank system afgemaakt | docs | docs |   |  
+Noah | $\color{green}{\text{Aanwezig}}$ | informatie in github wiki gezet | nog meer feature docs! voor de part system | polish voor documentatie |   |  
+Cicerio | $\color{green}{\text{Aanwezig}}$ | persoonlijke documentatie | art sheets maken van eigen werk | art sheets gemaakt |   |  
+Delainy | $\color{green}{\text{Aanwezig}}$ | persoonlijke documentatie | proberen rig enemy robot af krijgen | enemy robot rig gewerkt |   |  
+Ahmet | $\color{green}{\text{Aanwezig}}$ | lights aan arena scene geprobeerd toe te voegen | art sheets, persoonlijke documentatie | persoonlijke documentatoe |   |  
+Renzo | $\color{green}{\text{Aanwezig}}$ | intheek buas | model intheek afmaken, dan verder textures garage scene | intheek gewerkt en begonnen garage textures |   |  
+
 ----------
 
 # Retrospectief
