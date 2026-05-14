@@ -67,9 +67,11 @@ Zie [hier](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentati
 
 ## Onderdeel Gezondheid
 
-Als een onderdeel niet meer genoeg gezondheid heeft, is deze kapot. Het kan nog gerepareerd worden maar dit kost [geld](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#money-system) op basis van hoe hoog de [rarity](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#statistieken) van een onderdeel is. De reden waarom een onderdeel zijn break modifier nooit laten zien wordt is puur zodat spelers verrast kunnen worden of moeten leren welk onderdeel wat kan.
+Als een onderdeel niet meer genoeg gezondheid heeft, is deze kapot. Het kan nog gerepareerd worden maar dit kost [geld](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#money-system) op basis van hoe hoog de [rarity](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#statistieken) van een onderdeel is. 
 
 Als je een onderdeel repareert wordt zijn gezondheid volledig herstelt.
+
+Als een onderdeel kapot is kan deze slechter of beter worden op basis van de _break modifier_ stat. De reden waarom een onderdeel zijn break modifier nooit laten zien wordt is puur zodat spelers verrast kunnen worden of moeten leren welk onderdeel wat kan.
 
 ## Nieuwe Onderdelen
 
