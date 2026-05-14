@@ -22,6 +22,8 @@ Tick patterns zijn een lijst van 'Ticks', iedere tick heeft een float voor Damag
 
 De TickRunner is een script die `TickPattern`s afspeelt en een UnityEvent execute.
 
+<img width="366" height="436" alt="579105169-1154af3a-c622-4822-befe-306bf88d111e" src="https://github.com/user-attachments/assets/7b1b8d10-0991-41ab-80d3-9750ca1fa027" />
+
 ### [`TickRunner`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/TickSystem/TickRunner.cs)
 | Variabel | Toegang | Type | Beschrijving |
 | --- | --- | --- | --- |
@@ -30,12 +32,6 @@ De TickRunner is een script die `TickPattern`s afspeelt en een UnityEvent execut
 | `speedMultiplier` | `private` | `TickPattern` | Met hoeveel de speed van de tick wordt vermenigvuldigt |
 | `damageMultiplier` | `private` | `TickPattern` | Met hoeveel de damage van de tick wordt vermenigvuldigt |
 | `_runTickCoroutine` | `private` | `Coroutine` | De Coroutine die de TickPattern afspeelt |
-
-<img width="366" height="436" alt="579105169-1154af3a-c622-4822-befe-306bf88d111e" src="https://github.com/user-attachments/assets/7b1b8d10-0991-41ab-80d3-9750ca1fa027" />
-
-<br>
-<br>
-<br>
 
 # Match 3
 
