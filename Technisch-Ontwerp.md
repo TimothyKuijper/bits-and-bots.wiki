@@ -63,7 +63,7 @@ Elk onderdeel heeft een:
 * _Gezondheid_ - Is mijn onderdeel kapot of niet?
 * _Break Modifier_ - Als mijn onderdeel kapot is, doe * dit de value (Dit is **niet** zichtbaar voor spelers)
 
-Zie [hier](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#garage-scene) voor een beeld van hoe een onderdeel in het menu eruitziet.
+Zie [hier](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#onderdelen-management-scherm) voor een beeld van hoe een onderdeel in het menu eruitziet.
 
 ## Onderdeel Gezondheid
 
