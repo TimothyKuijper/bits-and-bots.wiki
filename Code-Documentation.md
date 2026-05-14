@@ -286,6 +286,38 @@ Shaders draaien op de GPU en worden bijna constant gedraaid. Dit is gewoon een m
 
 ## [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#main-menu)
 
+## Scene
+
+-
+
+## Menu Camera Pad
+
+In het menu navigeren we de camera naar een nieuwe plek als we op bepaalde knoppen drukken, hiervoor is de [`MenuCameraPathing`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/MenuCameraPathing.cs) class ontworpen. We gebruiken hiervoor een gewone lijst van `Transform`s en navigeren via het [`Yautl`](https://github.com/TimothyKuijper/bits-and-bots/tree/main/Assets/ThirdParty/Yautl) tween systeem hiertussen. Aangezien menu's uit en aan moeten gaan op basis van waar de camera is kunnen deze mee gegeven worden.
+
+### [`MenuCameraPathing`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/MenuCameraPathing.cs)
+
+**Properties**
+| Variabel | Toegang | Type | Beschrijving |
+| --- | --- | --- | --- |
+| `pathPoints` | `private` | `List<Transform>` | De `Transforms` waartussen de camera beweegt. |
+| `speed` | `private` | `float` | Snelheid waarmee de camera beweegt. |
+| `easeType` | `private` | `EaseType` | Easing op het bewegen van de camera. |
+| `startAtFirst` | `private` | `bool` | Of de camera op de plek van de eerste `Transform` in de lijst begint. |
+| `_isTransitioning` | `private` | `bool` | Of de camera momenteel in een transitie beweging zit. |
+
+**Methods**
+| Method | Toegang | Return | Beschrijving |
+| --- | --- | --- | --- |
+| `MoveToPosition(transIndex, starterMenu, endMenu)` | `private` | `void` | Beweegt de camera naar de meegegeven index van die `Transform`. Roept `HideMenu()` op [`BaseMenu`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#base-menu) `starterMenu` en `ShowMenu()` op `endMenu` wanneer de transitie klaar is. |
+
+### Waarom Transforms?
+
+Het is makkelijker om snel mee te werken en heeft uit zichzelf al zichtbare elementen in de editor. Het houd de code ook simpel en vrij om eventueel later een eigen pad systeem te implementeren.
+
+### Editor
+
+
+
 # Transition Player
 
 > Gemaakt en geschreven door Noah
