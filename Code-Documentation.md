@@ -330,7 +330,7 @@ De [`MenuTransferButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/m
 
 Alle menu's zijn afgestamd van de [`BaseMenu`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#base-menu) class om makkelijk tussen ze te wisselen. Aangezien het begin menu niet verschillende werkende elementen nodig heeft is deze zelf een `BaseMenu`.
 
-Menu's zijn in een soort _OOP_ (Object Oriented Programming) manier ontwikkelt, dit is menu's centraal op te bouwen. Het maakt het ook makkelijker om snel ze aan te passen op basis van hun huidige staat en creëert een schone scene.
+Menu's zijn in een soort _OOP_ (Object Oriented Programming) manier ontwikkelt, dit is om menu's centraal op te bouwen. Het maakt het ook makkelijker om snel ze aan te passen op basis van hun huidige staat en creëert een schone scene.
 
 ### Part Screen
 
