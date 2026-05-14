@@ -110,7 +110,7 @@ Er waren problemen met het scaling algoritme goed en eerlijk te krijgen zonder b
 
 **Properties**
 
-Het belangrijkste van de variabelen is de `Parts` property, wat de algemene lijst is van een `PartCollection`. Deze is `public` en zichtbaar in de editor. Daarnaast hebben we voor elke soort [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) een `private` lijst die gebruikt worden om elk onderdeel van de algemene lijst te sorteren via hun type.
+Het belangrijkste van de variabelen is de `Parts` property, wat de algemene lijst is van een `PartCollection`. Deze is `public` en zichtbaar in de editor. Daarnaast hebben we voor elke soort [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part) een `private` lijst die gebruikt worden om elk onderdeel van de algemene lijst te sorteren via hun type.
 
 **Methods**
 | Method | Toegang | Return | Beschrijving |
@@ -124,19 +124,19 @@ Het belangrijkste van de variabelen is de `Parts` property, wat de algemene lijs
 
 ## Robot
 
-Robots zijn een container van verschillende [onderdelen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-system) met één slot per [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source). Een [Robot](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs) is een volledig eigen class om nutteloze overhead te voorkomen.
+Robots zijn een container van verschillende [onderdelen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-system) met één slot per [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part). Een [Robot](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs) is een volledig eigen class om nutteloze overhead te voorkomen.
 
 ### [`Robot`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/PartSystem/Robot.cs)
 
 **Properties**
 
-Voor elk onderdeel op basis van [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) is er een `private` property en een public `setget`.
+Voor elk onderdeel op basis van [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part) is er een `private` property en een public `setget`.
 
 **Methods**
 | Method | Toegang | Return | Beschrijving |
 | --- | --- | --- | --- |
 | `GetTotalRarity()` | `public` | `integer` | Geeft de totale rarity van alle onderdelen in de robot bij elkaar terug. |
-| `GetTotalValue()` | `public` | `float` | Geeft de totale value van alle onderdelen in de robot bij elkaar terug. Gebruikt de methode [GetPartValue()](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) van onderdelen zodat hun gezondheid benut wordt in de berekening. |
+| `GetTotalValue()` | `public` | `float` | Geeft de totale value van alle onderdelen in de robot bij elkaar terug. Gebruikt de methode [GetPartValue()](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part) van onderdelen zodat hun gezondheid benut wordt in de berekening. |
 
 ## Robot Builder
 
@@ -146,7 +146,7 @@ De [`RobotBuilder`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/As
 
 **Properties**
 
-Elke [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#source) heeft zijn eigen `private constant` key string voor de savefile en een default part object.
+Elke [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part) heeft zijn eigen `private constant` key string voor de savefile en een default part object.
 
 **Methods**
 | Method | Toegang | Return | Beschrijving |
