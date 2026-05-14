@@ -2,10 +2,10 @@
 
 | Rol          | Naam | Beschrijving |
 |--------------|--------|-------------|
-| Product Owner| Ahmet     | Communicatie met de klant |
-| Lead Dev     | Timothy   | List all new or modified files|
-| Lead Art     | Cicerio   | Let op dat alle models en textures correct in Unity staan|
-| Scrum Master | Ferron    | Schrijft en checkt de Trello board, Noteert de Standup en Standdowns |
+| Artist / Product Owner | Ahmet     | Communicatie met de klant |
+| Developer / Lead Dev     | Timothy   | Checkt of code zich houdt aan de Code Conventies voordat MR's gemerged worden |
+| Artist / Lead Art     | Cicerio   | Let op dat alle models en textures correct in Unity staan|
+| Developer / Scrum Master | Ferron    | Schrijft en checkt de Trello board, Noteert de Standup en Standdowns |
 | Artist       | Renzo     | Maakt art |
 | Artist       | Delainy   | Maakt art |
 | Developer    | Noah      | Programmeur |
