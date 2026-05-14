@@ -12,6 +12,13 @@
 | Developer    | Noah      | Programmeur |
 | Developer    | Teffer    | Programmeur |
 
+## Externe Rollen
+
+| Rol          | Naam | Beschrijving |
+|--------------|--------|-------------|
+| Klant        | Ramses    | Opdrachtgever |
+| Examinator   | Erwin     | Beoordelaar |
+
 ## Programmas
 
 | Naam | Versie | Beschrijving |
