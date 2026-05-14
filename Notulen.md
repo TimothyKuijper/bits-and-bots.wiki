@@ -2,7 +2,8 @@
 
 ## Week 1: 18/3 - 20/3
 
-### 18 Maart
+<details>
+<summary>18 Maart</summary>
 
 | Naam    | Status                                    | Gisteren gedaan | Vandaag doen                                          | Vandaag gedaan                             | Notities Standup | Notities Standdown |
 | ------- | ----------------------------------------- | --------------- | ----------------------------------------------------- | ------------------------------------------ | ---------------- | ------------------ |
@@ -14,8 +15,10 @@
 | Delainy | $\color{green}{\text{Aanwezig}}$ |                 | Documentatie artists opzetten en game ideeën bedenken | Game ideeën bedacht en uitgewerkt          |                  |                    |
 | Ahmet   | $\color{green}{\text{Aanwezig}}$ |                 | Documentatie artists opzetten en game ideeën bedenken | Game ideeën bedacht en uitgewerkt          |                  |                    |
 | Renzo   | $\color{green}{\text{Aanwezig}}$ |                 | Documentatie artists opzetten en game ideeën bedenken | Game ideeën bedacht en uitgewerkt          |                  |                    |
+</details>
 
-### 19 Maart
+<details>
+<summary>19 Maart</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                           | Vandaag doen                                                           | Vandaag gedaan                                                | Notities Standup | Notities Standdown |
 | ------- | ----------------------------------------- | ----------------------------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------- | ---------------- | ------------------ |
@@ -27,8 +30,10 @@
 | Delainy | $\color{green}{\text{Aanwezig}}$ | Het game idee verzonnen met de robot      | Persoonlijke documentatie opzetten en verder de game uitwerken         | Meegeholpen aan de Miro                                       |                  |                    |
 | Ahmet   | $\color{red}{\text{Afwezig}}$    | Game ideeën bedacht en uitgewerkt         |                                                                        | Miro, roadmap gemaakt en geholpen met de persona              |                  |                    |
 | Renzo   | $\color{orange}{\text{Te laat}}$ | Game ideeën bedacht en uitgewerkt         | Ook persoonlijke documentatie opzetten en alvast concepten uitschetsen | Reference boards en persona gemaakt en meegeholepn aan design |                  |                    |
+</details>
 
-### 20 Maart
+<details>
+<summary>20 Maart</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                     | Vandaag doen                               | Vandaag gedaan                                     | Notities Standup | Notities Standdown |
 | ------- | ----------------------------------------- | ----------------------------------- | ------------------------------------------ | -------------------------------------------------- | ---------------- | ------------------ |
@@ -40,10 +45,12 @@
 | Delainy | $\color{green}{\text{Aanwezig}}$ | Game idee uitgewerkt en miro        | Cicerio helpen met de styleguide           | Concept art en styleguide                          |                  |                    |
 | Ahmet   | $\color{green}{\text{Aanwezig}}$ | Persona gemaakt                     | Ook helpen met styleguide en visual design | Renzo geholpen met begin van de icons              |                  |                    |
 | Renzo   | $\color{green}{\text{Aanwezig}}$ | Reference boards en persona gemaakt | Battle bar concepts maken                  | Setting van de game en battle bar concepts gemaakt |                  |                    |
+</details>
 
 ## Week 2: 23/3 - 27/3
 
-### 23 Maart
+<details>
+<summary>23 Maart</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                                 | Vandaag doen                                                       | Vandaag gedaan                                    | Notities Standup | Notities Standdown |
 | ------- | ----------------------------------------- | ----------------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------- | ---------------- | ------------------ |
@@ -55,8 +62,10 @@
 | Delainy | $\color{green}{\text{Aanwezig}}$ | Styleguide                                      | Robot concepten schetsen                                           | Robot thumbnail verwerkt en betere schets gemaakt |                  |                    |
 | Ahmet   | $\color{red}{\text{Afwezig}}$    |                                                 |                                                                    |                                                   |                  |                    |
 | Renzo   | $\color{green}{\text{Aanwezig}}$ | Styleguide en concepten                         | UI concepten schetsen                                              | Concept art gemaakt voor match 3 icons            |                  |                    |
+</details>
 
-### 24 Maart
+<details>
+<summary>24 Maart</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                                   | Vandaag doen                                                        | Vandaag gedaan                                              | Notities Standup | Notities Standdown |
 | ------- | ----------------------------------------- | ------------------------------------------------- | ------------------------------------------------------------------- | ----------------------------------------------------------- | ---------------- | ------------------ |
@@ -68,8 +77,10 @@
 | Delainy | $\color{red}{\text{Afwezig}}$    | Robot thumbnail verwerkt en betere schets gemaakt |                                                                     |                                                             |                  |                    |
 | Ahmet   | $\color{red}{\text{Afwezig}}$    |                                                   |                                                                     |                                                             |                  |                    |
 | Renzo   | $\color{red}{\text{Afwezig}}$    | Concept art gemaakt voor match 3 icons            |                                                                     |                                                             |                  |                    |
+</details>
 
-### 25 Maart
+<details>
+<summary>25 Maart</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                                             | Vandaag doen                                       | Vandaag gedaan                                                          | Notities Standup | Notities Standdown |
 | ------- | ----------------------------------------- | ----------------------------------------------------------- | -------------------------------------------------- | ----------------------------------------------------------------------- | ---------------- | ------------------ |
@@ -81,8 +92,10 @@
 | Delainy | $\color{green}{\text{Aanwezig}}$ |                                                             | Beginnen met model verwerken in blender            | Documentatie met cicerio en beoordeling bekeken en begonnen met blender |                  |                    |
 | Ahmet   | $\color{green}{\text{Aanwezig}}$ |                                                             | UI concepten                                       | Concept art gemaakt van UI en persona verbeterd                         |                  |                    |
 | Renzo   | $\color{green}{\text{Aanwezig}}$ |                                                             | Verder met concepten match 3 icons                 | Concept art gemaakt UI en persona verbeterd met Ahmet                   |                  |                    |
+</details>
 
-### 26 Maart
+<details>
+<summary>26 Maart</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                                      | Vandaag doen                            | Vandaag gedaan                                                                 | Notities Standup | Notities Standdown |
 | ------- | ----------------------------------------- | ---------------------------------------------------- | --------------------------------------- | ------------------------------------------------------------------------------ | ---------------- | ------------------ |
@@ -94,8 +107,10 @@
 | Delainy | $\color{green}{\text{Aanwezig}}$ | Verdergewerkt aan robot en geholpen met documentatie | Verder met robot                        | Aan robot gewerkt                                                              |                  |                    |
 | Ahmet   | $\color{white}{\text{Ziek}}$       |                                                      |                                         |                                                                                |                  |                    |
 | Renzo   | $\color{green}{\text{Aanwezig}}$ | Concept match 3 gemaakt en persona visuals aangepast | Concept art voor build mode environment | Concept gemaakt voor build mode environment en match 3 icons                   |                  |                    |
+</details>
 
-### 27 Maart
+<details>
+<summary>27 Maart</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                                          | Vandaag doen                                                | Vandaag gedaan                                     | Notities Standup | Notities Standdown |
 | ------- | ----------------------------------------- | -------------------------------------------------------- | ----------------------------------------------------------- | -------------------------------------------------- | ---------------- | ------------------ |
@@ -107,10 +122,12 @@
 | Delainy | $\color{orange}{\text{Te laat}}$ | Aan robot gewerkt                                        | Verder aan de robot                                         |                                                    |                  |                    |
 | Ahmet   | $\color{white}{\text{Ziek}}$       |                                                          |                                                             |                                                    |                  |                    |
 | Renzo   | $\color{orange}{\text{Te laat}}$ | Build environment concept gemaakt en match 3 icons in 3d | Concepten icons modelen en beginnen met environment model   |                                                    |                  |                    |
+</details>
 
 ## Week 3: 30/3 - 3/4
 
-### 30 Maart
+<details>
+<summary>30 Maart</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                                         | Vandaag doen                                | Vandaag gedaan                                                   | Notities Standup       | Notities Standdown |
 | ------- | ----------------------------------------- | ------------------------------------------------------- | ------------------------------------------- | ---------------------------------------------------------------- | ---------------------- | ------------------ |
@@ -122,8 +139,10 @@
 | Delainy | $\color{green}{\text{Aanwezig}}$ | Gewerkt aan enemy robot                                 | Verder werken aan enemy robot armen modelen | Robot model bijna af                                             |                        |                    |
 | Ahmet   | $\color{green}{\text{Aanwezig}}$ | Icons en trello fixen                                   | Tile concepting                             | Renzo geholpen en concept garage gemaakt                         |                        |                    |
 | Renzo   | $\color{green}{\text{Aanwezig}}$ | Models gemaakt voor match icons                         | Concepten voor totaal beeld UI              | Concept gemaakt voor geheel plaatje                              |                        |                    |
+</details>
 
-### 31 Maart
+<details>
+<summary>31 Maart</summary>
 
 | Naam    | Status | Gisteren gedaan | Vandaag doen | Vandaag gedaan | Notities Standup | Notities Standdown |
 | ------- | ------ | --------------- | ------------ | -------------- | ---------------- | ------------------ |
@@ -135,8 +154,10 @@
 | Delainy |        |                 |              |                |                  |                    |
 | Ahmet   |        |                 |              |                |                  |                    |
 | Renzo   |        |                 |              |                |                  |                    |
+</details>
 
-### 1 April
+<details>
+<summary>1 April</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                   | Vandaag doen                               | Vandaag gedaan                                             | Notities Standup | Notities Standdown |
 | ------- | ----------------------------------------- | --------------------------------- | ------------------------------------------ | ---------------------------------------------------------- | ---------------- | ------------------ |
@@ -148,8 +169,10 @@
 | Delainy | $\color{green}{\text{Aanwezig}}$ | Armen enemy robot afgemaakt       | Enemy robot afmaken                        | Enemy robot base model af                                  |                  |                    |
 | Ahmet   | $\color{green}{\text{Aanwezig}}$ | Aan UI tiles gewerkt              | Match border concepten maken               | Match border concepten gemaakt                             |                  |                    |
 | Renzo   | $\color{green}{\text{Aanwezig}}$ | UI concepten gemaakt              | Verder aan environment concepten           | Garage concept gemaakt                                     |                  |                    |
+</details>
 
-### 2 April
+<details>
+<summary>2 April</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                   | Vandaag doen                           | Vandaag gedaan                                         | Notities Standup | Notities Standdown                      |
 | ------- | ----------------------------------------- | --------------------------------- | -------------------------------------- | ------------------------------------------------------ | ---------------- | --------------------------------------- |
@@ -161,8 +184,10 @@
 | Delainy | $\color{green}{\text{Aanwezig}}$ | Enemy robot base model afgemaakt  | Verder met details voor de enemy robot | details van de robot afgemaakt                         |                  | gaat morgen beginnen aan unwrappen      |
 | Ahmet   | $\color{green}{\text{Aanwezig}}$ | Match border concepten gemaakt    | Environment concepten maken            | concept art voor environment gemaakt                   |                  |                                         |
 | Renzo   | $\color{red}{\text{Afwezig}}$    |                                   |                                        |                                                        |                  |                                         |
+</details>
 
-### 3 April
+<details>
+<summary>3 April</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                        | Vandaag doen                                                      | Vandaag gedaan                                                           | Notities Standup | Notities Standdown |
 | ------- | ----------------------------------------- | -------------------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------ | ---------------- | ------------------ |
@@ -174,10 +199,12 @@
 | Delainy | $\color{orange}{\text{Te laat}}$ |                                        | UV unwrapping voor enemy robot                                    | Halverwege~ met UV unwrappen                                             |                  |                    |
 | Ahmet   | $\color{green}{\text{Aanwezig}}$ | Concept art gemaakt voor arena         | Detail toevoegen aan arena concept art                            | Detailed arena concept art gemaakt                                       |                  |                    |
 | Renzo   | $\color{orange}{\text{Te laat}}$ |                                        | finishing touches concept garage                                  |                                                                          |                  |                    |
+</details>
 
 ## Week 4: 6/4 - 10/4
 
-### 6 April
+<details>
+<summary>6 April</summary>
 
 | Naam    | Status | Gisteren gedaan | Vandaag doen | Vandaag gedaan | Notities Standup | Notities Standdown |
 | ------- | ------ | --------------- | ------------ | -------------- | ---------------- | ------------------ |
@@ -189,8 +216,10 @@
 | Delainy |        |                 |              |                |                  |                    |
 | Ahmet   |        |                 |              |                |                  |                    |
 | Renzo   |        |                 |              |                |                  |                    |
+</details>
 
-### 7 April
+<details>
+<summary>7 April</summary>
 
 | Naam    | Status | Gisteren gedaan | Vandaag doen | Vandaag gedaan | Notities Standup                  | Notities Standdown |
 | ------- | ------ | --------------- | ------------ | -------------- | --------------------------------- | ------------------ |
@@ -202,8 +231,10 @@
 | Delainy |        |                 |              |                |                                   |                    |
 | Ahmet   |        |                 |              |                |                                   |                    |
 | Renzo   |        |                 |              |                |                                   |                    |
+</details>
 
-### 8 April
+<details>
+<summary>8 April</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                | Vandaag doen                                                      | Vandaag gedaan                                                    | Notities Standup                                        | Notities Standdown |
 | ------- | ----------------------------------------- | ------------------------------ | ----------------------------------------------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------- | ------------------ |
@@ -215,8 +246,10 @@
 | Delainy | $\color{orange}{\text{Te laat}}$ | ge uv unwrapped                | documentatie afmaken                                              | Documentatie                                                      |                                                         |                    |
 | Ahmet   | $\color{orange}{\text{Te laat}}$ |                                | documentatie afmaken                                              | Documentatie                                                      |                                                         |                    |
 | Renzo   | $\color{orange}{\text{Te laat}}$ | concept art garage bijna af    | documentatie afmaken                                              | Documentatie                                                      |                                                         |                    |
+</details>
 
-### 9 April
+<details>
+<summary>9 April</summary>
 
 | Naam    | Status                                    | Gisteren gedaan              | Vandaag doen                | Vandaag gedaan                 | Notities Standup | Notities Standdown |
 | ------- | ----------------------------------------- | ---------------------------- | --------------------------- | ------------------------------ | ---------------- | ------------------ |
@@ -228,8 +261,10 @@
 | Delainy | $\color{green}{\text{Aanwezig}}$ | documentatie                 | documentatie                | documentatie                   |                  |                    |
 | Ahmet   | $\color{orange}{\text{Te laat}}$ | documentatie                 | documentatie                | documentatie en muziekje maken |                  |                    |
 | Renzo   | $\color{orange}{\text{Te laat}}$ | documentatie                 | documentatie                | documentatie                   |                  |                    |
+</details>
 
-### 10 April
+<details>
+<summary>10 April</summary>
 
 | Naam    | Status                                    | Gisteren gedaan             | Vandaag doen                         | Vandaag gedaan                             | Notities Standup | Notities Standdown |
 | ------- | ----------------------------------------- | --------------------------- | ------------------------------------ | ------------------------------------------ | ---------------- | ------------------ |
@@ -241,12 +276,14 @@
 | Delainy | $\color{green}{\text{Aanwezig}}$ | Documentatie                | Enemy robot unwrappen                | Sprint voorbereiding                       |                  |                    |
 | Ahmet   | $\color{green}{\text{Aanwezig}}$ | Documentatie                | Muziek aan het maken en documenteren | Sprint voorbereiding                       |                  |                    |
 | Renzo   | $\color{green}{\text{Aanwezig}}$ | Documentatie                | Concept art voor de garage           | Sprint voorbereiding                       |                  |                    |
+</details>
 
 # Sprint 2
 
 ## Week 5: 13/4 - 17/4
 
-### 13 April
+<details>
+<summary>13 April</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                                                                             | Vandaag doen                                             | Vandaag gedaan                                                                          | Notities Standup            | Notities Standdown |
 | ------- | ----------------------------------------- | ------------------------------------------------------------------------------------------- | -------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------- | ------------------ |
@@ -258,8 +295,10 @@
 | Delainy | $\color{green}{\text{Aanwezig}}$ | groepsdocumentatie artists (feedback verwerkt)                                              | verder met de enemy robot design                         | model van robot verbeterd                                                               | hulp van cicerio            |                    |
 | Ahmet   | $\color{red}{\text{Afwezig}}$    |                                                                                             |                                                          |                                                                                         |                             |                    |
 | Renzo   | $\color{green}{\text{Aanwezig}}$ | gewerkt aan concept art garage en retro en cicerio/ahmet geholpen met taken voor 2de sprint | beginnen met ui models en battle bar                     | battle bar en icons gemodeld                                                            | cicerio nodig voor feedback |                    |
+</details>
 
-### 14 April
+<details>
+<summary>14 April</summary>
 
 | Naam    | Status                                    | Gisteren gedaan | Vandaag doen | Vandaag gedaan                                                                   | Notities Standup | Notities Standdown |
 | ------- | ----------------------------------------- | --------------- | ------------ | -------------------------------------------------------------------------------- | ---------------- | ------------------ |
@@ -271,8 +310,10 @@
 | Delainy |                                           |                 |              |                                                                                  |                  |                    |
 | Ahmet   |                                           |                 |              |                                                                                  |                  |                    |
 | Renzo   |                                           |                 |              |                                                                                  |                  |                    |
+</details>
 
-### 15 April
+<details>
+<summary>15 April</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                                                                  | Vandaag doen                                                                                      | Vandaag gedaan                                                           | Notities Standup                 | Notities Standdown |
 | ------- | ----------------------------------------- | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ | -------------------------------- | ------------------ |
@@ -284,8 +325,10 @@
 | Delainy | $\color{green}{\text{Aanwezig}}$ | model van de enemy robot verbeterd in topology en uv geunwrapped                 | verder met uv unwrappen en beginnen met of texturen of riggen                                     | unwrapping enemy robot en rigging                                        |                                  |                    |
 | Ahmet   | $\color{green}{\text{Aanwezig}}$ |                                                                                  | userstories maken voor art in trello                                                              | trello gedaan voor art en begin gemaakt environment arena                |                                  |                    |
 | Renzo   | $\color{red}{\text{Afwezig}}$    |                                                                                  |                                                                                                   | ovw examen voorbereiding en fan model en icons gemaakt en in teams gezet |                                  |                    |
+</details>
 
-### 16 April
+<details>
+<summary>16 April</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                                                 | Vandaag doen                                       | Vandaag gedaan                                                                | Notities Standup                              | Notities Standdown |
 | ------- | ----------------------------------------- | --------------------------------------------------------------- | -------------------------------------------------- | ----------------------------------------------------------------------------- | --------------------------------------------- | ------------------ |
@@ -297,8 +340,10 @@
 | Delainy | $\color{green}{\text{Aanwezig}}$ | unwrapping enemy robot en rigging                               |                                                    | bezig met riggen en weightpainten van enemy robot                             |                                               |                    |
 | Ahmet   | $\color{red}{\text{Afwezig}}$    |                                                                 |                                                    | arena blockout gemaakt en nu bezig met assets                                 |                                               |                    |
 | Renzo   | $\color{green}{\text{Aanwezig}}$ | eigen keuzedeel afgemaakt en icons modelen                      | laatste icon modelen en uv unwrappen en textureren | alle items uv-unwrapped en textures battle bar gemaakt                        | cicerio vragen voor feedback en github vragen |                    |
+</details>
 
-### 17 April
+<details>
+<summary>17 April</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                                                                                             | Vandaag doen                                                                                                                                                         | Vandaag gedaan                                                             | Notities Standup | Notities Standdown |
 | ------- | ----------------------------------------- | ----------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------------- | ------------------ |
@@ -310,10 +355,12 @@
 | Delainy | $\color{green}{\text{Aanwezig}}$ | aan de enemy rig gewerkt, afgemaakt                                                                         | Weight paint enemy robot afmaken                                                                                                                                     | Weight paint enemy robot semi afgekregen, aan eigen documentatie gewerkt   |                  |                    |
 | Ahmet   | $\color{red}{\text{Afwezig}}$    |                                                                                                             |                                                                                                                                                                      |                                                                            |                  |                    |
 | Renzo   | $\color{green}{\text{Aanwezig}}$ | Alle icon models uv-unwrapped en de VS-bar uv-unwrapped en getextured. Model is af moet alleen nog in Unity | Documentatie; vooral eigen documentatie. Eigen layout maken documentatie                                                                                             | Eigen layout documentatie af.                                              |                  |                    |
+</details>
 
 ## Week 6: 20/4 - 24/4
 
-### 20 April
+<details>
+<summary>20 April</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                                                               | Vandaag doen                                                      | Vandaag gedaan                                                                | Notities Standup                 | Notities Standdown |
 | ------- | ----------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------------------- | -------------------------------- | ------------------ |
@@ -325,8 +372,10 @@
 | Delainy | $\color{green}{\text{Aanwezig}}$ | robot weightpainting semi-afgekregen, en verder gegaan met eigen documentatie | enemy robot texturen                                              | beginnetje kunnen maken aan enemy textures                                    |                                  |                    |
 | Ahmet   | $\color{red}{\text{Afwezig}}$    |                                                                               |                                                                   | betonbarriere getextured om de arena                                          |                                  |                    |
 | Renzo   | $\color{green}{\text{Aanwezig}}$ | eigen documentatie, 10 paginas gemaakt met eigen thema                        | battle bar model in unity zetten, icons in één texture map zetten | icon in één texturemap gedaan behalve 2 icons                                 |                                  |                    |
+</details>
 
-### 21 April
+<details>
+<summary>21 April</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                               | Vandaag doen                                                                   | Vandaag gedaan                                                                                                     | Notities Standup | Notities Standdown |
 | ------- | ----------------------------------------- | --------------------------------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------ | ---------------- | ------------------ |
@@ -338,8 +387,10 @@
 | Delainy | $\color{green}{\text{Aanwezig}}$ |                                               |                                                                                |                                                                                                                    |                  |                    |
 | Ahmet   | $\color{red}{\text{Afwezig}}$    |                                               |                                                                                |                                                                                                                    |                  |                    |
 | Renzo   | $\color{red}{\text{Afwezig}}$    |                                               |                                                                                |                                                                                                                    |                  |                    |
+</details>
 
-### 22 April
+<details>
+<summary>22 April</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                                                                                                    | Vandaag doen                                                                                                                           | Vandaag gedaan                                                                                                                  | Notities Standup                | Notities Standdown                                                                  |
 | ------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- | ----------------------------------------------------------------------------------- |
@@ -351,8 +402,10 @@
 | Delainy | $\color{green}{\text{Aanwezig}}$ | bezig geweest met enemy textures                                                                                   | proberen enemy textures afmaken                                                                                                        | enemy robot textures half afgekregen                                                                                            |                                 | robot textures in blender zetten en dan een pose op de enemy robot maken voor unity |
 | Ahmet   | $\color{green}{\text{Aanwezig}}$ | tribune texture gemaakt en tv scherm asset                                                                         | arena platform texturen en arena populaten, vooral texturen                                                                            | arena platform getectured. populaten is gelukt maar aanpassingen maken                                                          | feedback nodig                  | style aanpassingen maken aan de tribune.                                            |
 | Renzo   | $\color{green}{\text{Aanwezig}}$ | persoonlijke documentatie                                                                                          | material icons, environment garage uitwerken (blockout is er al)                                                                       | Icon's textures afgemaakt met de behulp van Timothy alles op unity gezet. Begonnen met garage scene; tv en wrench al gemoddeld. | feedback nodig                  | Verder garage maken                                                                 |
+</details>
 
-### 23 April
+<details>
+<summary>23 April</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                                        | Vandaag doen                                                  | Vandaag gedaan                                                                              | Notities Standup | Notities Standdown |
 | ------- | ----------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ---------------- | ------------------ |
@@ -364,8 +417,10 @@
 | Delainy | $\color{green}{\text{Aanwezig}}$ | enemy textures                                         | enemy tectures puntjes op de i. enemy in unity zetten         | textures presentatie ready/semi afgemaakt en enemy robot een pose gegeven en in unity gezet |                  |                    |
 | Ahmet   | $\color{green}{\text{Aanwezig}}$ | Platform afgemaakt tribune gewerkt                     | tribune afmaken textures en population. beeldscherm texturen. | Textures beeldscherm gemaakt, mensjes gemaakt en alles van arena in unity gezet             |                  |                    |
 | Renzo   | $\color{green}{\text{Aanwezig}}$ | Icons afgemaakt en in unity gezet. begonnen aan garage | vandaag zo ver mogelijk komen voor de garage                  | Heb garage model afgemaakt en op unity gezet alleen nog UV's en textures                    |                  |                    |
+</details>
 
-### 24 April
+<details>
+<summary>24 April</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                                                                             | Vandaag doen                                 | Vandaag gedaan                               | Notities Standup | Notities Standdown |
 | ------- | ----------------------------------------- | ------------------------------------------------------------------------------------------- | -------------------------------------------- | -------------------------------------------- | ---------------- | ------------------ |
@@ -377,6 +432,7 @@
 | Delainy | $\color{green}{\text{Aanwezig}}$ | textures presentatie ready/semi afgemaakt en enemy robot een pose gegeven en in unity gezet | groepsdocumentatie art gewerkt feedback      | groepsdocumentatie bijgewerkt                |                  |                    |
 | Ahmet   | $\color{green}{\text{Aanwezig}}$ | Textures beeldscherm gemaakt, mensjes gemaakt en alles van arena in unity gezet             |                                              |                                              |                  |                    |
 | Renzo   | $\color{green}{\text{Aanwezig}}$ | Heb garage model afgemaakt en op unity gezet alleen nog UV's en textures                    | uv unwrappen                                 | un geunwrapped                               |                  |                    |
+</details>
 
 ## Week 7: 27/4 - 1/5
 
@@ -386,33 +442,12 @@ Schoolvrij
 
 ## Week 8: 4/5 - 8/5
 
-### 4 Mei
+<details><summary>4 Mei</summary> <br> Feestdag </details>
 
-| Naam    | Status | Gisteren gedaan | Vandaag doen | Vandaag gedaan | Notities Standup | Notities Standdown |
-| ------- | ------ | --------------- | ------------ | -------------- | ---------------- | ------------------ |
-| Timothy |        |                 | Feestdag     |                |                  |                    |
-| Ferron  |        |                 | Feestdag     |                |                  |                    |
-| Teffer  |        |                 | Feestdag     |                |                  |                    |
-| Noah    |        |                 | Feestdag     |                |                  |                    |
-| Cicerio |        |                 | Feestdag     |                |                  |                    |
-| Delainy |        |                 | Feestdag     |                |                  |                    |
-| Ahmet   |        |                 | Feestdag     |                |                  |                    |
-| Renzo   |        |                 | Feestdag     |                |                  |                    |
+<details><summary>5 Mei</summary> <br> Thuiswerkdag </details>
 
-### 5 Mei
-
-| Naam    | Status | Gisteren gedaan | Vandaag doen | Vandaag gedaan | Notities Standup | Notities Standdown |
-| ------- | ------ | --------------- | ------------ | -------------- | ---------------- | ------------------ |
-| Timothy |        |                 | Thuiswerkdag |                |                  |                    |
-| Ferron  |        |                 | Thuiswerkdag |                |                  |                    |
-| Teffer  |        |                 | Thuiswerkdag |                |                  |                    |
-| Noah    |        |                 | Thuiswerkdag |                |                  |                    |
-| Cicerio |        |                 | Thuiswerkdag |                |                  |                    |
-| Delainy |        |                 | Thuiswerkdag |                |                  |                    |
-| Ahmet   |        |                 | Thuiswerkdag |                |                  |                    |
-| Renzo   |        |                 | Thuiswerkdag |                |                  |                    |
-
-### 6 Mei
+<details>
+<summary>6 Mei</summary>
 
 | Naam    | Status                                    | Gisteren gedaan | Vandaag doen                                       | Vandaag gedaan                          | Notities Standup | Notities Standdown |
 | ------- | ----------------------------------------- | --------------- | -------------------------------------------------- | --------------------------------------- | ---------------- | ------------------ |
@@ -424,8 +459,10 @@ Schoolvrij
 | Delainy | $\color{green}{\text{Aanwezig}}$ |                 | documentatie, mijn eigen documentatie              | aan eigen documentatie gewerkt          |                  |                    |
 | Ahmet   | $\color{red}{\text{Afwezig}}$    |                 |                                                    |                                         |                  |                    |
 | Renzo   | $\color{green}{\text{Aanwezig}}$ |                 | aan persoonlijke documentatie werken en WVO werken | aan WVO gewerkt                         |                  |                    |
+</details>
 
-### 7 Mei
+<details>
+<summary>7 Mei</summary>
 
 | Naam    | Status                                    | Gisteren gedaan                         | Vandaag doen                                              | Vandaag gedaan                                                    | Notities Standup | Notities Standdown |
 | ------- | ----------------------------------------- | --------------------------------------- | --------------------------------------------------------- | ----------------------------------------------------------------- | ---------------- | ------------------ |
@@ -437,8 +474,10 @@ Schoolvrij
 | Delainy | $\color{green}{\text{Aanwezig}}$ | aan eigen documentatie gewerkt          | aan de groepsdocumentatie, sprint refinement en marketing | aan de groepsdocumentatie, sprint refinement en marketing gewerkt |                  |                    |
 | Ahmet   | $\color{white}{\text{Ziek}}$       |                                         |                                                           |                                                                   |                  |                    |
 | Renzo   | $\color{green}{\text{Aanwezig}}$ | aan WVO gewerkt                         | werken aan de styleguide                                  | styleguide ingevult                                               |                  |                    |
+</details>
 
-### 8 Mei
+<details>
+<summary>8 Mei</summary>
 
 | Naam    | Status                                    | Gisteren gedaan | Vandaag doen                                                | Vandaag gedaan                                  | Notities Standup                        | Notities Standdown |
 | ------- | ----------------------------------------- | --------------- | ----------------------------------------------------------- | ----------------------------------------------- | --------------------------------------- | ------------------ |
@@ -450,12 +489,14 @@ Schoolvrij
 | Delainy | $\color{white}{\text{Ziek}}$       |                 |                                                             |                                                 |                                         |                    |
 | Ahmet   | $\color{white}{\text{Ziek}}$       |                 |                                                             |                                                 |                                         |                    |
 | Renzo   | $\color{orange}{\text{Te laat}}$ |                 | persoonlijke documentatie                                   | persoonlijke documentatie                       |                                         |                    |
+</details>
 
 ## Week 9: 11/5 - 15/5
 
-### 11 Mei
+<details>
+<summary>11 Mei</summary>
 
-Naam | Status | Gisteren gedaan | Vandaag doen | Vandaag gedaan | Notities Standup | Notities Standdown
+| Naam | Status | Gisteren gedaan | Vandaag doen | Vandaag gedaan | Notities Standup | Notities Standdown |
 -- | -- | -- | -- | -- | -- | --
 Timothy | $\color{green}{\text{Aanwezig}}$ | oob error gefixed | kijken naar de emtpy cell issue | onderzoek gedaan naar empty cell issue |   |  
 Ferron | $\color{green}{\text{Aanwezig}}$ | documentatie vertaald | notulen naar markdown veranderen | notulen compleet in markdown gezet |   |  
@@ -465,11 +506,16 @@ Cicerio | $\color{green}{\text{Aanwezig}}$ | persoonlijke documentatie | verder 
 Delainy | $\color{green}{\text{Aanwezig}}$ | documentatie | documentatie | documentatie |   |  
 Ahmet | $\color{green}{\text{Aanwezig}}$ | arena scene | arena scene | arena scene lights |   |  
 Renzo | $\color{green}{\text{Aanwezig}}$ | persoonlijke documentatie | persoonlijke documentatie | aan intheek gewerkt BUAS |   |  
+</details>
 
 
-### 12 Mei
+<details><summary>12 Mei</summary> <br> Thuiswerkdag </details>
 
-Naam | Status | Gisteren gedaan | Vandaag doen | Vandaag gedaan | Notities Standup | Notities Standdown
+
+<details>
+<summary>13 Mei</summary>
+
+| Naam | Status | Gisteren gedaan | Vandaag doen | Vandaag gedaan | Notities Standup | Notities Standdown |
 -- | -- | -- | -- | -- | -- | --
 Timothy | $\color{orange}{\text{Te laat}}$ | oob issue opgelost match 3 | naar andere bugs kijken | tweens aan vallende tiles toegevoegd |   |  
 Ferron | $\color{green}{\text{Aanwezig}}$ | Wiki docs | meer wiki docs, asset conventions en gameplay features | meer docs vertaald en tick system doc gemaakt |   |  
@@ -478,64 +524,4 @@ Noah | $\color{green}{\text{Aanwezig}}$ | informatie in github wiki gezet | nog 
 Cicerio | $\color{green}{\text{Aanwezig}}$ | persoonlijke documentatie | art sheets maken van eigen werk | art sheets gemaakt |   |  
 Delainy | $\color{green}{\text{Aanwezig}}$ | persoonlijke documentatie | proberen rig enemy robot af krijgen | enemy robot rig gewerkt |   |  
 Ahmet | $\color{green}{\text{Aanwezig}}$ | lights aan arena scene geprobeerd toe te voegen | art sheets, persoonlijke documentatie | persoonlijke documentatoe |   |  
-Renzo | $\color{green}{\text{Aanwezig}}$ | intheek buas | model intheek afmaken, dan verder textures garage scene | intheek gewerkt en begonnen garage textures |   |  
-
-----------
-
-# Retrospectief
-
-## Sprint 1
-
-### Wat ging goed
-
-Momenteel hebben we al de scope en het idee op papier. We lopen wel achter op development maar alle  
-belangrijke systemen voor moment-to-moment gameplay zijn af, minus de match 3 grid. Deze kunnen we  
-volgende sprint dus aan elkaar lijmen voor een early build van de game.  
-
-Op het gebied van art zijn de meeste ideeën al uitgedacht in de concept phase. Komende sprint kunnen we  
-beginnen met deze art produceren en in de game zetten.  
-
----
-
-### Wat kan beter
-
-#### 1. Actieve houding
-- Meer communiceren onderling  
-- Niet op een eiland werken  
-- Aan afspraken houden  
-
-#### 2. Respect tonen
-- Geen ragebait  
-- Wees aandachtig  
-- Laat anderen aan het woord  
-- Constructieve feedback  
-
-#### 3. Stand up-down
-- 10 uur max! Als je er niet bent ben ben je er niet.  
-- Elke dag een stand up en down. Hier spreken we onderling meer af en communiceren wij over  
-  onze voortgang.  
-- Meer dan 4 woorden. Hieronder vallen waar je tegen vastliep en wat je overkomen hebt.  
-
-#### 4. Trello
-- Open Trello elke dag in je browser.  
-- We kunnen eventueel bij beide standup en down de trello gezamenlijk managen. Op deze manier  
-  is iedereen gelijk op de hoogte hoe ver anderen zijn. We kunnen dan ook gelijk hierover in  
-  gesprek.  
-
-#### 5. Neem werk van elkaar over / werk met elkaar samen
-- Als we achterlopen door een taak, zet hier meer prioriteit op (meer mensen ernaar laten kijken,  
-  bvb pair programming) Aangezien er een deadline vastzit en veel systemen belangrijk zijn tussen  
-  taken is het goed om sneller deze af te kunnen maken.  
-
-#### 6. Niet lange pauzes houden
-- Hou de tijd bij! Niet te lang pauze houden. Aan het einde van een pauze aan het werk.  
-- Elkaar aanspreken hierop  
-- Als je een break nodig hebt tussentijds, maak anderen bewust.  
-- Buiten pauze tijd geen bezoekers.  
-
-#### 7. Design info / “ik weet niet wat ik moet doen”
-- Vraag mensen wat over jou taak in de GDD staat als je dit niet weet.  
-
-#### 8. Werkprocessen
-- Hoe je eigen werk bij in documentatie!  
-- Dit kan ook gebruikt worden tijdens standup en down.  
+Renzo | $\color{green}{\text{Aanwezig}}$ | intheek buas | model intheek afmaken, dan verder textures garage scene | intheek gewerkt en begonnen garage textures |   |  </details>
