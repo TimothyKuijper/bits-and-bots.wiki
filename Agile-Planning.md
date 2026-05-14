@@ -1,4 +1,4 @@
-| Link | Description |
+| Link | Beschrijving |
 | --- | --- |
 | [Dagelijkse Notulen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Notulen) | Notulen van alle standup-downs. |
 | [Retrospectives](https://github.com/TimothyKuijper/bits-and-bots/wiki/Notulen#retrospectief) | Retrospectives van elke sprint. |
