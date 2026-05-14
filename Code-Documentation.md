@@ -37,6 +37,8 @@ De TickRunner is een script die `TickPattern`s afspeelt en een UnityEvent execut
 
 > Gemaakt en geschreven door Noah
 
+## [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#part-system)
+
 ## Part Objects
 
 `Parts` (onderdelen) bevatten data die nodig is om moeilijkheid en waardes voor in gevechten te calculeren. Elk onderdeel heeft ook een reden nodig om te onderhouden of upgraden. Daarnaast moeten de kosten van een onderdeel ook berekend worden. Een onderdeel is een `ScriptrableObject`, waardoor we makkelijk in de editor nieuwe onderdelen kunnen toevoegen en oude kunnen balanceren.
@@ -166,6 +168,8 @@ Aan het begin bestond deze class uit `static` methods maar er waren problemen me
 
 De [`MoneyBag`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/MoneySystem/MoneyBag.cs) class heeft een aantal `static` methods. Hierdoor kunnen we van waar dan ook altijd geld geven en pakken door middel van te praten met de speler hun savefile via [`PersistentData`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/ThirdParty/Yakapedia/PersistentData.cs).
 
+### [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#money-system)
+
 ### [`MoneyBag`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/MoneySystem/MoneyBag.cs)
 
 Waarom de naam `MoneyBag`? Deze vraag werd aan ons voorgeschoteld, en ons antwoord: het is geen wallet omdat het geen pasjes bevat!
@@ -279,6 +283,8 @@ Shaders draaien op de GPU en worden bijna constant gedraaid. Dit is gewoon een m
 # Garage Scene
 
 > Gemaakt en geschreven door Noah
+
+## [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#main-menu)
 
 # Transition Player
 
