@@ -1,6 +1,6 @@
-## Roles
+## Rollen
 
-| Role         | Member | Description |
+| Rol          | Naam | Beschrijving |
 |--------------|--------|-------------|
 | Product Owner| Ahmet     | Communicatie met de klant |
 | Lead Dev     | Timothy   | List all new or modified files|
@@ -11,6 +11,20 @@
 | Artist       | Delainy   | Maakt art |
 | Developer    | Noah      | Programmeur |
 | Developer    | Teffer    | Programmeur |
+
+## Programmas
+
+| Naam | Versie | Beschrijving |
+| -- | -- | -- |
+| Unity | 2023.2.22f1 | Game Engine |
+| Jetbrains Rider | / | IDE |
+| VS Community | / | IDE |
+| Blender | / | 3D Software |
+| Miro | / | Moodboards, SCRUM, documentatie, style keuzes en meer, een soort whiteboard |
+| Trello | / | Takenverdeling en SCRUM |
+| Word | / | Ook documentatie en SCRUM, voornamelijk voor de artists |
+| Teams | / | Communicatie met school en updates over aanwezigheid etc. |
+| Discord | / | Informele communicatie tussen het team en de game |
 
 ## Engine
 * Unity version 2023.2.22f1
