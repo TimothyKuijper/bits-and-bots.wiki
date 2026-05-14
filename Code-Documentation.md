@@ -473,7 +473,7 @@ Een [`SceneButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/As
 
 <img width="284" height="503" alt="20260513-0757-07 6246186" src="https://github.com/user-attachments/assets/c3726946-a16a-48dd-9af5-04c145986647" />
 
-### [`SceneButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/SceneButton.cs) class
+### [`SceneButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/SceneButton.cs)
 
 **Properties**
 | Variabel | Toegang | Type | Beschrijving |
