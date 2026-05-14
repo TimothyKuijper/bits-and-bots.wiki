@@ -26,25 +26,6 @@
 | Teams | / | Communicatie met school en updates over aanwezigheid etc. |
 | Discord | / | Informele communicatie tussen het team en de game |
 
-## Engine
-* Unity version 2023.2.22f1
-
-## IDE
-* Visual Studio Community
-* Jetbrain Rider
-
-## 3D Software
-* Blender
-
-## Planning & Tracking
-* Miro
-* Trello
-* Microsoft Word
-
-## Communication
-* Teams
-* Discord
-
 ## Development Implementation
 
 Code wordt gemaakt in een `feature/feature-naam` of `hotfix/hotfix-naam` branch, die wordt **alleen** door middel van een pull request gemerged in de [develop](https://github.com/TimothyKuijper/bits-and-bots/tree/develop) branch.
