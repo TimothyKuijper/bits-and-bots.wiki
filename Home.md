@@ -9,7 +9,7 @@
 * [Functioneel Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp) $\color{red}{\text{Nog niet af!}}$
 * [Gitflow (versiebeheer conventies)](https://github.com/TimothyKuijper/bits-and-bots/wiki/Gitflow)
 * [Notulen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Notulen) $\color{red}{\text{Nog niet af!}}$
-* [Pipeline](https://github.com/TimothyKuijper/bits-and-bots/wiki/Pipeline) $\color{red}{\text{Nog niet af!}}$
+* [Pipeline](https://github.com/TimothyKuijper/bits-and-bots/wiki/Pipeline)
 * [Style Guide](https://github.com/TimothyKuijper/bits-and-bots/wiki/Style-Guide) $\color{red}{\text{Nog niet af!}}$
 * [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp) $\color{red}{\text{Nog niet af!}}$
 * [Test Footage](https://github.com/TimothyKuijper/bits-and-bots/wiki/Testfootage) $\color{red}{\text{Nog niet af!}}$
