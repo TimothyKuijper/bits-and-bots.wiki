@@ -41,7 +41,7 @@ Origineel was de healthbar van onderdelen een herhaalde texture, waardoor het ge
 
 Het onderdelen systeem is verantwoordelijk om de speler te verbeteren buiten hun ervaring. Dit zorgt ervoor dat de spelers altijd betere onderdelen zullen halen om bijvoorbeeld een grotere voorsprong te hebben op vijanden _of_ meer zekerheid hebben van hun kracht op lange termijn.
 
-Zie [hier](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#garage-scene) voor de logica van het systeem.
+Zie [hier](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-system) voor de logica van het systeem.
 
 ## Verschillende Onderdelen
 
