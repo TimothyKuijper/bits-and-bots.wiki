@@ -381,6 +381,10 @@ De `PartButton` class stamt af van de [`WorldButton`](https://github.com/Timothy
 | `SetupSpring()` | `private` | `void` | Maakt een nieuwe `SpringJoint` in de scene aan waar de knop zijn `_rigidBody` aan zal gekoppeld worden. |
 | `SetPartMenu(partMenu)` | `public` | `void` | Zorgt ervoor dat als de knop ingedrukt wordt het [`OpenPart(partType)`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartsScreen.cs#L47) op de gegeven `partMenu` roept en zijn `partType` hierin meegeeft. |
 
+### Waarom een SpringJoint maken tijdens runtime?
+
+Dit is om alle setup van `SpringJoint`s in de scene te voorkomen als je een `PartButton` bouwt in de editor.
+
 ## Part Roll Button
 
 De [`PartRollButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartRollButton.cs) is een knop waar als op gedrukt wordt een willekeurig onderdeel pakt uit de gegeven [`PartCollection`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-collection) en deze geeft aan [`PartScreen`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-screen) om te laten zien.
