@@ -348,7 +348,38 @@ Menu's zijn in een soort _OOP_ (Object Oriented Programming) manier ontwikkelt, 
 
 ## Part Button
 
--
+De [`PartButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartButton.cs) is de knop die zorgt dat [`PartScreen`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartButton.cs) [`OpenPart(partType)`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartsScreen.cs#L47) roept om de speler hun onderdeel van het gegeven type te laten zien. Hier zit ook physics op doormiddel van een `SpringJoint` voor wat meer van een druk effect.
+
+- GIF VAN OP PART BUTTON DRUKKEN
+
+### [`PartButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartButton.cs)
+
+De `PartButton` class stamt af van de [`WorldButton`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#world-button) class zodat het werkt in 3D worldspace zonder `RectTransform` overhead.
+
+#### Properties
+| Variabel | Toegang | Type | Beschrijving |
+| --- | --- | --- | --- |
+| `partType` | `private` | `PartType` | De [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#properties-3) van het onderdeel dat geopend wordt als de knop ingedrukt is. |
+| `forceMode` | `private` | `ForceMode` | `ForceMode` van de kracht die op de knop komt als deze ingedrukt wordt. |
+| `force` | `private` | `Vector3` | `Vector3` kracht die op de knop komt. |
+| `offset` | `private` | `Vector3` | Offset van de knop zijn `SpringJoint`. |
+| `spring` | `private` | `float` | Hoe _springy_ de knop is.
+| `damper` | `private` | `float` | Damping van de `force` op de knop. |
+| `minDistance` | `private` | `float` | De minimale afstand van de knop zijn positie na indrukken. |
+| `maxDistance` | `private` | `float` | De maximale afstand van de knop zijn positie na indrukken. |
+| `tolerance` | `private` | `float` | Hoe elastiek de knop is. |
+| `springColor` | `private` | `Color` | Kleur van de knop zijn debug element waar de `SpringJoint` is. |
+| `springSize` | `private` | `float` | Hoe groot de knop zijn debug element van de `SpringJoint` is. |
+| `OffsetPosition` | `public get` | `Vector3` | Geeft de knop zijn positie + `offset` terug. Dit is om herhaling van onnodige `var`s te voorkomen. |
+| `SpringSuffix` | `private constant` | `string` | Wordt aan het einde van de gemaakte `SpringJoint` zijn naam gezet. |
+| `_origin` | `private` | `Vector3` | Originele wereld positie van de knop aan de start van de scene. |
+| `_rigidBody` | `private` | `RigidBody` | De `RigidBody` component van de knop waar de `force` op beoefend wordt. |
+
+#### Methods
+| Method | Toegang | Return | Beschrijving |
+| --- | --- | --- | --- |
+| `SetupSpring()` | `private` | `void` | Maakt een nieuwe `SpringJoint` in de scene aan waar de knop zijn `_rigidBody` aan zal gekoppeld worden. |
+| `SetPartMenu(partMenu)` | `public` | `void` | Zorgt ervoor dat als de knop ingedrukt wordt het [`OpenPart(partType)`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartsScreen.cs#L47) op de gegeven `partMenu` roept en zijn `partType` hierin meegeeft. |
 
 ## Part Roll Button
 
