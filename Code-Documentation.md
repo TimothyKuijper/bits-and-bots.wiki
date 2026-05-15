@@ -336,9 +336,22 @@ Menu's zijn in een soort _OOP_ (Object Oriented Programming) manier ontwikkelt, 
 
 ### Part Screen
 
--
+[`PartScreen`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartsScreen.cs) is de class die de bulk van het [onderdelen scherm](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#onderdelen-scherm) aanstuurt. Het is ook de bemiddelaar tussen [`PartButton`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-button)s in de scene en de [`PartManageScreen`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-manage-screen) om onderdelen te laten zien.
 
 #### [`PartScreen`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartsScreen.cs)
+
+##### Properties
+Alle properties van de `PartScreen` class wijzen vooral naar verschillende objecten en een aantal settings voor de backpanel en terug knop. Elke is `private`.
+
+#### Methods
+| Method | Toegang | Return | Beschrijving |
+| --- | --- | --- | --- |
+| `OpenPart(partType)` | `public` | `void` | Roept [`ShowPart(partType)`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartManageScreen.cs#L42) aan op [`PartManageScreen`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-manage-screen). |
+| `ComparePart(part)` | `public` | `void` | Roept [`ShowComparePart(part)`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartManageScreen.cs#L91) aan op [`PartManageScreen`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-manage-screen). |
+| `UpdateBackPanel(show)` | `public` | `void` | Vervaagt of vaagt de `backPanel` van het menu. |
+| `UpdateBackButton(show)` | `public` | `void` | Vervaagt of vaagt de `backButton` van het menu. |
+| `SetPartButtons(active)` | `public` | `void` | Zet [`CanBePressed`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#properties-12) op basis van `active` op alle [`PartButton`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-button)s in de lijst `partButtons`. |
+| `UpdateMoney()` | `public` | `void` | Zet de text van `moneyLabel` naar `CurrentMoney` in [`MoneyBag`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#money-bag). |
 
 ### Part Manage Screen
 
