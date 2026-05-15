@@ -341,13 +341,13 @@ Menu's zijn in een soort _OOP_ (Object Oriented Programming) manier ontwikkelt, 
 #### [`PartScreen`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartsScreen.cs)
 
 ##### Properties
-Alle properties van de `PartScreen` class wijzen vooral naar verschillende objecten en een aantal settings voor de backpanel en terug knop. Elke is `private`.
+Alle properties van de `PartScreen` class wijzen naar verschillende objecten en een aantal settings voor de backpanel en terug knop. Elke is `private`.
 
-#### Methods
+##### Methods
 | Method | Toegang | Return | Beschrijving |
 | --- | --- | --- | --- |
-| `OpenPart(partType)` | `public` | `void` | Roept [`ShowPart(partType)`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartManageScreen.cs#L42) aan op [`PartManageScreen`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-manage-screen). |
-| `ComparePart(part)` | `public` | `void` | Roept [`ShowComparePart(part)`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartManageScreen.cs#L91) aan op [`PartManageScreen`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-manage-screen). |
+| `OpenPart(partType)` | `public` | `void` | Roept `ShowPart(partType)` aan op [`PartManageScreen`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-manage-screen). |
+| `ComparePart(part)` | `public` | `void` | Roept `ShowComparePart(part)` aan op [`PartManageScreen`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-manage-screen). |
 | `UpdateBackPanel(show)` | `public` | `void` | Vervaagt of vaagt de `backPanel` van het menu. |
 | `UpdateBackButton(show)` | `public` | `void` | Vervaagt of vaagt de `backButton` van het menu. |
 | `SetPartButtons(active)` | `public` | `void` | Zet [`CanBePressed`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#properties-12) op basis van `active` op alle [`PartButton`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-button)s in de lijst `partButtons`. |
@@ -355,9 +355,24 @@ Alle properties van de `PartScreen` class wijzen vooral naar verschillende objec
 
 ### Part Manage Screen
 
--
+[`PartManageScreen`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartManageScreen.cs) is de class die de bulk van het [onderdelen management scherm](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#onderdelen-management-scherm) aanstuurt.
 
 #### [`PartManageScreen`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartManageScreen.cs)
+
+##### Properties
+Bijna alle properties van de `PartManageScreen` class wijzen naar verschillende objecten en een aantal settings nodig om een kaart waar alles van een [`Part`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-objects) op staat te maken. Elke is `private`.
+
+| Variabel | Toegang | Type | Beschrijving |
+| --- | --- | --- | --- |
+| `rarityRepairCost` | `private` | `integer` | Hoeveel geld het repareren van een onderdeel kost per [`rarity`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#properties-3). |
+| `rarityCost` | `private` | `integer` | Hoeveel geld het kopen van een onderdeel kost per [`rarity`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#properties-3). |
+
+##### Methods
+| Method | Toegang | Return | Beschrijving |
+| --- | --- | --- | --- |
+| `ShowPart(partType)` | `public` | `void` | Creëert een kaart van een `Part` van het huidige onderdeel uit de savefile met `LoadPart(partType)`. Zet ook de logica van de `purchaseButton`. |
+| `ShowComparePart(part)` | `public` | `void` | Creëert een kaart van de gegeven `Part` en vergelijkt deze met de huidige doormiddel van `LoadPart(partType)`. Zet ook de logica van de `purchaseButton`. |
+| `LoadPart(partType)` | `private` | `Part` | Gebruikt [`RobotBuilder`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#robot-builder) om een onderdeel van de gegeven [`PartType`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#properties-3) te pakken uit de savefile. |
 
 ## Part Button
 
@@ -392,7 +407,7 @@ De `PartButton` class stamt af van de [`WorldButton`](https://github.com/Timothy
 | Method | Toegang | Return | Beschrijving |
 | --- | --- | --- | --- |
 | `SetupSpring()` | `private` | `void` | Maakt een nieuwe `SpringJoint` in de scene aan waar de knop zijn `_rigidBody` aan zal gekoppeld worden. |
-| `SetPartMenu(partMenu)` | `public` | `void` | Zorgt ervoor dat als de knop ingedrukt wordt het [`OpenPart(partType)`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartsScreen.cs#L47) op de gegeven `partMenu` roept en zijn `partType` hierin meegeeft. |
+| `SetPartMenu(partMenu)` | `public` | `void` | Zorgt ervoor dat als de knop ingedrukt wordt het `OpenPart(partType)` op de gegeven [`partScreen`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-screen) roept en zijn `partType` hierin meegeeft. |
 
 ### Waarom een SpringJoint maken tijdens runtime?
 
