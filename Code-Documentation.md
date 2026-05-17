@@ -39,8 +39,27 @@ De TickRunner is een script die `TickPattern`s afspeelt en een UnityEvent execut
 # Battle Bar
 > Gemaakt en geschreven door Ferron
 
+De battle bar is het hart van het gevecht, en geeft een visuele manier om te zien of je wint of verliest
+
+<img width="456" height="146" alt="20260517-2055-11 4837186" src="https://github.com/user-attachments/assets/c3992707-c6f4-46b0-abe9-3f34518b2bdc" />
+
 ## Slider en Shader
-*was eerst een slider, later een shader geworden*
+
+In eerste instantie was de Battle Bar een slider met een duidelijke middenlijn, maar dit is later veranderd naar een ShaderGraph om het mooier te maken
+
+<img width="800" height="572" alt="image" src="https://github.com/user-attachments/assets/8fac1431-4e62-4951-a558-7fbd1d2cc6ce" />
+
+Het was gelukkig maar een kleine aanpassing aan de code:
+
+```cs
+battleBarSlider.To(_barFillAmount * 0.01f, 0.4f, EaseType.OutCubic);
+```
+
+naar:
+
+```cs
+battleBarMaterial.ShaderFloatTo("_Fill", _barFillAmount * 0.01f, 0.4f, EaseType.OutCubic);
+```
 
 ## Abstractie
 *unityevents enzo*
