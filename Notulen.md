@@ -527,6 +527,17 @@ Ahmet | $\color{green}{\text{Aanwezig}}$ | lights aan arena scene geprobeerd toe
 Renzo | $\color{green}{\text{Aanwezig}}$ | intheek buas | model intheek afmaken, dan verder textures garage scene | intheek gewerkt en begonnen garage textures |   |  
 </details>
 
+<details><summary>14 Mei</summary> <br> Hemelvaartsdag </details>
+<details><summary>15 Mei</summary> <br> Thuiswerkdag </details>
+
+## Week 10: 18/5 - 22/5
+
+<details><summary>18 Mei</summary> <br> ... </details>
+<details><summary>19 Mei</summary> <br> ... </details>
+<details><summary>20 Mei</summary> <br> ... </details>
+<details><summary>21 Mei</summary> <br> ... </details>
+<details><summary>22 Mei</summary> <br> ... </details>
+
 ----------
 
 # Retrospectief
@@ -586,3 +597,23 @@ beginnen met deze art produceren en in de game zetten.
 #### 8. Werkprocessen
 - Hoe je eigen werk bij in documentatie!  
 - Dit kan ook gebruikt worden tijdens standup en down.
+
+## Sprint 2
+
+## Sprint 3
+
+# Review
+
+## Sprint 1
+
+## Sprint 2
+
+## Sprint 3
+
+# Refinement
+
+## Sprint 1
+
+## Sprint 2
+
+## Sprint 3
