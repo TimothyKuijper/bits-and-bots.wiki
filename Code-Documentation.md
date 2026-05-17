@@ -36,6 +36,15 @@ De TickRunner is een script die `TickPattern`s afspeelt en een UnityEvent execut
 | `damageMultiplier` | `private` | `TickPattern` | Met hoeveel de damage van de tick wordt vermenigvuldigt |
 | `_runTickCoroutine` | `private` | `Coroutine` | De Coroutine die de TickPattern afspeelt |
 
+# Battle Bar
+> Gemaakt en geschreven door Ferron
+
+## Slider en Shader
+*was eerst een slider, later een shader geworden*
+
+## Abstractie
+*unityevents enzo*
+
 # Part System
 
 > Gemaakt en geschreven door Noah
