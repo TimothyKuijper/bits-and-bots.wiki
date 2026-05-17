@@ -1,4 +1,4 @@
-# Main Menu
+# Garage (Main Menu)
 > Geschreven door Noah
 
 ## [Code](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#garage-scene)
@@ -95,4 +95,21 @@ Met geld kun je nieuwe onderdelen [kopen](https://github.com/TimothyKuijper/bits
 
 ## Visual Sheet
 
+----
 
+# Arena (Fight Scene)
+> (nog niet) Geschreven door Ferron
+
+## Match 3
+
+### Design van de Match 3
+
+### Bugs van de Match 3
+
+## Gevecht
+
+### Animaties en speciale aanvallen
+
+## Battle Bar
+
+## Winnen en Verliezen
