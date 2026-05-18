@@ -39,7 +39,7 @@ De TickRunner is een script die `TickPattern`s afspeelt en een UnityEvent execut
 # Battle Bar
 > Gemaakt en geschreven door Ferron
 
-De battle bar is het hart van het gevecht, en geeft een visuele manier om te zien of je wint of verliest
+De battle bar is het hart van het gevecht, en geeft een visuele manier om te zien of je wint of verliest. De battle bar begint altijd op 50, en tijdens het gevecht maakt de speler matches die dit getal verhoogd, en de vijand valt aan om dit getal te verlagen. Het gevecht wordt beslist door wie als eerste de bar vol krijgt, voor de speler is dat 100, en voor de vijand 0. 
 
 <img width="456" height="146" alt="20260517-2055-11 4837186" src="https://github.com/user-attachments/assets/c3992707-c6f4-46b0-abe9-3f34518b2bdc" />
 
@@ -57,7 +57,7 @@ De battle bar is het hart van het gevecht, en geeft een visuele manier om te zie
 #### Methods
 | Method | Toegang | Return | Beschrijving |
 | --- | --- | --- | --- |
-| `Add(EntityType type, float amount)` | `public` | `void` | Drukt de battle bar een bepaalde kant op gebaseerd op EntityType, plus voor EntityType.Player, min voor EntityType.Enemy |
+| `Add(type, amount)` | `public` | `void` | Drukt de battle bar een bepaalde kant op gebaseerd op EntityType, plus voor EntityType.Player, min voor EntityType.Enemy |
 | `ResetBar()` | `public` | `void` | Zet de value van `_barFillAmount` terug naar 50 |
 
 ## Slider en Shader
@@ -71,6 +71,29 @@ In eerste instantie was de Battle Bar een slider met een duidelijke middenlijn, 
 ## Enums
 
 De battle bar gebruik nu een Enum genaamd `EntityType`, dit was eerst een bool, maar om onduidelijkheid te voorkomen heb ik dit later aangepast naar een Enum, waardoor de code er veel netter en leesbaarder uitziet: ``bar.Add(EntityType.Player, 5f);`` ipv ``bar.Add(true, 5f);``
+
+# Winnen en Verliezen
+
+Winnen en verliezen wordt gehandled door een simpel script die haakt aan de UnityEvents van de Battle Bar en vervolgens het bijbehorende menu het scherm in tweened.
+
+<img width="500" height="446" alt="ezgif-37cdb96e4821f5c5" src="https://github.com/user-attachments/assets/144d3e39-db82-4316-a4cf-0751d9b17b4a" />
+
+## [`WinLoseArena`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Framework/WinLoseArena.cs)
+
+#### Properties
+| Variabel | Toegang | Type | Beschrijving |
+| --- | --- | --- | --- |
+| `WinScreen` | `public` | `Transform` | Het scherm model als de speler wint |
+| `LoseScreen` | `public` | `Transform` | Het scherm model als de speler verliest |
+| `SelectUI` | `public` | `GameObject` | De echte knoppen in de Canvas UI waar de speler op kan klikken |
+| `BattleBar` | `public` | `BattleBar` | Wordt gebruikt om `ShowMenu` aan `OnBarFull` te haken, waardoor er geen extra logica nodig is |
+| `Transition` | `public` | `Transition` | De YAUTL transition object die gebruikt wordt in `LoadSceneTransitioned` om naar de main menu te gaan |
+
+#### Methods
+| Method | Toegang | Return | Beschrijving |
+| --- | --- | --- | --- |
+| `ShowMenu(type)` | `public` | `void` | Tweened een menu naar beneden, `WinScreen` voor `EntityType.Player`, `LoseScreen` voor `EntityType.Enemy` |
+| `LoadSceneTransitioned(index)` | `public` | `void` | Laad een menu gebaseerd op buildIndex, maar voert daarvoor ook een transition uit met YAUTL. |
 
 # Part System
 
