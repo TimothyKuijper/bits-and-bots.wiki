@@ -430,7 +430,7 @@ Shaders draaien op de GPU en worden bijna constant gedraaid. Dit is gewoon een m
 
 In het menu navigeren we de camera naar een nieuwe plek als we op bepaalde knoppen drukken, hiervoor is de [`MenuCameraPathing`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/MenuCameraPathing.cs) class ontworpen. We gebruiken hiervoor een gewone lijst van `Transform`s en navigeren via het [`Yautl`](https://github.com/TimothyKuijper/bits-and-bots/tree/main/Assets/ThirdParty/Yautl) tween systeem hiertussen. Aangezien menu's uit en aan moeten gaan op basis van waar de camera is kunnen deze mee gegeven worden.
 
-- GIF VAN CAMERA TRANSITIE
+<img width="283" height="504" alt="20260518-1145-15 8194339" src="https://github.com/user-attachments/assets/fc4f8826-ccc7-413e-abe4-65c5c3743097" />
 
 ### [`MenuCameraPathing`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/MenuCameraPathing.cs)
 
@@ -516,7 +516,7 @@ Bijna alle properties van de `PartManageScreen` class wijzen naar verschillende 
 
 De [`PartButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartButton.cs) is de knop die zorgt dat [`PartScreen`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartButton.cs) [`OpenPart(partType)`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartsScreen.cs#L47) roept om de speler hun onderdeel van het gegeven type te laten zien. Hier zit ook physics op doormiddel van een `SpringJoint` voor wat meer van een druk effect.
 
-- GIF VAN OP PART BUTTON DRUKKEN
+<img width="280" height="500" alt="20260518-1139-35 1520198" src="https://github.com/user-attachments/assets/32a10c00-4998-47ce-ab75-3fdc807f8164" />
 
 ### [`PartButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartButton.cs)
 
@@ -555,7 +555,7 @@ Dit is om alle setup van `SpringJoint`s in de scene te voorkomen als je een `Par
 
 De [`PartRollButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartRollButton.cs) is een knop waar als op gedrukt wordt een willekeurig onderdeel pakt uit de gegeven [`PartCollection`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-collection) en deze geeft aan [`PartScreen`](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#part-screen) om te laten zien.
 
-- GIF VAN PART ROLL BUTTON DIE INGEDRUKT WORDT
+<img width="283" height="503" alt="20260518-1141-07 9320524" src="https://github.com/user-attachments/assets/dcc0e877-4ae8-4357-be45-0e85e7c22933" />
 
 ### [`PartRollButton`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/UI/GarageScene/PartRollButton.cs)
 
