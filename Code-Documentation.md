@@ -47,6 +47,9 @@ De battle bar is het hart van het gevecht, en geeft een visuele manier om te zie
 
 | Variabel | Toegang | Type | Beschrijving |
 | --- | --- | --- | --- |
+| OnBarFull |  |  |  |
+| OnBarChanged |  |  |  |
+| battleBarMaterial |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
