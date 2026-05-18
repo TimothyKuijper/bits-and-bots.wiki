@@ -45,14 +45,20 @@ De battle bar is het hart van het gevecht, en geeft een visuele manier om te zie
 
 ## [`BattleBar`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/BattleBar/BattleBar.cs)
 
+#### Properties
 | Variabel | Toegang | Type | Beschrijving |
 | --- | --- | --- | --- |
-| OnBarFull |  |  |  |
-| OnBarChanged |  |  |  |
-| battleBarMaterial |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| `OnBarFull` | `public` | `UnityEvent<EntityType>` | Wordt gecalled als `_barFillAmount` 0 (Enemy wint) of 100 (Player wint) is |
+| `OnBarChanged` | `public` | `UnityEvent<EntityType, float>` | Een UnityEvent die gecalled wordt als `_barFillAmount` veranderd |
+| `battleBarMaterial` | `private` | `Material` | De ShaderGraph material die wordt aangepast als `Add()` wordt gecalled |
+| `_barFillAmount` | `private` | `float` | De waarde van de huidige battle bar van 0-100, `OnBarFull` for gecalled als deze value 0 of 100 is |
+| `_sliderTween` | `private` | `Coroutine` | Een gestashte versie van de `Tween` op de battle bar zodat deze gestopt kan worden als er snel weer een andere tween komt |
+
+#### Methods
+| Method | Toegang | Return | Beschrijving |
+| --- | --- | --- | --- |
+| `Add(EntityType type, float amount)` | `public` | `void` | Drukt de battle bar een bepaalde kant op gebaseerd op EntityType, plus voor EntityType.Player, min voor EntityType.Enemy |
+| `ResetBar()` | `public` | `void` | Zet de value van `_barFillAmount` terug naar 50 |
 
 ## Slider en Shader
 
@@ -60,20 +66,9 @@ In eerste instantie was de Battle Bar een slider met een duidelijke middenlijn, 
 
 <img width="400" height="286" alt="ezgif-121e5e6119855310" src="https://github.com/user-attachments/assets/ec0d8c04-7a45-482d-8cc0-25b416903527" />
 
-Het was gelukkig maar een kleine aanpassing aan de code:
+## Enums
 
-```cs
-battleBarSlider.To(_barFillAmount * 0.01f, 0.4f, EaseType.OutCubic);
-```
-
-naar:
-
-```cs
-battleBarMaterial.ShaderFloatTo("_Fill", _barFillAmount * 0.01f, 0.4f, EaseType.OutCubic);
-```
-
-## Abstractie
-*unityevents enzo*
+De battle bar gebruik nu een Enum genaamd `EntityType`, dit was eerst een bool, maar om onduidelijkheid te voorkomen heb ik dit later aangepast naar een Enum, waardoor de code er veel netter en leesbaarder uitziet: ``bar.Add(EntityType.Player, 5f);`` ipv ``bar.Add(true, 5f);``
 
 # Part System
 
