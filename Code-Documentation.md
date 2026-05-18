@@ -250,6 +250,85 @@ Waarom de naam `MoneyBag`? Deze vraag werd aan ons voorgeschoteld, en ons antwoo
 | `HasEnough(checkSum)` | `public static` | `bool` | Of de speler zijn geld hetzelfde of meer dan de `checkSum` is. |
 | `Remove(amount)` | `public static` | `void` | Haalt het `amount` van de speler hun geld af. |
 
+# Rank Systeem
+> Gemaakt en geschreven door Teffer
+
+Het rank systeem regelt de progressie van de speler in Bits & Bots. De speler verdient XP door matches te winnen en verliest XP bij een verlies. Zodra de XP de threshold bereikt gaat de speler een rank omhoog, en als de XP op 0 valt gaat de speler een rank omlaag. Net als [`MoneyBag`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/MoneySystem/MoneyBag.cs) praat het systeem direct met [`PersistentData`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/ThirdParty/Yakapedia/PersistentData.cs) zodat de rank en XP bewaard blijven tussen sessies.
+
+De rank schaal is oneindig, er is geen maximum rank. Wel is er een floor van rank 0. Naarmate de rank hoger wordt krijgt de speler iets minder XP per overwinning door de `XpDecayPerRank`, dit zorgt voor een subtiele moeilijkheidstoename zonder een harde muur.
+
+Het systeem wordt aangeroepen vanuit [`WinLoseArena`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Framework/WinLoseArena.cs) zodra de battle bar vol is.
+
+## Balancing
+
+| Constante | Waarde | Uitleg |
+| --- | --- | --- |
+| `XpThreshold` | 100 | XP nodig om te ranken |
+| `BaseXpGain` | 25 | XP per overwinning |
+| `XpLoss` | 15 | XP verlies per verlies |
+| `XpDecayPerRank` | 0.025f | XP afname per rank |
+
+| Rank | XP per win | Wins nodig |
+| --- | --- | --- |
+| 0 | 25 | 4 |
+| 2 | 24 | 5 |
+| 8 | 20 | 5 |
+| 16 | 18 | 6 |
+| 32 | 12 | 9 |
+| 40 | 10 | 10 |
+
+### [`RankSystem`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/RankSystem/RankSystem.cs)
+#### Properties
+| Variabel | Toegang | Type | Beschrijving |
+| --- | --- | --- | --- |
+| `RankKey` | `private constant` | `string` | De key in de savefile voor de rank waarde |
+| `XpKey` | `private constant` | `string` | De key in de savefile voor de XP waarde |
+| `BaseRank` | `public constant` | `integer` | De standaard rank bij een nieuw spel |
+| `XpThreshold` | `public constant` | `integer` | XP nodig om een rank omhoog te gaan |
+| `BaseXpGain` | `public constant` | `integer` | Basis XP per overwinning |
+| `XpLoss` | `public constant` | `integer` | XP verlies per verlies |
+| `XpDecayPerRank` | `public constant` | `float` | Hoeveel de XP gain afneemt per rank |
+| `CurrentRank` | `public static get` | `integer` | De huidige rank van de speler uit de savefile |
+| `CurrentXp` | `public static get` | `integer` | De huidige XP van de speler uit de savefile |
+| `XpGain` | `private static get` | `integer` | Berekende XP gain op basis van rank en decay. Nooit lager dan 1 |
+
+#### Methods
+| Method | Toegang | Return | Beschrijving |
+| --- | --- | --- | --- |
+| `RankUp(plusRank)` | `public static` | `void` | Verhoogt de rank met `plusRank` (standaard 1) |
+| `RankDown(minRank)` | `public static` | `void` | Verlaagt de rank met `minRank` (standaard 1), geclamped op `BaseRank` als floor |
+| `Win()` | `public static` | `void` | Voegt XP toe. Bij threshold wordt `RankUp()` aangeroepen en XP gereset naar 0 |
+| `Loss()` | `public static` | `void` | Trekt XP af. Bij 0 of lager wordt `RankDown()` aangeroepen en XP gereset naar 0 |
+| `ResetRank()` | `public static` | `void` | Reset rank en XP naar 0. Bedoeld voor testen of new game |
+
+### [`RankBar`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/RankSystem/RankBar.cs)
+
+De `RankBar` class zit op een `Slider` component en toont de huidige XP voortgang en rank via twee `TextMeshProUGUI` velden.
+
+#### Properties
+| Variabel | Toegang | Type | Beschrijving |
+| --- | --- | --- | --- |
+| `rankText` | `private` | `TextMeshProUGUI` | Toont de huidige rank als tekst |
+| `xpText` | `private` | `TextMeshProUGUI` | Toont de huidige XP en threshold als tekst |
+| `_slider` | `private` | `Slider` | De `Slider` component die de XP voortgang toont |
+
+#### Methods
+| Method | Toegang | Return | Beschrijving |
+| --- | --- | --- | --- |
+| `Start()` | `private` | `void` | Haalt de `Slider` op, stelt min/max in en roept `UpdateBar()` aan |
+| `UpdateBar()` | `public` | `void` | Updatet de slider waarde, rank tekst en XP tekst op basis van `RankSystem` |
+
+### Development
+
+**XP Decay in plaats van threshold scaling**
+Eerst was het idee om de XP threshold te verhogen per rank. Dit is veranderd naar een decay op de XP gain zelf via `XpDecayPerRank`. Dit voelt natuurlijker aan voor een casual mobile game omdat de speler geen harde muur tegenkomt maar de progressie subtiel langzamer wordt.
+
+**Constanten van `private` naar `public`**
+De balancing constanten zijn `public` gemaakt zodat andere scripts zoals `RankBar` deze kunnen uitlezen zonder hardcoded waarden te dupliceren.
+
+**`RankUp` / `RankDown` parameters toegevoegd**
+Beide methods hebben een optionele `int` parameter gekregen zodat je in de toekomst meerdere ranks tegelijk kunt aanpassen indien gewenst.
+
 # UI Baseclasses
 
 > Gemaakt en geschreven door Noah
