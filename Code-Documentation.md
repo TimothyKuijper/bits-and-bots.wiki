@@ -43,6 +43,14 @@ De battle bar is het hart van het gevecht, en geeft een visuele manier om te zie
 
 <img width="456" height="146" alt="20260517-2055-11 4837186" src="https://github.com/user-attachments/assets/c3992707-c6f4-46b0-abe9-3f34518b2bdc" />
 
+## [`BattleBar`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/BattleBar/BattleBar.cs)
+
+| Variabel | Toegang | Type | Beschrijving |
+| --- | --- | --- | --- |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
 ## Slider en Shader
 
 In eerste instantie was de Battle Bar een slider met een duidelijke middenlijn, maar dit is later veranderd naar een ShaderGraph om het mooier te maken
