@@ -64,7 +64,7 @@ De battle bar is het hart van het gevecht, en geeft een visuele manier om te zie
 
 In eerste instantie was de Battle Bar een slider met een duidelijke middenlijn, maar dit is later veranderd naar een ShaderGraph om het mooier te maken
 
-<img width="600" height="250" alt="image" src="https://github.com/user-attachments/assets/097fdbe0-a759-4544-a120-dd1a49582a46" />
+<img width="750" height="300" alt="image" src="https://github.com/user-attachments/assets/7f62c8a2-600e-4d06-bf5f-5d3fdb2c59e5" />
 <br>
 <img width="400" height="286" alt="ezgif-121e5e6119855310" src="https://github.com/user-attachments/assets/ec0d8c04-7a45-482d-8cc0-25b416903527" />
 
