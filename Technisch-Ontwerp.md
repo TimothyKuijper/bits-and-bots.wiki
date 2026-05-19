@@ -95,7 +95,7 @@ Als je een nieuw onderdeel koopt met [geld](https://github.com/TimothyKuijper/bi
 
 ## Hoe krijg je geld?
 
-Geld wordt verkregen door middel van winnen. Als je een [gevecht]() wint krijg je geld.
+Geld wordt verkregen door middel van winnen. Als je een [gevecht](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp/#arena-fight-scene) wint krijg je geld.
 
 ## Wat kan ik met geld doen?
 
