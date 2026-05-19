@@ -534,7 +534,7 @@ Renzo | $\color{green}{\text{Aanwezig}}$ | intheek buas | model intheek afmaken,
 
 ```plaintext
 <details><summary>18 Mei</summary> <br> ... </details>
-<details><summary>19 Mei</summary> <br> ... </details>
+<details><summary>19 Mei</summary> <br> Thuiswerkdag </details>
 <details><summary>20 Mei</summary> <br> ... </details>
 <details><summary>21 Mei</summary> <br> ... </details>
 <details><summary>22 Mei</summary> <br> ... </details>
@@ -711,6 +711,23 @@ Momenteel is er een demo van de game, de klant was blij met de huidige progressi
 
 ### Wat kan beter
 
+#### 1. Documentatie
+- Wij beginnen achter te lopen op documentatie
+- Actiever na implementatie documentatie schrijven
+- Missende informatie inhalen, mogelijk zelfs thuis werken na schooltijd
+
+#### 2. Werkhouding
+- Het lokaal is warm, iedereen is loom en werkt minder hard door
+- Trek minder warme kleding aan, en haal die ventilator op!
+- Minder lange pauzes houden, 1 uur per dag
+
+#### 3. Kwaliteit van opgeleverd werk
+- Denk eraan om je aan de code/asset conventies te houden
+- Het hoeft niet in eerste instantie in een branch, maar op develop staat het netjes (corrigeer voor merge requests)
+- Kijk ook echt merge requests na! Niet automatisch accepteren en denken dat het maar goed is
+
+Deze sprint ging veel beter dan de eerste, en wij zijn allemaal trots op deze prestatie, maar dat betekend niet dat we nu achterover kunnen leunen. Voor sprint 3 moet de game af zijn, en wij houden allemaal deze feedback in acht.
+
 </details>
 
 
@@ -718,6 +735,17 @@ Momenteel is er een demo van de game, de klant was blij met de huidige progressi
 
 <details>
 <summary> Planning </summary>
+
+### Sprintdoelen
+- Game moet af!
+- Polish, denk aan tweens, jitter weghalen, transitions, vlugge code meer betrouwbaarder maken (geen bugs)
+- ALLE art in de game, vooral voor de garage scene, die heeft alleen nog een blockout
+- Lighting, de game ziet er kaal uit, en dat kan makkelijk opgelost worden met wat belichting
+- Alles klaarzetten voor inlevering Examencommisie
+- Voor de artists, alle documentatie afhebben in Word
+- Voor de developers, alle documentatie afhebben in de GitHub wiki (dus alle 11 paginas)
+
+Deze sprint wordt meer documentatie heavy! Denk eraan dat wij allemaal individueel ook aan het SBB kwalificatiedossier moeten houden
 
 </details>
 
