@@ -81,7 +81,7 @@ Als een onderdeel kapot is kan deze slechter of beter worden op basis van de _br
 
 ## Visual Sheet
 
-<img width="70%" height="auto" alt="Parts" src="https://github.com/user-attachments/assets/a900648a-b21f-4402-b9ab-8d7e923fcbfa" />
+<img width="70%" height="auto" alt="Parts" src="https://github.com/user-attachments/assets/e0b6dda2-a8b4-4caa-9afd-c255fd608b58" />
 
 ## Nieuwe Onderdelen
 
