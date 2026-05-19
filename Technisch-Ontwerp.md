@@ -25,9 +25,13 @@ Wanneer de speler op een onderdeel drukt zal de speler dit scherm zien. Hier kun
 
 <img width="250" height="450" alt="image" src="https://github.com/user-attachments/assets/7640be5d-680b-4e69-bbe3-9777e7293b1e" />
 
-In het geval dat een speler rolt voor een nieuw onderdeel zult ditzelfde scherm opduiken maar dan met het verschil tussen het huidige onderdeel van de speler en het nieuwe onderdeel. De knop waarmee je normaal repareert zijn context verandert naar het kopen van het nieuwe onderdeel.
+In het geval dat een speler rolt voor een nieuw onderdeel met [geld](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#money-system) zult ditzelfde scherm opduiken maar dan met het verschil tussen het huidige onderdeel van de speler en het nieuwe onderdeel. De knop waarmee je normaal repareert zijn context verandert naar het kopen van het nieuwe onderdeel.
 
 <img width="250" height="450" alt="image" src="https://github.com/user-attachments/assets/566528ba-e850-411c-b8a4-c4b5a6aba967" />
+
+### Rolling System In Plaats Van Match 3
+
+Het originele plan was om de speler willekeurige onderdelen te laten krijgen door Match 3 te spelen; alsof ze in een vuilnisbuit graven voor nieuwe onderdelen. Helaas was dit geschrapt door hoe laat het match 3 system af was. 
 
 ### Feedback
 
