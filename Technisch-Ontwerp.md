@@ -15,7 +15,7 @@ Tijdens het ontwerpen van het menu kregen we feedback dat alles veel comfortabel
 
 ## Onderdelen Scherm
 
-Als de speler op de "Build" knop in het [start scherm](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#start-scherm) drukt verandert het menu naar het onderdelen scherm. Hier kan een speler hun onderdelen managen. De speler kan nieuwe onderdelen krijgen door op de "Roll" knop te drukken (als zij genoeg geld hiervoor hebben), hun geld zien en door op de middelste elementen te drukken gaan naar het [manage scherm](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#onderdelen-management-scherm) van een onderdeel.
+Als de speler op de "Build" knop in het [start scherm](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#start-scherm) drukt verandert het menu naar het onderdelen scherm. Hier kan een speler hun onderdelen managen. De speler kan nieuwe onderdelen krijgen door op de "Roll" knop te drukken (als zij genoeg [geld](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#money-system) hiervoor hebben), hun geld zien en door op de middelste elementen te drukken gaan naar het [manage scherm](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#onderdelen-management-scherm) van een onderdeel.
 
 <img width="250" height="450" alt="image" src="https://github.com/user-attachments/assets/ba3f63ca-c4b3-44e8-9aa1-7ef5f038a67b" />
 
@@ -97,7 +97,7 @@ Geld wordt verkregen door middel van winnen. Als je een [gevecht]() wint krijg j
 
 ## Wat kan ik met geld doen?
 
-Met geld kun je nieuwe onderdelen [kopen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#nieuwe-onderdelen) of huidige [repareren](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#onderdeel-gezondheid).
+Met geld kun je voor nieuwe onderdelen [rollen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp/#onderdelen-scherm) en daarna [kopen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#nieuwe-onderdelen) of huidige [repareren](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#onderdeel-gezondheid).
 
 ## Visual Sheet
 
