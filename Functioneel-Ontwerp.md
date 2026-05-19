@@ -1,4 +1,4 @@
-# Game Design Document Bits & Bots
+# Bits & Bots - Game Design Document
 
 ## Content
 
@@ -229,7 +229,3 @@ Getting a full grid clear does damage calculated using every part together.
 ### 4.5 Customization
 
 In the garage, you can click on a part and using the left/right arrows on their respective side of the screen to switch to the previous/next skin in any given list of skins for that part. If a skin is not yet unlocked a button will show up to buy it with a set amount of money (see [4.1 Money](#41-money)).
-
-
-# Functioneel Ontwerp
-<img width="525" height="1109" alt="Schermafbeelding 2026-04-03 152758" src="https://github.com/user-attachments/assets/c6095f9d-7c7e-4251-989e-2a08f7d1ee8a" />
