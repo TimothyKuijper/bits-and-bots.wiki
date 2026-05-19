@@ -5,11 +5,11 @@
 | Artist / Product Owner | Ahmet     | Communicatie met de klant |
 | Developer / Lead Dev     | Timothy   | Checkt of code zich houdt aan de Code Conventies voordat MR's gemerged worden |
 | Artist / Lead Art     | Cicerio   | Let op dat alle models en textures correct in Unity staan|
-| Developer / Scrum Master | Ferron    | Schrijft en checkt de Trello board, Noteert de Standup en Standdowns |
-| Artist       | Renzo     | Maakt art |
-| Artist       | Delainy   | Maakt art |
-| Developer    | Noah      | Programmeur |
-| Developer    | Teffer    | Programmeur |
+| Developer / Scrum Master | Ferron    | Schrijft en checkt de Trello board, Noteert de Standup en Standdowns, maakt ook supporting gameplay mechanics |
+| Artist       | Renzo     | Maken van art assets o.a. de tiles en background art |
+| Artist       | Delainy   | Maken van art assets o.a. de enemy robot |
+| Developer    | Noah      | Maakt systemen voor gameplay o.a. de part system |
+| Developer    | Teffer    | Maakt mechanics voor gameplay o.a. de rank system |
 
 ## Externe Rollen
 
