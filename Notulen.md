@@ -543,10 +543,44 @@ Renzo | $\color{green}{\text{Aanwezig}}$ | intheek buas | model intheek afmaken,
 # Sprint 1
 
 <details>
-<summary> Planning </summary> </details>
+<summary> Planning </summary>
+
+### Game concepten en start project
+
+Het begin van de game! Wij hebben het over meerdere onderwerpen en concepten gehad, waaronder game waar je virussen moet verspreiden in een lichaam, een game waar je door een dungeon heen moet kruipen, en een turn-based combat game waar je alleen kan matchen als het jou beurt it.
+
+Uiteindelijk zijn we geland op een robot building en fighting game, waar je (een beetje net zoals Real Steel, de film) vecht tegen andere robots, en je deze robot bestuurd met de match 3, om vervolgens geld te verdienen als je een gevecht wint.
+
+### Sprintdoelen
+- Documentatie
+    - Wij willen een complete opzet maken in de GitHub Wiki zodat we precies weten wat er van ons verwacht wordt
+    - Hierbij kijken wij ook naar het officiele kwalificatiedossier van de SBB (Software Development 2024)
+- Unity project
+    - Wij willen een begin hebben in het Unity project, met alle libraries en scenes en setup die wij nodig hebben, exclusief test scenes, die worden aangemaakt waar nodig
+- GitHub
+    - Wij willen regels voor het maken van nieuwe features en hotfixes, en dit meteen oefenen door middel van de opzet van het Unity project, en ook meteen een .gitignore maken
+
+</details>
 
 <details>
 <summary> Review </summary> 
+
+### Comments
+- "Er is geen demo"
+- "Jullie hebben niet het coolste laten zien, en dat zou ik graag volgende keer als eerste willen zien"
+- "De consistency van de stijlen klopt niet"
+
+### Feedback
+- Volgende keer iets playable hebben
+- Ervoor zorgen dat er art in de game zit... überhaupt
+- In de presentatie onze huidige staat van de game laten zien, los van wie wat heeft gemaakt, één compleet product laten zien
+
+### Conclusie
+- ... We moeten een game hebben?
+- Alle losse onderdelen bij elkaar voegen om zo snel mogelijk de core game loop in elkaar te krijgen
+- De geld en rank systemen kunnen hier nog achterblijven
+
+Er is helaas niet veel meer te zeggen over de eerste review, ook te zien in de lengte van de retrospective. Er was onderling nog te veel stress wat er toe leidde dat wij ongecoordineerd aan het werk zijn gegaan.
 
 </details>
 
@@ -609,15 +643,19 @@ beginnen met deze art produceren en in de game zetten.
 
 </details>
 
-<details>
-<summary> Refinement </summary> 
-
-</details>
-
 # Sprint 2
 
 <details>
-<summary> Planning </summary> </details>
+<summary> Planning </summary>
+
+Na de eerste sprint waren hadden wij een lang gesprek over wat er in de tweede sprint anders kon, en dus zijn we gaan plannen.
+
+### Sprintdoelen
+- Alle core mechanics zijn af en functioneel voor een demo, waaronder de part system, match 3, tick system, en battle bar.
+- Er is een speelbare demo op een telefoon waar Ramses het spel op kan spelen
+- Er zit art in de game, de speler robot is 'bestuurbaar' met de match 3
+
+</details>
 
 <details>
 <summary> Review </summary> 
@@ -626,18 +664,15 @@ beginnen met deze art produceren en in de game zetten.
 
 <details>
 <summary> Retrospective </summary> 
-
-</details>
-
-<details>
-<summary> Refinement </summary> 
 
 </details>
 
 # Sprint 3
 
 <details>
-<summary> Planning </summary> </details>
+<summary> Planning </summary>
+
+</details>
 
 <details>
 <summary> Review </summary> 
@@ -646,10 +681,5 @@ beginnen met deze art produceren en in de game zetten.
 
 <details>
 <summary> Retrospective </summary> 
-
-</details>
-
-<details>
-<summary> Refinement </summary> 
 
 </details>
