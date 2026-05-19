@@ -542,6 +542,7 @@ Renzo | $\color{green}{\text{Aanwezig}}$ | intheek buas | model intheek afmaken,
 
 ----------
 
+
 # Sprint 1
 
 <details>
@@ -643,6 +644,7 @@ beginnen met deze art produceren en in de game zetten.
 
 </details>
 
+
 # Sprint 2
 
 <details>
@@ -687,16 +689,30 @@ Na de eerste sprint waren hadden wij een lang gesprek over wat er in de tweede s
 - "De match 3 werkt nog niet helemaal" *comment nadat er een gat in de match 3 zat in een voorbeeld filmpje*
 
 ### Feedback
-- 
+- Maak de iconen van de match 3 meer 'grimy'
+- Fix de match 3
+- Meer reden om parts te gebruiken
+- Iets van progressie, het lijkt doelloos nu
 
 ### Conclusie
+- Wij moeten een mechanic bedenken en implementeren die progressie geeft aan de game
+- Er moet samen met die progressie een duidelijke usecase zijn voor parts
+- De match 3 moet bug-vrij zijn!
+- De iconen, en andere delen van de game moeten meer als een geheel lijken
 
 </details>
 
 <details>
 <summary> Retrospective </summary> 
 
+### Wat ging goed
+
+Momenteel is er een demo van de game, de klant was blij met de huidige progressie en als wij nog één tandje sneller gaan kunnen wij een hele mooie game afhebben voor de deadline. Alle moment-to-moment gameplay is samengevoegd, alhoewel dit puur functioneel is, met alleen sommige onderdelen die voorzien zijn van art. Volgende sprint moeten wij alle art implementeren, denken aan polish en kleinere mechanics die de gameplay beter laten voelen.
+
+### Wat kan beter
+
 </details>
+
 
 # Sprint 3
 
@@ -706,11 +722,21 @@ Na de eerste sprint waren hadden wij een lang gesprek over wat er in de tweede s
 </details>
 
 <details>
-<summary> Review </summary> 
+<summary> Review (nvt) </summary> 
+
+### Comments
+
+### Feedback
+
+### Conclusie
 
 </details>
 
 <details>
-<summary> Retrospective </summary> 
+<summary> Retrospective (nvt) </summary> 
+
+### Wat ging goed
+
+### Wat kan beter
 
 </details>
