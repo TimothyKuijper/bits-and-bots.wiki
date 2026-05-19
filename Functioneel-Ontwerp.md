@@ -55,7 +55,7 @@ This document is meant for both the developers/artists and the client to get cle
 
 ### 1.2 Elevator Pitch
 
-"Game Name" is a Match-3-Meets-Robotwars game; you match 3 to counterattack your opposing warriors and upgrade your robot afterwards. Defeat all the robot warriors in the league to become the robo-champion!
+"Bits & Bots" is a Match-3-Meets-Robotwars game; you match 3 to counterattack your opposing warriors and upgrade your robot afterwards. Defeat all the robot warriors in the league to become the robo-champion!
 
 ## 2 Game Overview
 
