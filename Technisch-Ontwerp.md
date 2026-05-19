@@ -39,7 +39,7 @@ Origineel was de healthbar van onderdelen een herhaalde texture, waardoor het ge
 
 ## Visual Sheet
 
-<img width="65%" height="auto" alt="GarageScene" src="https://github.com/user-attachments/assets/5c8db01e-33cd-4032-a0d2-989ab83c66cf" />
+<img width="70%" height="auto" alt="GarageScene" src="https://github.com/user-attachments/assets/5c8db01e-33cd-4032-a0d2-989ab83c66cf" />
 
 # Part System
 
@@ -79,13 +79,13 @@ Als je een onderdeel repareert wordt zijn gezondheid volledig herstelt.
 
 Als een onderdeel kapot is kan deze slechter of beter worden op basis van de _break modifier_ stat. De reden waarom een onderdeel zijn break modifier nooit laten zien wordt is puur zodat spelers verrast kunnen worden of moeten leren welk onderdeel wat kan.
 
+## Visual Sheet
+
+<img width="70%" height="auto" alt="Parts" src="https://github.com/user-attachments/assets/a900648a-b21f-4402-b9ab-8d7e923fcbfa" />
+
 ## Nieuwe Onderdelen
 
 Als je een nieuw onderdeel koopt met [geld](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#money-system) word het huidige onderdeel van datzelfde type vervangen. Nieuwe onderdelen worden geschaald op de huidige [rang]() van de speler.
-
-## Visual Sheet
-
-<img width="65%" height="auto" alt="Parts" src="https://github.com/user-attachments/assets/fa813d5f-58c9-48c7-a11b-1f0cb62cfe65" />
 
 # Money System
 
@@ -103,7 +103,7 @@ Met geld kun je voor nieuwe onderdelen [rollen](https://github.com/TimothyKuijpe
 
 ## Visual Sheet
 
-<img width="65%" height="auto" alt="Money" src="https://github.com/user-attachments/assets/637ea7a1-5a34-4e5c-83a6-c8bc6afbf177" />
+<img width="70%" height="auto" alt="Money" src="https://github.com/user-attachments/assets/637ea7a1-5a34-4e5c-83a6-c8bc6afbf177" />
 
 
 # Arena (Fight Scene)
