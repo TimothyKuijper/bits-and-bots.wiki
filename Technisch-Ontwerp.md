@@ -35,7 +35,7 @@ Origineel was de healthbar van onderdelen een herhaalde texture, waardoor het ge
 
 ## Visual Sheet
 
-<img width="827" height="1169" alt="GarageScene" src="https://github.com/user-attachments/assets/66e32d09-75d0-499c-ba7d-ce40c093078a" />
+<img width="75%" height="auto" alt="GarageScene" src="https://github.com/user-attachments/assets/66e32d09-75d0-499c-ba7d-ce40c093078a" />
 
 # Part System
 
