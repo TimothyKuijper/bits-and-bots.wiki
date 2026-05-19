@@ -543,6 +543,9 @@ Renzo | $\color{green}{\text{Aanwezig}}$ | intheek buas | model intheek afmaken,
 # Sprint 1
 
 <details>
+<summary> Planning </summary> 
+
+<details>
 <summary> Review </summary> 
 
 </details>
@@ -614,6 +617,9 @@ beginnen met deze art produceren en in de game zetten.
 # Sprint 2
 
 <details>
+<summary> Planning </summary> 
+
+<details>
 <summary> Review </summary> 
 
 </details>
@@ -629,6 +635,10 @@ beginnen met deze art produceren en in de game zetten.
 </details>
 
 # Sprint 3
+
+<details>
+<summary> Planning </summary> 
+
 <details>
 <summary> Review </summary> 
 
