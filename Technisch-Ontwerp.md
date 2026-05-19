@@ -85,6 +85,8 @@ Als je een nieuw onderdeel koopt met [geld](https://github.com/TimothyKuijper/bi
 
 ## Visual Sheet
 
+<img width="75%" height="auto" alt="Parts" src="https://github.com/user-attachments/assets/252fe447-dfa9-48e1-933b-558f00a77d9b" />
+
 # Money System
 
 > Geschreven door Noah
