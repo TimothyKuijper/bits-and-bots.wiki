@@ -250,6 +250,30 @@ Waarom de naam `MoneyBag`? Deze vraag werd aan ons voorgeschoteld, en ons antwoo
 | `HasEnough(checkSum)` | `public static` | `bool` | Of de speler zijn geld hetzelfde of meer dan de `checkSum` is. |
 | `Remove(amount)` | `public static` | `void` | Haalt het `amount` van de speler hun geld af. |
 
+## Arena Camera
+
+> Gemaakt en geschreven door Ferron
+
+De arena camera zorgt voor dynamische poses iedere keer als de speler aanvalt, door de camera naar een willekeurig punt in een lijst de lerpen, dit geeft ook meer impact aan de acties van de speler
+
+<img width="400" height="406" alt="ezgif-2c9a8234f8586dde" src="https://github.com/user-attachments/assets/dd9a6dd6-4910-47cd-ac6f-8d1f46d9a16b" />
+
+### [`ArenaCamera`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Framework/ArenaCamera.cs)
+
+#### Properties
+| Variabel | Toegang | Type | Beschrijving |
+| --- | --- | --- | --- |
+| `camera` | `private` | `Transform` | De camera die van positie en rotatie wordt veranderd |
+| `cameraPositions` | `private` | `List<Transform>` | Alle Transforms waar de camera naartoe kan tweenen |
+| `_lastIndex` | `private` | `int` | De laatst gebruikte index van de lijst van positites, om repetitie te voorkomen |
+| `_moveTween` | `private` | `ITween` | De tween van het bewegen van de camera, om jitter te voorkomen wordt deze tween gekilled als er een nieuwe wordt gestart |
+| `_rotateTween` | `private` | `ITween` | De tween van het roteren van de camera, om jitter te voorkomen wordt deze tween gekilled als er een nieuwe wordt gestart |
+
+#### Methods
+| Method | Toegang | Return | Beschrijving |
+| --- | --- | --- | --- |
+| `SetRandomPosition()` | `public` | `void` | Tweened de camera naar een willekeurige positie uit de lijst van `cameraPositions` |
+
 # Rank Systeem
 > Gemaakt en geschreven door Teffer
 
