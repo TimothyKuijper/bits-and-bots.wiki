@@ -18,7 +18,7 @@
 | Klant        | Ramses    | Opdrachtgever |
 | Examinator   | Erwin     | Beoordelaar |
 
-## Programmas
+## Software
 
 | Naam | Versie | Beschrijving |
 | -- | -- | -- |
