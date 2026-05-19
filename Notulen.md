@@ -540,9 +540,14 @@ Renzo | $\color{green}{\text{Aanwezig}}$ | intheek buas | model intheek afmaken,
 
 ----------
 
-# Retrospectief
+# Sprint 1
 
-## Sprint 1
+## Review
+
+## Retrospective
+
+<detail>
+<summary> Retro </summary>
 
 ### Wat ging goed
 
@@ -598,22 +603,22 @@ beginnen met deze art produceren en in de game zetten.
 - Hoe je eigen werk bij in documentatie!  
 - Dit kan ook gebruikt worden tijdens standup en down.
 
-## Sprint 2
+</detail>
 
-## Sprint 3
+## Refinement
 
-# Review
+# Sprint 2
 
-## Sprint 1
+## Review
 
-## Sprint 2
+## Retrospective
 
-## Sprint 3
+## Refinement
 
-# Refinement
+# Sprint 3
 
-## Sprint 1
+## Review
 
-## Sprint 2
+## Retrospective
 
-## Sprint 3
+## Refinement
