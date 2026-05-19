@@ -532,11 +532,13 @@ Renzo | $\color{green}{\text{Aanwezig}}$ | intheek buas | model intheek afmaken,
 
 ## Week 10: 18/5 - 22/5
 
+```plaintext
 <details><summary>18 Mei</summary> <br> ... </details>
 <details><summary>19 Mei</summary> <br> ... </details>
 <details><summary>20 Mei</summary> <br> ... </details>
 <details><summary>21 Mei</summary> <br> ... </details>
 <details><summary>22 Mei</summary> <br> ... </details>
+```
 
 ----------
 
@@ -596,8 +598,6 @@ volgende sprint dus aan elkaar lijmen voor een early build van de game.
 Op het gebied van art zijn de meeste ideeën al uitgedacht in de concept phase. Komende sprint kunnen we  
 beginnen met deze art produceren en in de game zetten.  
 
----
-
 ### Wat kan beter
 
 #### 1. Actieve houding
@@ -648,17 +648,48 @@ beginnen met deze art produceren en in de game zetten.
 <details>
 <summary> Planning </summary>
 
-Na de eerste sprint waren hadden wij een lang gesprek over wat er in de tweede sprint anders kon, en dus zijn we gaan plannen.
+Na de eerste sprint waren hadden wij een lang gesprek over wat er in de tweede sprint anders kon, en dus zijn we gaan plannen. In de eerste sprint hebben wij nieteens een demo klaar kunnen zetten. Gelukkig hebben wij hier constructieve feedback over gekregen en kunnen wij met goede moed beginnen aan deze sprint
 
 ### Sprintdoelen
+
+#### Algemeen (gebaseerd op feedback van sprint 1)
 - Alle core mechanics zijn af en functioneel voor een demo, waaronder de part system, match 3, tick system, en battle bar.
 - Er is een speelbare demo op een telefoon waar Ramses het spel op kan spelen
 - Er zit art in de game, de speler robot is 'bestuurbaar' met de match 3
+
+#### Unity
+- Match 3
+    - De match 3 werkt zonder te veel bugs (kan indien nog opgelost worden in sprint 3)
+    - De match 3 ziet er beter uit, en heeft 3d icons in plaats van gekleurde 2d sprites
+    - De achtergrond van de match 3 is ook een 3d model
+- Part system
+    - Je kan parts willekeurig kopen in plaats van upgraden
+    - Je kan via een menu je huidige parts zien en mogelijke damage repareren
+    - Dit menu moet zich binnen de garage bevinden, en is dus niet een aparte scene (de main menu)
+- Tick system
+    - De vijanden kunnen aanvallen gebaseerd op een lijst van ticks
+    - Dit moet instelbaar zijn in de Inspector, dus zonder code aan te passen
+- Battle bar
+    - De battle bar moet meer zijn dan een slider, en moet zijn eigen visuele identiteit krijgen binnen de game
+    - De battle bar moet voor beide partijen werken, de vijand en de speler moeten allebei invloed kunnen hebben op de battle bar
+    - De battle bar moet checken of er een zet is gemaakt, door wie, en of dit het einde van het gevecht is
 
 </details>
 
 <details>
 <summary> Review </summary> 
+
+### Comments
+- "Wat cool om eindelijk de game te zien"
+- "Ik zie nu wat jullie bedoelen"
+- "Er is wat visuele inconsistentie tussen de iconen en de speler, ik zou verwachten dat het minder saturated is"
+- "Jullie hebben enorm veel progressie gemaakt deze sprint"
+- "De match 3 werkt nog niet helemaal" *comment nadat er een gat in de match 3 zat in een voorbeeld filmpje*
+
+### Feedback
+- 
+
+### Conclusie
 
 </details>
 
