@@ -5,10 +5,10 @@
 * [Agile Planning](https://github.com/TimothyKuijper/bits-and-bots/wiki/Agile-Planning)
 * [Asset Conventions](https://github.com/TimothyKuijper/bits-and-bots/wiki/Asset-Conventions)
 * [Code Conventions](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Conventions)
-* [Code Documentation](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation) $\color{red}{\text{Nog niet af!}}$
+* [Code Documentation](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation) $\color{orange}{\text{Bijna af!}}$
 * [Functioneel Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp) $\color{red}{\text{Nog niet af!}}$
 * [Gitflow (versiebeheer conventies)](https://github.com/TimothyKuijper/bits-and-bots/wiki/Gitflow)
-* [Notulen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Notulen) $\color{red}{\text{Nog niet af!}}$
+* [Notulen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Notulen) $\color{orange}{\text{Bijna af!}}$
 * [Pipeline](https://github.com/TimothyKuijper/bits-and-bots/wiki/Pipeline)
 * [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp) $\color{red}{\text{Nog niet af!}}$
 * [User Tests](https://github.com/TimothyKuijper/bits-and-bots/wiki/Testfootage) $\color{red}{\text{Nog niet af!}}$
