@@ -54,7 +54,7 @@ Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=ySlYLPVWzkc)
 
 ## User 3 - Min
 
-Bekijk de footage op [YouTube](https://www.youtube.com/shorts/oibOnwAwGqQ)
+Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=oibOnwAwGqQ)
 
 ### Feedback
 
