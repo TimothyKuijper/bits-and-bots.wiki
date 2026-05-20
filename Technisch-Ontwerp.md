@@ -145,6 +145,8 @@ De **waarom** voor het terug duwen van de bar naar de tegenstander hun kant is o
 
 Als de bar de speler hun kant bereikt, verliest de speler rang en verkrijgt **geen** geld.
 
+<img width="453" height="445" alt="image" src="https://github.com/user-attachments/assets/c2fe4385-be67-42d4-ace0-69ffea574f79" />
+
 ### [Code](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#winnen-en-verliezen)
 
 ## Gevecht
