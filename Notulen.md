@@ -644,6 +644,20 @@ beginnen met deze art produceren en in de game zetten.
 
 </details>
 
+<details>
+<summary> Refinement </summary> 
+
+### Nieuwe taken
+- Unity project opzet (Timothy)
+- Unity project library imports (Ferron / Noah)
+- Unity project folders en voorbeelden en scenes klaarzetten (Ferron)
+- Begin met de GitHub Wiki paginas (Teffer)
+
+### Doorslepende taken
+Eerste sprint, nog niks wat niet af kan zijn!
+
+</details>
+
 
 # Sprint 2
 
@@ -730,6 +744,24 @@ Deze sprint ging veel beter dan de eerste, en wij zijn allemaal trots op deze pr
 
 </details>
 
+<details>
+<summary> Refinement </summary> 
+
+### Nieuwe taken
+- Match 3 tweens geven (Timothy)
+- Match 3 dev art weghalen voor de nieuwe art en hier ook met code polish aan geven (Timothy)
+- Een part system waar je nieuwe parts kan rollen (Noah)
+- Een menu voor het part systeem in de main menu (Noah)
+- Een tick systeem voor vijanden terug te vechten in de arena (Ferron)
+- Battle bar moet in de arena zitten en niet in een aparte scene (Ferron)
+
+### Doorslepende taken
+- Match 3, is begin aan gemaakt (Timothy)
+- Battle bar, test goed maar is nog een slider (Ferron)
+- Part systeem, simpel begin gemaakt (Noah)
+
+</details>
+
 
 # Sprint 3
 
@@ -766,5 +798,18 @@ Deze sprint wordt meer documentatie heavy! Denk eraan dat wij allemaal individue
 ### Wat ging goed
 
 ### Wat kan beter
+
+</details>
+
+<details>
+<summary> Refinement </summary> 
+
+### Nieuwe taken
+- Documentatie (Iedereen)
+- Rank system (Teffer)
+
+### Doorslepende taken
+- Match 3 bugs oplossen (Timothy)
+- Part system definitief maken (geen placeholders) (Noah)
 
 </details>
