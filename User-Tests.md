@@ -9,7 +9,7 @@ In sprint 1 hebben wij geen usertesting videos kunnen maken omdat er nog geen mi
 
 ## User 1 - Ramses
 
-### Video
+[Er is nog geen video beschikbaar]
 
 ### Feedback
 
@@ -17,7 +17,7 @@ In sprint 1 hebben wij geen usertesting videos kunnen maken omdat er nog geen mi
 
 ## User 2 - Jonas
 
-### Video
+Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=ySlYLPVWzkc)
 
 ### Feedback
 
@@ -25,7 +25,7 @@ In sprint 1 hebben wij geen usertesting videos kunnen maken omdat er nog geen mi
 
 ## User 3 - Min
 
-### Video
+Bekijk de footage op [YouTube](https://www.youtube.com/shorts/oibOnwAwGqQ)
 
 ### Feedback
 
@@ -35,7 +35,7 @@ In sprint 1 hebben wij geen usertesting videos kunnen maken omdat er nog geen mi
 
 ## User 4 - Zico
 
-### Video
+Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=mTIxX5WTBtE)
 
 ### Feedback
 
@@ -43,7 +43,7 @@ In sprint 1 hebben wij geen usertesting videos kunnen maken omdat er nog geen mi
 
 ## User 5 - Merlijn
 
-### Video
+Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=9SWTN5HHm68)
 
 ### Feedback
 
