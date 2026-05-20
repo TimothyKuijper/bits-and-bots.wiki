@@ -661,6 +661,8 @@ De [`TransitionPlayer`](https://github.com/TimothyKuijper/bits-and-bots/blob/mai
 
 # Match 3
 
+> Gemaakt en geschreven door Timothy
+
 Dit systeem is ontwikkeld met het doel om een werkende match-3 mechanic te bouwen waarbij spelers objecten kunnen swipen en matches van 3 of meer kunnen maken.
 
 De code bestaat uit drie hoofdcomponenten:
