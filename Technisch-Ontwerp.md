@@ -111,7 +111,7 @@ Met geld kun je voor nieuwe onderdelen [rollen](https://github.com/TimothyKuijpe
 ## Battle Bar
 
 ### Basis
-De battle bar is de **core** van het combat systeem. Het bepaalt hoe ver een gevecht is, en of de speler [wint of verliest](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#winnen-en-verliezen). 
+De battle bar is de **core** van het combat systeem. Het bepaalt hoe ver een gevecht is, en of de speler [wint of verliest](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#winnen-en-verliezen) op basis van welk einde van de bar bereikt wordt. 
 
 <img width="456" height="146" alt="image" src="https://github.com/user-attachments/assets/c1b6483c-a046-4d12-96a5-547df32e75ac" />
 
