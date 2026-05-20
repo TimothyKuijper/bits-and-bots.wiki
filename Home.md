@@ -11,7 +11,7 @@
 * [Notulen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Notulen) $\color{orange}{\text{Bijna af!}}$
 * [Pipeline](https://github.com/TimothyKuijper/bits-and-bots/wiki/Pipeline)
 * [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp) $\color{red}{\text{Nog niet af!}}$
-* [User Tests](https://github.com/TimothyKuijper/bits-and-bots/wiki/Testfootage) $\color{red}{\text{Nog niet af!}}$
+* [User Tests](https://github.com/TimothyKuijper/bits-and-bots/wiki/User-Tests) $\color{orange}{\text{Bijna af!}}$
 
 ### Werkprocessen (Moeten we kunnen afvinken voor einde 3de sprint)
 - Product Backlog
