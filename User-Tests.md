@@ -15,13 +15,42 @@ In sprint 1 hebben wij geen usertesting videos kunnen maken omdat er nog geen mi
 
 ### Conclusie
 
+#### Positief
+
+#### Negatief
+
+#### Bugs
+
 ## User 2 - Jonas
 
 Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=ySlYLPVWzkc)
 
 ### Feedback
 
+- "Settings knop die werkt niet"
+- "Dat is een kleine grid"
+- "Ooh dit is cool" [In build menu]
+- "Ik heb geen geld? Ok? Geld krijgen. Get yo money up not yo funny up"
+- "Ik heb geen geld?? Where's my money??"
+- "Ik vind dit heel vet" [Wij hadden het over de UI]
+- "Die rank opbouwen lijkt alsof ik in rainbow six siege zit"
+- "WWOOWW!!" [Zat in de match 3 te spammen en alle icons vlogen weg]
+- "Ik zie niet zo heel veel want die andere robot guy is bevroren in schok"
+- "Ik kan nogsteeds mergen" [Nadat een match was afgelopen]
+
 ### Conclusie
+
+#### Positief
+- De build menu is cool
+
+#### Negatief
+- Rank icoon lijkt op iets uit Rainbow Six Siege
+- Vijandelijke robot moet animaties krijgen
+
+#### Bugs
+- Geen geld als je een gevecht wint
+- Mergen nadat een gevecht af is moet onmogelijk zijn
+- Match 3 iconen beter laten tweenen zodat ze niet overal naartoe kunnen vliegen
 
 ## User 3 - Min
 
@@ -29,7 +58,23 @@ Bekijk de footage op [YouTube](https://www.youtube.com/shorts/oibOnwAwGqQ)
 
 ### Feedback
 
+- [Begon eerst stil te spelen van menu naar arena]
+- "Waarom worden automatisch die 3 niet gematched?"
+- "Omg ik kan die gele niet aanraken" [Match 3]
+- "Als speler moet ik punten krijgen om aan te vallen op rood?" [Hadden het over de game loop]
+- "Too poor, hoe krijg je geld??"
+- "Ja is wel leuk, ik vind de art leuk"
+
 ### Conclusie
+
+#### Positief
+- De art is leuk (naderhand nog besproken, de arena scene, de garage is nog kaal)
+
+#### Negatief
+- Match 3 matched niet automatisch
+
+#### Bugs
+- Match 3 swapped soms niet zijn directe buren
 
 # Sprint 3
 
@@ -38,8 +83,45 @@ Bekijk de footage op [YouTube](https://www.youtube.com/shorts/oibOnwAwGqQ)
 Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=mTIxX5WTBtE)
 
 ### Feedback
+- "Ik ben wel erg positief over de menu, erg leuk"
+- "De knoppen hadden van mij wel meer kleur mogen hebben"
+- "De bar is echt sick, is echt f*cking mooi, wie de f*ck heeft die gemaakt"
+- "Ik vind de animaties erg leuk"
+- "Ik ben winner!"
+- "De graphics die zijn erg positief, daar ben ik blij mee"
+- "Ik vind de UI ook wel mooi"
+- "De grid voelt klein, ik heb ook erg lange vingers, dus het is moeilijk om de rest van het grid te zien"
+- "Er is veel visual clarity tussen de icons dus dat is top"
+- "Het is een beetje laggy" [Kwam door Ferron zijn telefoon]
+- "Oh my god het is GAMBLING!!!"
+- "Wow ik heb een rare!" [In build menu]
+- "Too poor! Omg, [Checkt huidige build], wat doet het? Ik heb de part maar waar moet ik ze selecten"
+- "Waar zijn de items gestored? Ik heb ze net gekocht"
+- "De bar is sowieso meer gevult dan de eerste keer"
+- "Het gaat wel sneller naar mijn idee met mijn nieuwe spullen"
+- "Ik merk wel dat als er al dingen vallen in een match 3 positie dan gebeurd er niks"
+- "Voor de rest, honestly ik vind het visually heel erg cool"
+- "Weetje, het is een game, en uh- dat kan ik niet zeggen"
+- "Ik heb een positieve ervaring, komt mede door dat het smooth speelt"
+- "Ik ben echt nogsteeds impressed met die bar, die vind ik echt cool"
 
 ### Conclusie
+
+#### Positief
+- De main menu ziet er goed uit
+- De battle bar ziet er SUPER goed uit
+- De animaties van o.a. het menu en de speler zijn leuk
+- Er is duidelijke visual clarity tussen de iconen
+- De game voelt smooth in gameplay (laggy door Ferron zijn telefoon)
+
+#### Negatief
+- De basic knoppen (main menu, terug knop in arena) had wel meer kleur mogen hebben
+- De grid voelt klein aan, mag groter
+- Het is onduidelijk hoe parts rollen en replacen werkt, alsof er een inventory moet zijn
+- Er is soms een match in het grid maar die wordt niet gezien als een match voordat de speler het swapped
+
+#### Bugs
+- Game is laggy op minder goede telefoons
 
 ## User 5 - Merlijn
 
@@ -48,3 +130,9 @@ Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=9SWTN5HHm68)
 ### Feedback
 
 ### Conclusie
+
+#### Positief
+
+#### Negatief
+
+#### Bugs
