@@ -119,7 +119,7 @@ De battle bar is de **core** van het combat systeem. Het bepaalt hoe ver een gev
 
 ### Tick System
 
-Tijdens een gevecht geeft de vijand pushback. Dit is doormiddel van het tick system. Zie ticks als een soort beat, waar elke tick het een aantal seconden wacht tot de volgende. Voorbeeld van een serie van ticks:
+Tijdens een gevecht geeft de vijand pushback. Dit is doormiddel van het tick system. Zie ticks als een soort beat, waar elke tick het een aantal seconden wacht tot de volgende. Voorbeeld van een tick-patroon:
 
 tick (1 seconden) > tick (.4 seconden) > tick (2 seconden) > tick (.1 seconden)
 
