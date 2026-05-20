@@ -151,6 +151,6 @@ Als de bar de speler hun kant bereikt, verliest de speler rang en verkrijgt **ge
 
 ## Gevecht
 
-### Animaties, tweens, en juice
+Bovenaan het scherm zie je het gevecht uitspelen, dit geeft wat context aan wat je doet. Als je een match maakt speelt de speler hun robot een animatie af en verandert de camera angle. Zie [hier](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#match-3) voor een voorbeeld.
 
 ## Visual Sheet
