@@ -1,5 +1,5 @@
 # Hoe testen wij?
-Wij testen door blind de speler het spel te laten spelen, alle feedback die een speler heeft wordt genoteerd, nadat de speler denkt klaar te zijn stellen wij een paar open vragen over mogelijke verbeterpunten van de game, hier wordt een lijst van gemaakt die later gebruikt kan worden om fix commits te maken.
+Wij testen door blind de speler het spel te laten spelen, alle feedback (en ook zeker wat leuke comments) die een speler heeft wordt genoteerd, nadat de speler denkt klaar te zijn stellen wij een paar open vragen over mogelijke verbeterpunten van de game.
 
 # Sprint 1
 
@@ -128,11 +128,33 @@ Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=mTIxX5WTBtE)
 Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=9SWTN5HHm68)
 
 ### Feedback
+- "Ik vind die POV verandering wel heel mooi"
+- "Als er 3 op een rij staan activeren ze niet, dat valt mij op"
+- "Het is best wel statisch" [Animaties]
+- "Ik zie wel die- ik neem aan dat het een health bar is?"
+- "Zo, het wilt gewoon niet" [Match werdt niet gemaakt]
+- "Jammer dat ik niet iets van een bonus krijg, bijvoorbeeld als ik 5 op een rij krijg ofzo"
+- "Oh- Niks werkt of zoiets? De hele game is gewoon..."
+- "Ik zie dat de tijd de hele tijd terug ga? Is dat een feature?"
+- "Ik snap ook niet een beetje wat het nut is van de timer"
+- "Ik zie build, ik neem aan- oohhh sickkk"
+- "Zo, ik snap even niet hoe ik het kan veranderen eigenlijk"
+- "Oh omdat ik hierzo roll parts doe"
+- "Je kan hem ook zelfs repareren, ik vind het wel echt cool"
+- "Omdat het midden op het scherm zo gehighlight is had ik niet door dat er een roll knop was"
 
 ### Conclusie
 
 #### Positief
+- Het is cool dat je parts kan repareren
+- De build mode is heel cool, nadat Merlijn er achter kwam dat het bestaat
+- De steeds veranderende camera angles zijn cool en maken de game dynamischer
 
 #### Negatief
+- De game voelt nog wat statisch aan, ook door animaties
+- Als je 3 op een rij heb en deze niet zelf activeerd, dan is er geen match
+- Het nut van de battle bar is niet duidelijk
+- Parts inzien en rollen voor parts heeft geen duidelijke onderscheiding
 
 #### Bugs
+- De match 3 en de complete game loop kan stoppen als je buiten de rand van het grid probeert te slepen
