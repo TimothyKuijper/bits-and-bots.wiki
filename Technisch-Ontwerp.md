@@ -105,20 +105,23 @@ Met geld kun je voor nieuwe onderdelen [rollen](https://github.com/TimothyKuijpe
 
 <img width="70%" height="auto" alt="Money" src="https://github.com/user-attachments/assets/637ea7a1-5a34-4e5c-83a6-c8bc6afbf177" />
 
-
 # Arena (Fight Scene)
-> (nog niet) Geschreven door Ferron
+> Geschreven door Noah
 
 ## Match 3
+> Gemaakt door Timothy
 
 ### Design van de Match 3
 
-### Bugs van de Match 3
-
 ## Gevecht
+> Gemaakt door Ferron
 
 ### Animaties, tweens, en juice
 
 ## Battle Bar
+> Gemaakt door Ferron
 
 ## Winnen en Verliezen
+> Gemaakt door Ferron
+
+## Visual Sheet
