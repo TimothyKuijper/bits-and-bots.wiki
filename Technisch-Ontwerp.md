@@ -117,7 +117,7 @@ Met geld kun je voor nieuwe onderdelen [rollen](https://github.com/TimothyKuijpe
 
 ## Gevecht
 
-### Animaties en speciale aanvallen
+### Animaties, tweens, en juice
 
 ## Battle Bar
 
