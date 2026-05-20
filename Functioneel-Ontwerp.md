@@ -93,12 +93,6 @@ In battle mode, you play match 3.
 
 ### 2.8 Look & Feel
 
-#### Look
-
-LOOK INFO HERE
-
-#### Feel
-
 Game should feel snappy in everything gameplay related. As soon as you have your input down, the game reacts. UI instead should still feel quick, but activate on input up to give the player some control of their decisions. Pacing between screens should feel snappy and quick (fast loading times). Everything should also feel mechanical with their smoothing and feel.
 
 ## 3 Gameplay Overview
