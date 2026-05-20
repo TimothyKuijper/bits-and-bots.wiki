@@ -108,20 +108,47 @@ Met geld kun je voor nieuwe onderdelen [rollen](https://github.com/TimothyKuijpe
 # Arena (Fight Scene)
 > Geschreven door Noah
 
-## Match 3
-> Gemaakt door Timothy
-
-### Design van de Match 3
-
-## Gevecht
-> Gemaakt door Ferron
-
-### Animaties, tweens, en juice
-
 ## Battle Bar
-> Gemaakt door Ferron
+
+### Basis
+De battle bar is de **core** van het combat systeem. Het bepaalt hoe ver een gevecht is, en of de speler [wint of verliest](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#winnen-en-verliezen). 
+
+<img width="456" height="146" alt="image" src="https://github.com/user-attachments/assets/c1b6483c-a046-4d12-96a5-547df32e75ac" />
+
+#### [Code](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#battle-bar)
+
+### Tick System
+
+Tijdens een gevecht geeft de vijand pushback. Dit is doormiddel van het tick system. Zie ticks als een soort beat, waar elke tick het een aantal seconden wacht tot de volgende. Voorbeeld van een serie van ticks:
+
+tick (1 seconden) > tick (.4 seconden) > tick (2 seconden) > tick (.1 seconden)
+
+Hierdoor wordt de speler niet te snel overweldigd door een constante force.
+
+- GIF VAN TICKS OP BATTLE BAR ZONDER SPELER INTERACTIE
+
+#### [Code](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#tick-systeem)
+
+## Match 3
+
+De match 3 is **hoe** de speler terug vecht om de [battle bar](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#battle-bar) te duwen naar de tegenstander hun kant. Wanneer de speler een match van 3 of meer zelfde icons krijgt duwt de speler de bar terug op basis van hoeveel schade alle [onderdelen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#part-system) bij elkaar doen.
+
+- GIF VAN MATCHEN EN BAR TERUG DUWEN
+
+### [Code](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#match-3)
 
 ## Winnen en Verliezen
-> Gemaakt door Ferron
+
+De **waarom** voor het terug duwen van de bar naar de tegenstander hun kant is om te winnen uiteindelijk. Als je wint krijg je [geld](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp/#money-system) voor nieuwe en huidige onderdelen en [rang]() om over het algemeen verder te komen.
+
+<img width="500" height="446" alt="image" src="https://github.com/user-attachments/assets/441d757d-cb85-42d6-ad96-3093edf651ba" />
+
+Als de bar de speler hun kant bereikt, verliest de speler rang en verkrijgt **geen** geld.
+
+### [Code](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#winnen-en-verliezen)
+
+## Gevecht
+
+### Animaties, tweens, en juice
 
 ## Visual Sheet
