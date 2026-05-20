@@ -6,6 +6,54 @@ Tick patterns zijn een lijst van 'Ticks', iedere tick heeft een float voor Damag
 
 <img width="340" height="410" alt="image" src="https://github.com/user-attachments/assets/28a7dd25-a629-4ecb-b0da-6421a333c99c" />
 
+### Mermaid Graph
+```mermaid
+flowchart LR
+
+    subgraph TP["TickPattern (ScriptableObject)"]
+        direction LR
+
+        TP1["Ticks : List<Tick>"]
+
+        T1["Tick 1<br/>Damage = 10<br/>Duration = 1.0s"]
+        T2["Tick 2<br/>Damage = 20<br/>Duration = 0.5s"]
+        T3["Tick 3<br/>Damage = 5<br/>Duration = 2.0s"]
+
+        TP1 --> T1
+        TP1 --> T2
+        TP1 --> T3
+    end
+
+    subgraph TR["TickRunner"]
+        direction TB
+
+        R1["Start TickPattern"]
+        R2["Lees volgende Tick"]
+        R3["Damage × damageMultiplier"]
+        R4["Execute OnAttack(float damage)"]
+        R5["Wacht Duration ÷ speedMultiplier"]
+        R6{"Meer Ticks?"}
+
+        R1 --> R2
+        R2 --> R3
+        R3 --> R4
+        R4 --> R5
+        R5 --> R6
+        R6 -- Ja --> R2
+        R6 -- Nee --> END["Stop"]
+    end
+
+    TP -->|"TickPattern wordt afgespeeld"| TR
+
+    DMG["damageMultiplier<br/>Meer damage per Tick"]
+
+    SPD["speedMultiplier<br/>Snellere of tragere timing"]
+
+    R3 -. gebruikt .-> DMG
+    R5 -. gebruikt .-> SPD
+```
+
+
 ### [`TickPattern`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/TickSystem/TickPattern.cs)
 #### Properties
 | Variabel | Toegang | Type | Beschrijving |
