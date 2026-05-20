@@ -125,7 +125,7 @@ tick (1 seconden) > tick (.4 seconden) > tick (2 seconden) > tick (.1 seconden)
 
 Hierdoor wordt de speler niet te snel overweldigd door een constante force.
 
-<img width="562" height="1008" alt="20260520-1336-45 4931170" src="https://github.com/user-attachments/assets/4f2875c8-eb54-451c-883d-0b8e64053bbf" />
+<img width="50%" height="auto" alt="20260520-1336-45 4931170" src="https://github.com/user-attachments/assets/4f2875c8-eb54-451c-883d-0b8e64053bbf" />
 
 #### [Code](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#tick-systeem)
 
@@ -133,7 +133,7 @@ Hierdoor wordt de speler niet te snel overweldigd door een constante force.
 
 De match 3 is **hoe** de speler terug vecht om de [battle bar](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#battle-bar) te duwen naar de tegenstander hun kant. Wanneer de speler een match van 3 of meer zelfde icons krijgt duwt de speler de bar terug op basis van hoeveel schade alle [onderdelen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#part-system) bij elkaar doen.
 
-<img width="562" height="1004" alt="20260520-1338-17 9203995" src="https://github.com/user-attachments/assets/a05b8352-2441-4859-beba-463011e14279" />
+<img width="50%" height="auto" alt="20260520-1342-07 8917050" src="https://github.com/user-attachments/assets/622b4d15-65de-46d2-b9bb-aec7d36b6112" />
 
 ### [Code](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#match-3)
 
