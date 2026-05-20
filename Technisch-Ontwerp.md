@@ -123,6 +123,8 @@ Tijdens een gevecht geeft de vijand pushback. Dit is doormiddel van het tick sys
 
 tick (1 seconden) > tick (.4 seconden) > tick (2 seconden) > tick (.1 seconden)
 
+<img width="366" height="436" alt="image" src="https://github.com/user-attachments/assets/f81f0a1a-5efd-40d1-b027-0ee3bfe7a056" />
+
 Hierdoor wordt de speler niet te snel overweldigd door een constante force.
 
 <img width="50%" height="auto" alt="20260520-1336-45 4931170" src="https://github.com/user-attachments/assets/4f2875c8-eb54-451c-883d-0b8e64053bbf" />
