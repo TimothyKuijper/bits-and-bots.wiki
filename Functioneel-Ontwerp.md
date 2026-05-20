@@ -43,7 +43,7 @@
     - [Customization](#45-customization)
 5. [Graphics](#5-graphics)
 6. [Audio](#6-audio)
-7. [Narative](#7-narative)
+7. [Narrative](#7-narative)
 8. [Characters](#8-characters)
 9. [Game World](#9-game-world)
 
@@ -223,3 +223,17 @@ Getting a full grid clear does damage calculated using every part together.
 ### 4.5 Customization
 
 In the garage, you can click on a part and using the left/right arrows on their respective side of the screen to switch to the previous/next skin in any given list of skins for that part. If a skin is not yet unlocked a button will show up to buy it with a set amount of money (see [4.1 Money](#41-money)).
+
+## 5 Graphics
+
+## 6 Audio
+
+## 7 Narrative
+
+## 8 Characters
+
+This game has no actual solid characters. The player is an unknown entity that controls their robot, fighting other robots in the arena.
+
+## 9 Game World
+
+# Scope Changes During Development
