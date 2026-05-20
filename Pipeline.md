@@ -2,13 +2,13 @@
 
 | Rol          | Naam | Beschrijving |
 |--------------|--------|-------------|
-| Artist / Product Owner | Ahmet     | Communicatie met de klant |
-| Developer / Lead Dev     | Timothy   | Checkt of code zich houdt aan de Code Conventies voordat MR's gemerged worden |
-| Artist / Lead Art     | Cicerio   | Let op dat alle models en textures correct in Unity staan|
+| Artist / Product Owner | Ahmet     | Communicatie met de klant, en maakt art assets o.a. concepten en de arena |
+| Developer / Lead Dev     | Timothy   | Checkt of code zich houdt aan de Code Conventies voordat MR's gemerged worden en maakt de match 3 mechanic |
+| Artist / Lead Art     | Cicerio   | Let op dat alle models en textures correct in Unity staan en maakt art assets o.a. de speler robot en de match 3 frame |
 | Developer / Scrum Master | Ferron    | Schrijft en checkt de Trello board, Noteert de Standup en Standdowns, maakt ook supporting gameplay mechanics |
 | Artist       | Renzo     | Maken van art assets o.a. de tiles en background art |
 | Artist       | Delainy   | Maken van art assets o.a. de enemy robot |
-| Developer    | Noah      | Maakt systemen voor gameplay o.a. de part system |
+| Developer    | Noah      | Maakt systemen voor gameplay o.a. de part system en UI |
 | Developer    | Teffer    | Maakt mechanics voor gameplay o.a. de rank system |
 
 ## Externe Rollen
