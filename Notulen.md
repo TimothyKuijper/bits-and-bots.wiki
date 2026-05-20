@@ -807,6 +807,11 @@ Deze sprint wordt meer documentatie heavy! Denk eraan dat wij allemaal individue
 ### Nieuwe taken
 - Documentatie (Iedereen)
 - Rank system (Teffer)
+- Rank system in het menu zetten en laten werken met de part en battle bar systems (Teffer)
+- Meer dynamische camera (Ferron)
+- Build klaarzetten voor inlevermoment (Ferron)
+- Nog meer documentatie (Iedereen)
+- Nog heel veel meer documentatie (Iedereen)
 
 ### Doorslepende taken
 - Match 3 bugs oplossen (Timothy)
