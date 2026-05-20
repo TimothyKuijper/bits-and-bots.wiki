@@ -43,6 +43,8 @@
     - [Customization](#45-customization)
 5. [Graphics](#5-graphics)
 6. [Audio](#6-audio)
+    - [Garage](#61-garage)
+    - [Battle](#62-battle)
 7. [Narrative](#7-narative)
 8. [Characters](#8-characters)
 9. [Game World](#9-game-world)
@@ -226,14 +228,40 @@ In the garage, you can click on a part and using the left/right arrows on their 
 
 ## 5 Graphics
 
+Graphically the game has some grunge and a dark futuristic tone, but somewhat in a cartoony fashion kinda like Team Fortress 2. To cut through the darkness and reflect the player their journey, streetart and some cuteness like stickers for the match 3 is used.
+
 ## 6 Audio
+
+Every sound that is visually something machine like needs to sound mechanical and heavy. Every single interaction should also have a soundbite tied to its motion.
+
+### 6.1 Garage
+
+The audio in the garage scene is calm and serene; perfect for chilling out after a tough battle. Buttons sound clicky, like pressing keys on a keyboard, and the music in the background sounds like a radio.
+
+Getting a new part needs to sound exciting, like a small jingle.
+
+### 6.2 Battle
+
+Before the match starts, an announcer sets the stage and the crowd starts cheering. 
+
+Everything the player does sounds heavy and has some oomph and energy to it. Bassy hits are important whenever the player strikes the enemy. The crowd is cheering in the background depending on how well the player is doing.
 
 ## 7 Narrative
 
+The game takes place in a tournament held every 4 years; open to anyone that can pilot robots. You will rise the ranks to eventually become a champion! The champion is allowed to make one wish that when possible, is granted. You can imagine lots of people (even from the surface) come here to celebrate and watch this tournament, however the bold come to participate. Open to anyone means even people from the surface come here to prove themselves and make their dreams come true. This tournament is shown live from all over the globe after all, so make it count.
+
+You are an individual who came from the surface but shown commendable strength piloting robots. One day you were approached by a retired pilot who saw potential in you, which resulted in you coming to the the sky and making the slums your home to prepare for the tournament to make YOUR dreams come true.
+
 ## 8 Characters
 
-This game has no actual solid characters. The player is an unknown entity that controls their robot, fighting other robots in the arena.
+This game has no actual solid characters. The player is an unknown human entity that controls their robot, fighting other robots in the arena.
 
 ## 9 Game World
+
+The game takes place in the future where because of countless wars, man has torn the earths surface. This means the surface has become uninhabitable and many fled to the sky, building new cities and civilizations.
+
+These skylands are giant domes made of metal. Because of how the sky became different due to pollution and such in the past, these domes walls show blue and starry night skies using giant LCD panels all around. Each dome in a "country" (a group of sky domes) has a different purpose, like say a pleasure district dome, commercial district dome, et cetera. There are even nature domes to either cultivate farmland or to preserve nature!
+
+There are still some who live on the surface however. These people were either never able to join a dome when humanity decided to live in the sky due to either financial situations or being discriminated, dogs of war that just couldn't join or people who were sentenced to stay or live on the surface. The surface now is a giant wasteland of trash from the domes and rubble of the past wars. The skies are polluted and dangers are plenty (from mutated predators to raiders!). Though dangerous, there are still many who make ends meet, and started cities of their own to once again walk the surface.
 
 # Scope Changes During Development
