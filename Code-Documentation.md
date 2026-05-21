@@ -84,6 +84,9 @@ Winnen en verliezen wordt gehandled door een simpel script die haakt aan de Unit
 
 <img width="500" height="446" alt="ezgif-37cdb96e4821f5c5" src="https://github.com/user-attachments/assets/144d3e39-db82-4316-a4cf-0751d9b17b4a" />
 
+## Visual Sheet
+<img width="640" height="360" alt="winlose-bg" src="https://github.com/user-attachments/assets/f9af7040-0159-4489-ae58-0d534d2b1a21" />
+
 ## [`WinLoseArena`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Framework/WinLoseArena.cs)
 
 #### Properties
