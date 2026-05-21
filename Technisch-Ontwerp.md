@@ -87,6 +87,12 @@ Als een onderdeel kapot is kan deze slechter of beter worden op basis van de _br
 
 Als je een nieuw onderdeel koopt met [geld](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#money-system) word het huidige onderdeel van datzelfde type **vervangen**. Nieuwe onderdelen worden geschaald op de huidige [rang]() van de speler.
 
+# Rank System
+
+<img width="70%" height="auto" alt="Parts" src="https://github.com/user-attachments/assets/e1a60d20-87e3-49a6-a5c2-d7792c341776" />
+
+## [Code](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#rank-systeem)
+
 # Money System
 
 > Geschreven door Noah
