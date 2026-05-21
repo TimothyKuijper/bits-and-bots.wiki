@@ -268,15 +268,12 @@ There are still some who live on the surface however. These people were either n
 
 Aangezien tijdens development een aantal ideeën door de mand zijn gevallen kunt u hier een lijst vinden van wat aangepast of weg gesneden is uit het [functioneel ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#content).
 
-
-
-## [Speciale Match 3 Blocks](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#special-blocks)
-
-Er waren verschillende blokken die speciale functies hadden in het match 3* grid gepland, maar helaas door moeite met het match 3 systeem is dit niet van toepassing gekomen door hoe simpel en statisch het huidige systeem is.  
-
-## [Match 3 in Garage](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#match-3)
-
-Doordat het match 3 systeem niet op schema was lukte het niet meer om in de 2de sprint de match 3 te plaatsen in de garage scène. In plaats hiervan is er gekozen voor een knop die willekeurig een onderdeel pakt uit een lijst van alle onderdelen in de game, maar om deze in te drukken moet je genoeg geld hebben om een kans te kopen.  
+* [Match 3 Damage Combinaties](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#match-3-damage-combinaties)
+** [Perfect Clear](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#perfect-clear-1)
+* [Speciale Match 3 Blocks](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#speciale-match-3-blocks)
+* [Match 3 in Garage](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#match-3-damage-combinaties)
+* [Robot Aanpassen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#robot-aanpassen)
+* [Merge Specifieke Animaties](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#merge-specifieke-animaties)
 
 ## [Match 3 Damage Combinaties](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#action-blocks)
 
@@ -285,6 +282,14 @@ In de design hebben we het over verschillende normale blokken die wanneer gematc
 ### [Perfect Clear](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#perfect-clear)
 
 Dit heeft ook de perfect clear mechanic irrelevant gemaakt waardoor nu elke match schade doet met alle onderdelen bij elkaar.  
+
+## [Speciale Match 3 Blocks](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#special-blocks)
+
+Er waren verschillende blokken die speciale functies hadden in het match 3* grid gepland, maar helaas door moeite met het match 3 systeem is dit niet van toepassing gekomen door hoe simpel en statisch het huidige systeem is.  
+
+## [Match 3 in Garage](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#match-3)
+
+Doordat het match 3 systeem niet op schema was lukte het niet meer om in de 2de sprint de match 3 te plaatsen in de garage scène. In plaats hiervan is er gekozen voor een knop die willekeurig een onderdeel pakt uit een lijst van alle onderdelen in de game, maar om deze in te drukken moet je genoeg geld hebben om een kans te kopen.  
 
 ## [Robot Aanpassen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#45-customization)
 
