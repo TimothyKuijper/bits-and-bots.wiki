@@ -241,7 +241,7 @@ De [`MoneyBag`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets
 
 ### [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#money-system)
 
-## Visual Sheet
+### Visual Sheet
 
 <img width="70%" height="auto" alt="Money" src="https://github.com/user-attachments/assets/637ea7a1-5a34-4e5c-83a6-c8bc6afbf177" />
 
@@ -465,6 +465,10 @@ Shaders draaien op de GPU en worden bijna constant gedraaid. Dit is gewoon een m
 > Gemaakt en geschreven door Noah
 
 ## [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#main-menu)
+
+## Visual Sheet
+
+<img width="70%" height="auto" alt="GarageScene" src="https://github.com/user-attachments/assets/5c8db01e-33cd-4032-a0d2-989ab83c66cf" />
 
 ## Menu Camera Pathing
 
