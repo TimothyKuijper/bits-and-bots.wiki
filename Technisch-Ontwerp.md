@@ -89,9 +89,17 @@ Als je een nieuw onderdeel koopt met [geld](https://github.com/TimothyKuijper/bi
 
 # Rank System
 
-<img width="70%" height="auto" alt="Parts" src="https://github.com/user-attachments/assets/e1a60d20-87e3-49a6-a5c2-d7792c341776" />
+> Geschreven door Teffer
 
 ## [Code](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#rank-systeem)
+
+## Rank Up en Rank Down
+
+Als de speler wint krijgt deze XP, en als deze een bepaalde threshold bereikt gaat de speler hun rang omhoog. Als de speler verliest kan uiteindelijk deze rang ook omlaag gaan.
+
+## Visual Sheet
+
+<img width="70%" height="auto" alt="Parts" src="https://github.com/user-attachments/assets/e1a60d20-87e3-49a6-a5c2-d7792c341776" />
 
 # Money System
 
