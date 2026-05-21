@@ -267,6 +267,9 @@ De arena camera zorgt voor dynamische poses iedere keer als de speler aanvalt, d
 
 <img width="400" height="406" alt="ezgif-2c9a8234f8586dde" src="https://github.com/user-attachments/assets/dd9a6dd6-4910-47cd-ac6f-8d1f46d9a16b" />
 
+### Visual Sheet
+<img width="640" height="360" alt="2026_05_21_117_Kleki" src="https://github.com/user-attachments/assets/75e34818-25d1-4473-8575-c7c650d470cb" />
+
 ### [`ArenaCamera`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Framework/ArenaCamera.cs)
 
 #### Properties
