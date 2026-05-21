@@ -312,7 +312,7 @@ Het systeem wordt aangeroepen vanuit [`WinLoseArena`](https://github.com/Timothy
 
 ## Visual Sheet
 
-
+<img width="70%" height="auto" alt="Parts" src="https://github.com/user-attachments/assets/e1a60d20-87e3-49a6-a5c2-d7792c341776" />
 
 ## Balancing
 
