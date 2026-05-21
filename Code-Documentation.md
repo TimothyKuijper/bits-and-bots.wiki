@@ -7,7 +7,7 @@ Tick patterns zijn een lijst van 'Ticks', iedere tick heeft een float voor Damag
 <img width="340" height="410" alt="image" src="https://github.com/user-attachments/assets/28a7dd25-a629-4ecb-b0da-6421a333c99c" />
 
 ### Visual Sheet
-<img width="1280" height="720" alt="ticksystem-bg" src="https://github.com/user-attachments/assets/0e4afcc1-79aa-4aa3-9e4c-12e12fc476be" />
+<img width="640" height="360" alt="ticksystem-bg" src="https://github.com/user-attachments/assets/0e4afcc1-79aa-4aa3-9e4c-12e12fc476be" />
 
 ### [`TickPattern`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/TickSystem/TickPattern.cs)
 #### Properties
@@ -47,7 +47,7 @@ De battle bar is het hart van het gevecht, en geeft een visuele manier om te zie
 <img width="456" height="146" alt="20260517-2055-11 4837186" src="https://github.com/user-attachments/assets/c3992707-c6f4-46b0-abe9-3f34518b2bdc" />
 
 ### Visual Sheet
-<img width="1280" height="720" alt="battlebar-bg" src="https://github.com/user-attachments/assets/9f4ba400-3a0f-4c3c-8dde-0e68129c9d8a" />
+<img width="640" height="360" alt="battlebar-bg" src="https://github.com/user-attachments/assets/9f4ba400-3a0f-4c3c-8dde-0e68129c9d8a" />
 
 ## [`BattleBar`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/BattleBar/BattleBar.cs)
 
