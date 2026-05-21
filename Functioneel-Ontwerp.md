@@ -1,5 +1,7 @@
 # Bits & Bots - Game Design Document
 
+_Klik [hier](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#scope-veranderingen) voor het verschil tussen het design doc en het resultaat._
+
 ## Content
 
 1. [Introduction](#1-introduction)
