@@ -1,6 +1,8 @@
 # Tick Systeem
 > Gemaakt en geschreven door Ferron
 
+## [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#tick-system)
+
 ## Visual Sheet
 <img width="640" height="360" alt="ticksystem-bg" src="https://github.com/user-attachments/assets/0e4afcc1-79aa-4aa3-9e4c-12e12fc476be" />
 
@@ -21,7 +23,6 @@ Tick patterns zijn een lijst van 'Ticks', iedere tick heeft een float voor Damag
 | --- | --- | --- | --- |
 | `Damage` | `public` | `float` | Hoeveel damage deze 'attack' doet tegen de speler |
 | `Duration` | `public` | `float` | Hoelang het duurt voordat de volgende `Tick` wordt opgeroepen |
-
 
 ## Tick Runner
 
@@ -45,6 +46,8 @@ De TickRunner is een script die `TickPattern`s afspeelt en een UnityEvent execut
 De battle bar is het hart van het gevecht, en geeft een visuele manier om te zien of je wint of verliest. De battle bar begint altijd op 50, en tijdens het gevecht maakt de speler matches die dit getal verhoogd, en de vijand valt aan om dit getal te verlagen. Het gevecht wordt beslist door wie als eerste de bar vol krijgt, voor de speler is dat 100, en voor de vijand 0. 
 
 <img width="456" height="146" alt="20260517-2055-11 4837186" src="https://github.com/user-attachments/assets/c3992707-c6f4-46b0-abe9-3f34518b2bdc" />
+
+[Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#battle-bar)
 
 ## Visual Sheet
 <img width="640" height="360" alt="battlebar-bg" src="https://github.com/user-attachments/assets/9f4ba400-3a0f-4c3c-8dde-0e68129c9d8a" />
@@ -83,6 +86,8 @@ De battle bar gebruik nu een Enum genaamd `EntityType`, dit was eerst een bool, 
 Winnen en verliezen wordt gehandled door een simpel script die haakt aan de UnityEvents van de Battle Bar en vervolgens het bijbehorende menu het scherm in tweened.
 
 <img width="500" height="446" alt="ezgif-37cdb96e4821f5c5" src="https://github.com/user-attachments/assets/144d3e39-db82-4316-a4cf-0751d9b17b4a" />
+
+## [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#winnen-en-verliezen)
 
 ## Visual Sheet
 <img width="640" height="360" alt="winlose-bg" src="https://github.com/user-attachments/assets/f9af7040-0159-4489-ae58-0d534d2b1a21" />
