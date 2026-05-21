@@ -274,7 +274,7 @@ Aangezien tijdens development een aantal ideeën door de mand zijn gevallen kun 
 * [Match 3 in Garage](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#match-3-damage-combinaties)
 * [Robot Aanpassen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#robot-aanpassen)
 * [Merge Specifieke Animaties](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#merge-specifieke-animaties)
-* [Audio](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp/_edit#audio)
+* [Audio](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp/#audio)
 
 ## [Match 3 Damage Combinaties](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#action-blocks)
 
