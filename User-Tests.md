@@ -3,13 +3,9 @@ Wij testen door blind de speler het spel te laten spelen, alle feedback (en ook 
 
 # Sprint 1
 
-In sprint 1 hebben wij geen usertesting videos kunnen maken omdat er nog geen minimum viable product was. Begin sprint 2 is alles bij elkaar gezet, en zijn er dus vanaf dat punt usertests.
-
-# Sprint 2
-
 ## User 1 - Ramses
 
-[Er is nog geen video beschikbaar]
+Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=ZKxpBq7oFtw)
 
 ### Feedback
 
@@ -20,6 +16,8 @@ In sprint 1 hebben wij geen usertesting videos kunnen maken omdat er nog geen mi
 #### Negatief
 
 #### Bugs
+
+# Sprint 2
 
 ## User 2 - Jonas
 
@@ -158,3 +156,17 @@ Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=9SWTN5HHm68)
 
 #### Bugs
 - De match 3 en de complete game loop kan stoppen als je buiten de rand van het grid probeert te slepen
+
+## User 6 - Erwin
+
+Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=_B87ggVF7BQ)
+
+### Feedback
+
+### Conclusie
+
+#### Positief
+
+#### Negatief
+
+#### Bugs
