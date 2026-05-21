@@ -285,11 +285,11 @@ Dit heeft ook de perfect clear mechanic irrelevant gemaakt waardoor nu elke matc
 
 ## [Speciale Match 3 Blocks](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#special-blocks)
 
-Er waren verschillende blokken die speciale functies hadden in het match 3* grid gepland, maar helaas door moeite met het match 3 systeem is dit niet van toepassing gekomen door hoe simpel en statisch het huidige systeem is.  
+Er waren verschillende blokken die speciale functies hadden in het match 3 grid gepland, maar helaas door moeite met het match 3 systeem is dit niet van toepassing gekomen door hoe simpel en statisch het huidige systeem is. 
 
 ## [Match 3 in Garage](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#match-3)
 
-Doordat het match 3 systeem niet op schema was lukte het niet meer om in de 2de sprint de match 3 te plaatsen in de garage scène. In plaats hiervan is er gekozen voor een knop die willekeurig een onderdeel pakt uit een lijst van alle onderdelen in de game, maar om deze in te drukken moet je genoeg geld hebben om een kans te kopen.  
+Doordat het match 3 systeem niet op schema was lukte het niet meer om in de 2de sprint de match 3 te plaatsen in de garage scène. In plaats hiervan is er gekozen voor een [knop](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#onderdelen-scherm) die willekeurig een onderdeel pakt uit een lijst van alle onderdelen in de game, maar om deze in te drukken moet je genoeg geld hebben om een kans te kopen.  
 
 ## [Robot Aanpassen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#45-customization)
 
