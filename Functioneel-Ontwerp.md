@@ -269,7 +269,7 @@ There are still some who live on the surface however. These people were either n
 Aangezien tijdens development een aantal ideeën door de mand zijn gevallen kunt u hier een lijst vinden van wat aangepast of weg gesneden is uit het [functioneel ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#content).
 
 * [Match 3 Damage Combinaties](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#match-3-damage-combinaties)
-** [Perfect Clear](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#perfect-clear-1)
+    * [Perfect Clear](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#perfect-clear-1)
 * [Speciale Match 3 Blocks](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#speciale-match-3-blocks)
 * [Match 3 in Garage](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#match-3-damage-combinaties)
 * [Robot Aanpassen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#robot-aanpassen)
