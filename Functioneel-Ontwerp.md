@@ -287,7 +287,7 @@ Dit heeft ook de perfect clear mechanic irrelevant gemaakt waardoor nu elke matc
 
 ## [Speciale Match 3 Blocks](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#special-blocks)
 
-Er waren verschillende blokken die speciale functies hadden in het match 3 grid gepland, maar helaas door moeite met het match 3 systeem is dit niet van toepassing gekomen door hoe simpel en statisch het huidige systeem is. 
+Er waren verschillende blokken die speciale functies hadden in het match 3 grid, maar helaas door moeite met het match 3 systeem is dit niet van toepassing gekomen door hoe simpel en statisch het huidige systeem is. 
 
 ## [Match 3 in Garage](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#match-3)
 
