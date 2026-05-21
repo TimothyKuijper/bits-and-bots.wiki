@@ -274,6 +274,7 @@ Aangezien tijdens development een aantal ideeën door de mand zijn gevallen kun 
 * [Match 3 in Garage](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#match-3-damage-combinaties)
 * [Robot Aanpassen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#robot-aanpassen)
 * [Merge Specifieke Animaties](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#merge-specifieke-animaties)
+* [Audio](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp/_edit#audio)
 
 ## [Match 3 Damage Combinaties](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#action-blocks)
 
@@ -298,3 +299,7 @@ We hadden een customization system in gedachten om het model van de speler hun r
 ## [Merge Specifieke Animaties](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#parts-1)
 
 In het design stonden animaties die vast zaten op welke algemene blokken gematcht werden. Helaas viel dit uit scope doordat dit in de game overbrengen te moeilijk was binnen toen en de deadline.  
+
+## [Audio](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp/#6-audio)
+
+Doordat audio geen prioriteit had tijdens development is dit niet van toepassing gekomen. Dit komt omdat wij de aandacht hebben besteed op de polish van andere features en documentatie hiervan.
