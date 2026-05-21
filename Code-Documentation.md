@@ -6,53 +6,8 @@ Tick patterns zijn een lijst van 'Ticks', iedere tick heeft een float voor Damag
 
 <img width="340" height="410" alt="image" src="https://github.com/user-attachments/assets/28a7dd25-a629-4ecb-b0da-6421a333c99c" />
 
-### Mermaid Graph
-```mermaid
-flowchart LR
-
-    subgraph TP["TickPattern (ScriptableObject)"]
-        direction LR
-
-        TP1["Ticks : List<Tick>"]
-
-        T1["Tick 1<br/>Damage = 10<br/>Duration = 1.0s"]
-        T2["Tick 2<br/>Damage = 20<br/>Duration = 0.5s"]
-        T3["Tick 3<br/>Damage = 5<br/>Duration = 2.0s"]
-
-        TP1 --> T1
-        TP1 --> T2
-        TP1 --> T3
-    end
-
-    subgraph TR["TickRunner"]
-        direction TB
-
-        R1["Start TickPattern"]
-        R2["Lees volgende Tick"]
-        R3["Damage × damageMultiplier"]
-        R4["Execute OnAttack(float damage)"]
-        R5["Wacht Duration ÷ speedMultiplier"]
-        R6{"Meer Ticks?"}
-
-        R1 --> R2
-        R2 --> R3
-        R3 --> R4
-        R4 --> R5
-        R5 --> R6
-        R6 -- Ja --> R2
-        R6 -- Nee --> END["Stop"]
-    end
-
-    TP -->|"TickPattern wordt afgespeeld"| TR
-
-    DMG["damageMultiplier<br/>Meer damage per Tick"]
-
-    SPD["speedMultiplier<br/>Snellere of tragere timing"]
-
-    R3 -. gebruikt .-> DMG
-    R5 -. gebruikt .-> SPD
-```
-
+### Visual Sheet
+<img width="1280" height="720" alt="ticksystem-bg" src="https://github.com/user-attachments/assets/0e4afcc1-79aa-4aa3-9e4c-12e12fc476be" />
 
 ### [`TickPattern`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/TickSystem/TickPattern.cs)
 #### Properties
@@ -90,6 +45,9 @@ De TickRunner is een script die `TickPattern`s afspeelt en een UnityEvent execut
 De battle bar is het hart van het gevecht, en geeft een visuele manier om te zien of je wint of verliest. De battle bar begint altijd op 50, en tijdens het gevecht maakt de speler matches die dit getal verhoogd, en de vijand valt aan om dit getal te verlagen. Het gevecht wordt beslist door wie als eerste de bar vol krijgt, voor de speler is dat 100, en voor de vijand 0. 
 
 <img width="456" height="146" alt="20260517-2055-11 4837186" src="https://github.com/user-attachments/assets/c3992707-c6f4-46b0-abe9-3f34518b2bdc" />
+
+### Visual Sheet
+<img width="1280" height="720" alt="battlebar-bg" src="https://github.com/user-attachments/assets/9f4ba400-3a0f-4c3c-8dde-0e68129c9d8a" />
 
 ## [`BattleBar`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Core/BattleBar/BattleBar.cs)
 
