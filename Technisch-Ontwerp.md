@@ -145,10 +145,6 @@ Hierdoor wordt de speler niet te snel overweldigd door een constante force.
 
 #### [Code](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#tick-systeem)
 
-### Visual Sheet
-
--
-
 ## Match 3
 
 De match 3 is **hoe** de speler terug vecht om de [battle bar](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#battle-bar) te duwen naar de tegenstander hun kant. Wanneer de speler een match van 3 of meer zelfde icons krijgt duwt de speler de bar terug op basis van hoeveel schade alle [onderdelen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#part-system) bij elkaar doen.
@@ -156,10 +152,6 @@ De match 3 is **hoe** de speler terug vecht om de [battle bar](https://github.co
 <img width="50%" height="auto" alt="20260520-1342-07 8917050" src="https://github.com/user-attachments/assets/622b4d15-65de-46d2-b9bb-aec7d36b6112" />
 
 ### [Code](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#match-3)
-
-### Visual Sheet
-
--
 
 ## Winnen en Verliezen
 
