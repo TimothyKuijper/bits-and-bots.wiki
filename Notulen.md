@@ -532,13 +532,58 @@ Renzo | $\color{green}{\text{Aanwezig}}$ | intheek buas | model intheek afmaken,
 
 ## Week 10: 18/5 - 22/5
 
-```plaintext
-<details><summary>18 Mei</summary> <br> ... </details>
+<details><summary>18 Mei</summary> 
+
+Naam | Status | Gisteren gedaan | Vandaag doen | Vandaag gedaan | Notities Standup | Notities Standdown
+-- | -- | -- | -- | -- | -- | --
+Timothy | $\color{green}{\text{Aanwezig}}$ | tweens toegevoegd aan objects | polish |   |   |  
+Ferron | $\color{white}{\text{Ziek}}$ | meer docs vertaald en tick system doc gemaakt | battle bar documentatie, noah helpen met plaatjes in de github wiki zetten | Noah geholpen met de wiki plaatjes en alle code docs voor de battle bar gemaakt |   |  
+Teffer | $\color{green}{\text{Aanwezig}}$ | display rank and xp in gharage scene | made code documentation for de rank system | made code documentation for de rank system |   | plaatjes
+Noah | $\color{green}{\text{Aanwezig}}$ | Alle algemen documentatie in tekst afgemaakt | Plaatjes in de documenttatie zetten en beginnen aan visual sheets | Plaaatjes in documentatie gezet en een visual sheet gemaakt |   |  
+Cicerio | $\color{green}{\text{Aanwezig}}$ |   |   |   |   |  
+Delainy | $\color{green}{\text{Aanwezig}}$ | Aan de documentatie gewerkt | Rig afmaken en aan documentatie werken |   |   |  
+Ahmet | $\color{green}{\text{Aanwezig}}$ | Documentatie. | Documentatie. |   |   |  
+Renzo | $\color{green}{\text{Aanwezig}}$ | Persoonlijkedocumentatie | Persoonlijkedocumentatie |   |   |  
+
+</details>
+
 <details><summary>19 Mei</summary> <br> Thuiswerkdag </details>
-<details><summary>20 Mei</summary> <br> ... </details>
-<details><summary>21 Mei</summary> <br> ... </details>
-<details><summary>22 Mei</summary> <br> ... </details>
-```
+
+<details><summary>20 Mei</summary> 
+
+Naam | Status | Gisteren gedaan | Vandaag doen | Vandaag gedaan | Notities Standup | Notities Standdown
+-- | -- | -- | -- | -- | -- | --
+Timothy | $\color{orange}{\text{Te laat}}$ | aantal issues met grid opgelost | kijken naar OOB error op de hoeken | OOB error onderzocht en conclusie getrokken |   |  
+Ferron | $\color{green}{\text{Aanwezig}}$ | money bug opgelost, garage en arena scene lighting, garage nieuwe omgeving, arena camera documentatie, random player poses, spellingsfouten gecorrigeerd, garage tv interlace shader gemaakt, release gemaakt in github releases | usertests in de wiki zetten en nog 2 afnemen, rank icon en part icons in de garage scene zetten, grid size groter maker voor usertest feedback | meeste usertests en footage staan nu eindelijk op github, rank icon en part icons zitten in de garage scene, grid is iets groter |   |  
+Teffer | $\color{orange}{\text{Te laat}}$ | documentatie | ferron helpen met user test filmen | ferron geholpen met user test filmen |   |  
+Noah | $\color{orange}{\text{Te laat}}$ | Documentatie van technisch ontwerp afgemaakt. | Meerdere bugs wederom oplossen. Backbutton in arena toevoegen en balancing van part scaling oplossen. Functioneel ontwerp pagina afmaken. | Bugs opgelost zoals een terugknop in de arena scene en balancing voor parts aangepast. Functioneel ontwerp pagina afgemaakt (design doc). |   |  
+Cicerio | $\color{green}{\text{Aanwezig}}$ |   | peroonlijke documentatie en artsheets | peroonlijke documentatie en artsheets |   |  
+Delainy | $\color{green}{\text{Aanwezig}}$ |   | groeps doucmentatie | enemy robot rig afgemaakt |   |  
+Ahmet | $\color{green}{\text{Aanwezig}}$ |   | Persoonlijke documentatie | Persoonlijke documentatie |   |  
+Renzo | $\color{orange}{\text{Te laat}}$ |   | Persoonlijkedocumentatie | Persoonlijkedocumentatie |   |  
+
+</details>
+
+<details><summary>21 Mei</summary>
+
+Naam | Status | Gisteren gedaan | Vandaag doen | Vandaag gedaan | Notities Standup | Notities Standdown
+-- | -- | -- | -- | -- | -- | --
+Timothy | $\color{orange}{\text{Te laat}}$ | OOB error onderzocht en conclusie getrokken | Oplossing zoeken voor de OOB error | Gewerkt aan oplossing voor de OOB error |   |  
+Ferron | $\color{green}{\text{Aanwezig}}$ | meeste usertests en footage staan nu eindelijk op github, rank icon en part icons zitten in de garage scene, grid is iets groter | usertest met erwin, visual sheets maken voor code docs, sprint refinement beter in de wiki zetten, bugs oplossen voor de game: enemy robot animaties, battle bar niet op 50% op start, fix de player beam/barrage animaties | usertest erwin staat op github, visual sheets staan in de wiki, sprint refinements zijn een apart kopje, battle bar bug gefixed, enemy robot heeft idle/attack animaties, player animaties werken nu allemaal |   |  
+Teffer | $\color{orange}{\text{Te laat}}$ | ferron gheolpen met user test filmen | visual sheet maken voor rank system | rank system visual sheet in de wiki gezet |   |  
+Noah | $\color{green}{\text{Aanwezig}}$ | Meerdere bugs opgelost en design doc sectie in wiki afgemaakt. | Functioneel ontwerp scope decrease sectie toevoegen. Problemen oplossen uit usertests. | Buttons in game verbeterd, transities gererepareerd. Wiki gepolisht (meerdere links toegevoegt) en scope decrease sectie in functioneel ontwerp afgemaakt. | Moest naar tandarts, werkt thuis. |  
+Cicerio | $\color{green}{\text{Aanwezig}}$ | peroonlijke documentatie en artsheets | groups documentatie en persoonlijke documentatie | groups documentatie en persoonlijke documentatie |   |  
+Delainy | $\color{green}{\text{Aanwezig}}$ | enemy robot rig afgemaakt | animaties maken voor enemy robot | 3 animaties gemaakt voor enemy robot |   |  
+Ahmet | $\color{green}{\text{Aanwezig}}$ | Persoonlijke documentatie | Persoonlijke documentatie | Persoonlijke documentatie |   |  
+Renzo | $\color{green}{\text{Aanwezig}}$ | Persoonlijkedocumentatie | Persoonlijkedocumentatie | Persoonlijkedocumentatie, artsheet + proces en Groepsdocumentatie |   |  
+
+</details>
+
+<details><summary>22 Mei</summary>
+<br>
+Opleverdag
+
+</details>
 
 ----------
 
