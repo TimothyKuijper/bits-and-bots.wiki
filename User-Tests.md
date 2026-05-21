@@ -9,13 +9,28 @@ Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=ZKxpBq7oFtw)
 
 ### Feedback
 
+- "Waarom is het logo half ingekleurd?"
+- "En dan hebben we hier settings [*klik* *klik* *klik*]... Dat doet niks"
+- "That looks really cool, that looks less cool" [Build menu en de part inspectie]
+- "Oh ik zie hier een knop om te upgraden, ah ik heb iets gerepaired" [Was de repair knop]
+- "Voor de rest geen idee wat ik hier kan doen" [build mode]
+- "Daar is die bug die ik ook in de gif zag" [leeg vakje in de match 3]
+- "Oh, daar is het totaal niet geregistreerd" [Match 3 maken/swappen]
+- "Ik denk dat de matching systeem nog uitgewerkt kan worden"
+
 ### Conclusie
 
 #### Positief
+- De build menu ziet er cool uit
 
 #### Negatief
+- De rank system is onduidelijk, en lijkt op als een half ingekleurde icon
+- Het is onduidelijk wat je kan doen in de build mode
+- Settings menu doet niks
+- De game brak compleet en ramses kon niet doorspelen
 
 #### Bugs
+- De match 3 system heeft nog super veel game breaking bugs
 
 # Sprint 2
 
