@@ -468,7 +468,7 @@ Shaders draaien op de GPU en worden bijna constant gedraaid. Dit is gewoon een m
 
 > Gemaakt en geschreven door Noah
 
-## [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#main-menu)
+## [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#garage-main-menu)
 
 ## Visual Sheet
 
