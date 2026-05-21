@@ -308,6 +308,12 @@ De rank schaal is oneindig, er is geen maximum rank. Wel is er een floor van ran
 
 Het systeem wordt aangeroepen vanuit [`WinLoseArena`](https://github.com/TimothyKuijper/bits-and-bots/blob/main/Assets/Scripts/Framework/WinLoseArena.cs) zodra de battle bar vol is.
 
+[Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#rank-system)
+
+## Visual Sheet
+
+
+
 ## Balancing
 
 | Constante | Waarde | Uitleg |
