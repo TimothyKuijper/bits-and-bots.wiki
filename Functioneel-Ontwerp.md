@@ -268,7 +268,7 @@ There are still some who live on the surface however. These people were either n
 
 # Scope Veranderingen
 
-Aangezien tijdens development een aantal ideeën door de mand zijn gevallen kunt u hier een lijst vinden van wat aangepast of weg gesneden is uit het [functioneel ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#content).
+Aangezien tijdens development een aantal ideeën door de mand zijn gevallen kun je hier een lijst vinden van wat aangepast of weg gesneden is uit het [functioneel ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#content).
 
 * [Match 3 Damage Combinaties](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#match-3-damage-combinaties)
     * [Perfect Clear](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#perfect-clear-1)
