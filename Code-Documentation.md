@@ -110,6 +110,10 @@ Winnen en verliezen wordt gehandled door een simpel script die haakt aan de Unit
 
 ## [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#part-system)
 
+## Visual Sheet
+
+<img width="70%" height="auto" alt="Parts" src="https://github.com/user-attachments/assets/e1a60d20-87e3-49a6-a5c2-d7792c341776" />
+
 ## Part Objects
 
 `Parts` (onderdelen) bevatten data die nodig is om moeilijkheid en waardes voor in gevechten te calculeren. Elk onderdeel heeft ook een reden nodig om te onderhouden of upgraden. Daarnaast moeten de kosten van een onderdeel ook berekend worden. Een onderdeel is een `ScriptrableObject`, waardoor we makkelijk in de editor nieuwe onderdelen kunnen toevoegen en oude kunnen balanceren.
