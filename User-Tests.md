@@ -177,11 +177,75 @@ Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=9SWTN5HHm68)
 Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=_B87ggVF7BQ)
 
 ### Feedback
+- "Die icoontjes vind ik ook niet heel verhelderend"
+- "Naja ik heb geld dus ik ga wel iets drukken [knoppen]"
+- "18 om hem te repareren, oh hij is stuk schijnbaar"
+- "Dus dit is alleen om te repareren niet om te bouwen"
+- "Ik vind het er trouwens ook vet uit zien het menu" [Zat in main mennu]
+- "Ook dat kleine detail met die lijntjes in de tv is cool"
+- "Ik vind de hoek leuk waar die poppetjes in staan"
+- "Oh hij reageert heel raar, hij deed niet wat ik dacht"
+- "ik volg het gevecht niet echt omdat ik naar het scherm naar mijn match zit te kijken"
+- "Ah het is wel vet als je naar het scherm [gevecht] kijkt"
+- "Vind ik ook raar dat hij al een match heeft en hem niet weghaalt"
+- "En deze match werkt niet?" [correcte match 3 clearde niet na swipen]
+- "Ik heb nu geen idee of ik het nou goed of slecht doe, ik zie wel een balkje heen en weer gaan maar die is bijna helemaal rood dus ik doe het niet goed denk"
+- "Ik ga bijna dood denk, dus ik moet wat sneller matchen, wat naar is omdat het match systeem niet lekker werkt"
+- "Ik heb niet het gevoel dat er chains [combo en auto-clear op een match] komen, vind ik wel jammer, ik mis wel echt een soort kettingreactie"
+- "Oh je kan ze ook schuin matchen, maar dat deed ik niet"
+- "Het voelt nu meer een beetje als gokken dan als daadwerkelijk matchen"
+- "De gameplay verder met die game [gevecht] ziet er wel echt heel tof uit"
+- "Ik moet wel zeggen dat het heel lang duurt, ik heb het gevoel dat ik allang had moeten winnen"
+- "Ja dit is een coole, oké winner"
+- "Nou ik heb het gevoel dat ik een hele hoop heb verdiend, wat niet zo is..."
+- "Is er iets beschadigd geraakt?" [opende elke part om te checken]
+- "Ik vind het wel jammer dat je geen feedback krijgt dat iets een knop is"
+- "Verwacht ook dat hij een soort van reageert als je er op klikt"
+- "Ja ik heb niet meer zo'n zin om nog een potje te doen, komt doordat dat matchen gewoon niet lekker werkt, dat is wel jammer"
+- "Zou alleen wel wat effecten willen hebben nog in die animaties, met namen vonken ofzo ik mis iets, vooral met die robots vonken en vlammen ofzo"
+- "Ik zou nog wat muziek in de game willen en sound effects, ik kan me voorstellen dat het cooler zou zijn met een muziekje dat iets episch enorm zou kunnen helpen met de sfeer"
+- "Trouwens ie eh balk ziet er wel heel cool uit met die animatie"
+- "Qua graphics is het echt wel een top game hoor, het ziet er supervet uit"
+- "Ok heb ik nou iets gewonnen? --- Oh ja meer geld"
+- "Ohhh deze knop, dat was een knop? Ja nou je het zegt hoe heb ik dat kunnen missen"
+- "Maar die had ik toch al? Waarom zou ik geld uitgeven voor iets dat ik al heb?" [build mode]
+- "Het voelt alsof het de moeite waard is om dit te kopen"
+- "Ik zie verder ook niks veranderen in de robot [visueel]"
+- "Ik zie ook niet echt hoeveel damage ik doe"
+- "Hij is helemaal dood..." [Match 3 stopte ermee]
+- "En ik vraag me af waarom daar een heel groot blok kaas ligt"
+- "Ik zie absoluut de potentie van de game, maar ja het is echt om dit verkoopbaar te maken moet het matchen gewoon goed werken"
+- "Ik denk ook dat het bouw systeem wel meerwaarde heeft"
+
 
 ### Conclusie
 
 #### Positief
+- Het menu ziet er cool uit
+- De interlace is een cool klein effect
+- De camera posities in de arena zijn cool
+- Het gevecht is cool als je er naar kijkt
+- De gameplay ziet er cool uit
+- Transities en tweens tussen menus en scenes zien er mooi uit
+- De battle bar animaties zien er cool uit
+- Qua graphics is het een top game
+- Hij ziet absoluut de potentie in de game, en als de gameplay meer inhoud krijgt zou het zelfs verkoopbaar kunnen zijn
+- Het bouwsysteem heeft meerwaarde aan de gameplay
 
 #### Negatief
+- Knoppen moeten duidelijker inklikbaar zijn, en er moet een visueel verschil zijn tussen de knoppen en info panelen (zoals bij de geld/rollen knoppen)
+- De part icons zijn niet helder over wat het representeerd
+- Je let niet op het gevecht omdat je bezig bent met de match 3
+- Het zou cool zijn als er een combo/chain mechanic zou zijn, het zou de game meer diepgang geven
+- Het is niet duidelijk wanneer en welke part beschadigd is
+- Het is niet duidelijk wat de battle bar is
+- Er mist nog visuele feedback o.a. particles en sound effects
+- Het is niet duidelijk dat parts rollen willekeurig is, en zou duidelijk moeten aangeven dat je niet altijd een betere part krijgt
+- Daarbij lijkt Erwin er vanuit te gaan dat je met geld je parts kan upgraden, en niet hoeft te rollen voor parts
+- Je ziet niet hoeveel damage je doet, dit zou meer visuele clarity kunnen geven over de invloed van part upgrades
+- Er veranderd visueel niks aan de robot na part upgrades
+- Je verdient te weinig geld
 
 #### Bugs
+- Match 3 matched soms niet
+- Match 3 loopt vast (out of bounds error)
