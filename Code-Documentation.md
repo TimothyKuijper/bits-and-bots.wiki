@@ -47,7 +47,7 @@ De battle bar is het hart van het gevecht, en geeft een visuele manier om te zie
 
 <img width="456" height="146" alt="20260517-2055-11 4837186" src="https://github.com/user-attachments/assets/c3992707-c6f4-46b0-abe9-3f34518b2bdc" />
 
-[Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#battle-bar)
+## [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp#battle-bar)
 
 ## Visual Sheet
 <img width="640" height="360" alt="battlebar-bg" src="https://github.com/user-attachments/assets/9f4ba400-3a0f-4c3c-8dde-0e68129c9d8a" />
