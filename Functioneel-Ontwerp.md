@@ -264,4 +264,32 @@ These skylands are giant domes made of metal. Because of how the sky became diff
 
 There are still some who live on the surface however. These people were either never able to join a dome when humanity decided to live in the sky due to either financial situations or being discriminated, dogs of war that just couldn't join or people who were sentenced to stay or live on the surface. The surface now is a giant wasteland of trash from the domes and rubble of the past wars. The skies are polluted and dangers are plenty (from mutated predators to raiders!). Though dangerous, there are still many who make ends meet, and started cities of their own to once again walk the surface.
 
-# Scope Changes During Development
+# Scope Veranderingen
+
+Aangezien tijdens development een aantal ideeën door de mand zijn gevallen kunt u hier een lijst vinden van wat aangepast of weg gesneden is uit het [functioneel ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#content).
+
+
+
+## [Speciale Match 3 Blocks](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#special-blocks)
+
+Er waren verschillende blokken die speciale functies hadden in het match 3* grid gepland, maar helaas door moeite met het match 3 systeem is dit niet van toepassing gekomen door hoe simpel en statisch het huidige systeem is.  
+
+## [Match 3 in Garage](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#match-3)
+
+Doordat het match 3 systeem niet op schema was lukte het niet meer om in de 2de sprint de match 3 te plaatsen in de garage scène. In plaats hiervan is er gekozen voor een knop die willekeurig een onderdeel pakt uit een lijst van alle onderdelen in de game, maar om deze in te drukken moet je genoeg geld hebben om een kans te kopen.  
+
+## [Match 3 Damage Combinaties](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#action-blocks)
+
+In de design hebben we het over verschillende normale blokken die wanneer gematcht schade doen met hun specifieke onderdeel. Dit is helaas gescrapped doordat het match 3 systeem hier geen ruimte voor gaf.  
+
+### [Perfect Clear](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#perfect-clear)
+
+Dit heeft ook de perfect clear mechanic irrelevant gemaakt waardoor nu elke match schade doet met alle onderdelen bij elkaar.  
+
+## [Robot Aanpassen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#45-customization)
+
+We hadden een customization system in gedachten om het model van de speler hun robot aan te kunnen passen. Dit was helaas veel te groot in scope voor de tijd die we hadden dus is niet in de game gekomen.
+
+## [Merge Specifieke Animaties](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp#parts-1)
+
+In het design stonden animaties die vast zaten op welke algemene blokken gematcht werden. Helaas viel dit uit scope doordat dit in de game overbrengen te moeilijk was binnen toen en de deadline.  
