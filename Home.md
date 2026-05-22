@@ -1,5 +1,5 @@
 <p align="center">
-<img width="900" height="400" alt="2026_05_11_0it_Kleki" src="https://github.com/user-attachments/assets/6b4c41cf-7e67-46c3-a282-0f1728d2073f" />
+<img width="100%" height="auto" alt="2026_05_11_0it_Kleki" src="https://github.com/user-attachments/assets/6b4c41cf-7e67-46c3-a282-0f1728d2073f" />
 </p>
 
 * [Agile Planning](https://github.com/TimothyKuijper/bits-and-bots/wiki/Agile-Planning)
