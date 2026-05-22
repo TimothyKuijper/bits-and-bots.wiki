@@ -151,6 +151,9 @@ De match 3 is **hoe** de speler terug vecht om de [battle bar](https://github.co
 
 <img width="50%" height="auto" alt="20260520-1342-07 8917050" src="https://github.com/user-attachments/assets/622b4d15-65de-46d2-b9bb-aec7d36b6112" />
 
+### Visual Sheet
+<img width="640" height="360" alt="2026_05_22_0n7_Kleki" src="https://github.com/user-attachments/assets/8bb7e44e-9635-4042-bfc2-c5743a6230a5" />
+
 ### [Code](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation#match-3)
 
 ## Winnen en Verliezen
