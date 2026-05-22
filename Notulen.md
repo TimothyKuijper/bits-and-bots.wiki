@@ -840,28 +840,74 @@ Deze sprint wordt meer documentatie heavy! Denk eraan dat wij allemaal individue
 </details>
 
 <details>
-<summary> Review (nvt) </summary> 
+<summary> Review </summary> 
 
 ### Comments
+- "Like de art is heel goed, jullie hebben een groot concept aangepakt en het kunnen laten werken"
+- "Klinkt als een project dat zou moeten valen maar jullie hebben het laten werken, goed uitgedacht hoe de ranking werkt."
+- "De shop en gamble mechanic is niet echt duidelijk"
+- "Alleen omdat wij de presentatie hebben gegeven weet ik hoe het zit"
+- "De match 3 mechanic zelf werkt nog niet helemaal, het grid breekt deste meer je speelt"
+- "Ik zie heel veel potentie en passie in de art, in sprint 1 hadden jullie niks laten zien maar jullie zijn heel erg vooruit gegaan"
+- "Sprint 2 was een grote wow en sprint 3 was nog meer wow, heel veel vooruitgang. Kunnen jullie trots op zijn"
+- "Liepen er tegenaan dat de icoontjes niet echt goed zichtbaar waren..."
+- "...de bar was wel leuk en de pressure was er dus als de match 3 basis beter had gewerkt dan was het heel tof vooral met de bar zijn bubbels enzo. het hele spel is heel cinematic"
 
 ### Feedback
+- De art is goed
+- De shop en gamble mechanics zijn niet duidelijk
+- Er is veel potentie mits de game meer polish krijgt
+- Icons in de match 3 waren niet goed zichtbaar
 
 ### Conclusie
+- Wij moeten misschien de build mechanic opnieuw opzetten met een duidelijker doel
+- Er moeten nog bugs opgelost worden
+- De game heeft polish nodig
 
 </details>
 
 <details>
-<summary> Retrospective (nvt) </summary> 
+<summary> Retrospective </summary> 
 
 ### Wat ging goed
+- geen stress
+- complimenten over potentie van de game
+- demo en presentatie gingen goed, alle documentatie is af
 
 ### Wat kan beter
 
+#### 1. Prioriteiten van userstories
+- Lage prio userstories werden te snel opgepakt door hun makkelijkheid
+- Hoge prio userstories duurde te lang en hinderde de mogelijkheid om andere userstories op te pakken
+
+#### 2. Art implementatie
+- GitHub Desktop is niet goed genoeg uitgelegd aan het begin en zorgde voor dat art achterstand kreeg als het gaat om het in develop te krijgen
+- Art is vaak met te veel changes in GitHub gezet, en er waren veel oude versies van modellen etc.
+
+#### 3. Taakverdelingen
+- Taakverdeling was onduidelijk en iedereen pakte maar wat op, er is mondeling overlegd maar niet over het hele team
+- Onduidelijkheid zorgde voor dat taken soms niet opgepakt werden of juist dubbel opgepakt werden
+
 </details>
 
 <details>
-<summary> Refinement (nvt) </summary> 
+<summary> Refinement </summary> 
 
+### Nieuwe taken
+- Difficulty scaling op vijanden gebaseerd op je rank
+- Build mode clarity o.a. door middel van tutorial schermen
+- Sound effects en geluiden
+- Enemy blijft door aanvallen terwijl de tick system al stopt
+- Het huisje is een pijl, win/lose screen moet duidelijkere namen of iconen hebben, ook de retry
+- win/lose screen button om meteen naar de build mode te gaan
+- Custom fonts
+- Advententies om in-game currency te krijgen
+- op de win screen hoeveel geld je verdient heb en hoeveel xp je hebt verdient
+- Particles, zoals bij aanvallen, kopen, buttons en meer
+- Verbeterde infinite scaling van de rank system, money system, tick system en de rest
+- parts moeten meer dan alleen damage doen
 
+### Doorslepende taken
+- Match 3 OOB bug
 
 </details>
