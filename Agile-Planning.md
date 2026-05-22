@@ -5,6 +5,6 @@
 | [Trello](https://trello.com/b/nwrMNkrc/proef-van-bekwaamheid) | SCRUM bord. Hier staan onze userstories en todo's. |
 | [Miro](https://miro.com/app/board/uXjVGvm222s=/) | Op ons Miro bord staan veel van onze design keuzes en nogmaals onze sprint notulen. Daarnaast hebben we hier een timeline voor elke sprint. |
 
-__Voorbeeld van het Trello bord__
+_Voorbeeld van het Trello bord_
 
 <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/048f6861-61d0-4c09-85a8-35580e534754" />
