@@ -140,7 +140,8 @@ Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=mTIxX5WTBtE)
     - Opgelost in [deze pull request](https://github.com/TimothyKuijper/bits-and-bots/pull/57)
     - [In Trello](https://trello.com/c/ueKm0qy7/196-us-38-als-speler-wil-ik-een-duidelijker-verschil-tussen-klikbare-knoppen-en-informatie-text)
 - De grid voelt klein aan, mag groter
-    - Opgelost in [deze pull request](https://github.com/TimothyKuijper/bits-and-bots/pull/51)
+    - Opgelost in [deze pull request](https://github.com/TimothyKuijper/bits-and-bots/pull/50)
+    - [In Trello](https://trello.com/c/urIQBaZe/183-us-31-als-developer-wil-ik-de-laatste-usertesting-feedback-implementeren)
 - Het is onduidelijk hoe parts rollen en replacen werkt, alsof er een inventory moet zijn
 - Er is soms een match in het grid maar die wordt niet gezien als een match voordat de speler het swapped
 
@@ -176,6 +177,8 @@ Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=9SWTN5HHm68)
 
 #### Negatief
 - De game voelt nog wat statisch aan, ook door animaties
+    - Opgelost in [deze pull request](https://github.com/TimothyKuijper/bits-and-bots/pull/57)
+    - [In Trello](https://trello.com/c/ueKm0qy7/196-us-38-als-speler-wil-ik-een-duidelijker-verschil-tussen-klikbare-knoppen-en-informatie-text)
 - Als je 3 op een rij heb en deze niet zelf activeerd, dan is er geen match
 - Het nut van de battle bar is niet duidelijk
 - Parts inzien en rollen voor parts heeft geen duidelijke onderscheiding
