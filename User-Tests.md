@@ -137,7 +137,10 @@ Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=mTIxX5WTBtE)
 
 #### Negatief
 - De basic knoppen (main menu, terug knop in arena) had wel meer kleur mogen hebben
+    - Opgelost in [deze pull request](https://github.com/TimothyKuijper/bits-and-bots/pull/57)
+    - [In Trello](https://trello.com/c/ueKm0qy7/196-us-38-als-speler-wil-ik-een-duidelijker-verschil-tussen-klikbare-knoppen-en-informatie-text)
 - De grid voelt klein aan, mag groter
+    - Opgelost in [deze pull request](https://github.com/TimothyKuijper/bits-and-bots/pull/51)
 - Het is onduidelijk hoe parts rollen en replacen werkt, alsof er een inventory moet zijn
 - Er is soms een match in het grid maar die wordt niet gezien als een match voordat de speler het swapped
 
