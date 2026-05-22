@@ -240,7 +240,7 @@ Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=_B87ggVF7BQ)
 
 #### Negatief
 - Knoppen moeten duidelijker inklikbaar zijn, en er moet een visueel verschil zijn tussen de knoppen en info panelen (zoals bij de geld/rollen knoppen)
-    - Opgelost in https://github.com/TimothyKuijper/bits-and-bots/pull/57
+    - Opgelost in [deze pull request](https://github.com/TimothyKuijper/bits-and-bots/pull/57)
     - [In Trello](https://trello.com/c/ueKm0qy7/196-us-38-als-speler-wil-ik-een-duidelijker-verschil-tussen-klikbare-knoppen-en-informatie-text)
 - De part icons zijn niet helder over wat het representeerd
 - Je let niet op het gevecht omdat je bezig bent met de match 3
@@ -253,7 +253,7 @@ Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=_B87ggVF7BQ)
 - Je ziet niet hoeveel damage je doet, dit zou meer visuele clarity kunnen geven over de invloed van part upgrades
 - Er veranderd visueel niks aan de robot na part upgrades
 - Je verdient te weinig geld
-    - Opgelost in https://github.com/TimothyKuijper/bits-and-bots/pull/60
+    - Opgelost in [deze pull request](https://github.com/TimothyKuijper/bits-and-bots/pull/60)
     - [In Trello](https://trello.com/c/vO9XUy2e/202-us-39-als-speler-wil-ik-meer-geld-overhebben-voor-parts)
 
 #### Bugs
