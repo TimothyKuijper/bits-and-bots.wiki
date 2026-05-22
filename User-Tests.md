@@ -58,10 +58,16 @@ Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=ySlYLPVWzkc)
 
 #### Negatief
 - Rank icoon lijkt op iets uit Rainbow Six Siege
+    - Opgelost in https://github.com/TimothyKuijper/bits-and-bots/pull/49
+    - [In Trello](https://trello.com/c/0rjvJUII/193-us-36-als-artist-wil-ik-een-custom-icoon-for-the-rank-emblem)
 - Vijandelijke robot moet animaties krijgen
+    - Opgelost in https://github.com/TimothyKuijper/bits-and-bots/pull/53
+    - [In Trello](https://trello.com/c/R9SHHcBa/194-us-37)
 
 #### Bugs
 - Geen geld als je een gevecht wint
+    - Opgelost in https://github.com/TimothyKuijper/bits-and-bots/pull/39
+    - [In Trello](https://trello.com/c/vHpi0DAs/195-us-37-als-speler-wil-ik-geld-verdienen-als-ik-win)
 - Mergen nadat een gevecht af is moet onmogelijk zijn
 - Match 3 iconen beter laten tweenen zodat ze niet overal naartoe kunnen vliegen
 
@@ -234,6 +240,8 @@ Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=_B87ggVF7BQ)
 
 #### Negatief
 - Knoppen moeten duidelijker inklikbaar zijn, en er moet een visueel verschil zijn tussen de knoppen en info panelen (zoals bij de geld/rollen knoppen)
+    - Opgelost in https://github.com/TimothyKuijper/bits-and-bots/pull/57
+    - [In Trello](https://trello.com/c/ueKm0qy7/196-us-38-als-speler-wil-ik-een-duidelijker-verschil-tussen-klikbare-knoppen-en-informatie-text)
 - De part icons zijn niet helder over wat het representeerd
 - Je let niet op het gevecht omdat je bezig bent met de match 3
 - Het zou cool zijn als er een combo/chain mechanic zou zijn, het zou de game meer diepgang geven
@@ -245,6 +253,8 @@ Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=_B87ggVF7BQ)
 - Je ziet niet hoeveel damage je doet, dit zou meer visuele clarity kunnen geven over de invloed van part upgrades
 - Er veranderd visueel niks aan de robot na part upgrades
 - Je verdient te weinig geld
+    - Opgelost in https://github.com/TimothyKuijper/bits-and-bots/pull/60
+    - [In Trello](https://trello.com/c/vO9XUy2e/202-us-39-als-speler-wil-ik-meer-geld-overhebben-voor-parts)
 
 #### Bugs
 - Match 3 matched soms niet
