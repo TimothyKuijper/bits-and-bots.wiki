@@ -177,8 +177,8 @@ Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=9SWTN5HHm68)
 
 #### Negatief
 - De game voelt nog wat statisch aan, ook door animaties
-    - Opgelost in [deze pull request](https://github.com/TimothyKuijper/bits-and-bots/pull/57)
-    - [In Trello](https://trello.com/c/ueKm0qy7/196-us-38-als-speler-wil-ik-een-duidelijker-verschil-tussen-klikbare-knoppen-en-informatie-text)
+    - Opgelost in [deze pull request](https://github.com/TimothyKuijper/bits-and-bots/pull/53)
+    - In Trello [US 23](https://trello.com/c/gMMNtLs2/153-us-23-als-speler-wil-ik-levendige-en-dynamische-camera-movement-in-de-arena-om-het-spel-meer-levend-te-maken?search_id=05865483-547f-45fb-ab00-c04918334b39) en [US 37](https://trello.com/c/R9SHHcBa/194-us-37-als-speler-wil-ik-dat-de-vijandelijke-robot-visueel-terug-vecht?search_id=548dbad2-aec1-48ff-af9e-37e2ad8d26f3)
 - Als je 3 op een rij heb en deze niet zelf activeerd, dan is er geen match
 - Het nut van de battle bar is niet duidelijk
 - Parts inzien en rollen voor parts heeft geen duidelijke onderscheiding
