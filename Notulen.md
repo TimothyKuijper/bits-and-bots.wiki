@@ -580,8 +580,17 @@ Renzo | $\color{green}{\text{Aanwezig}}$ | Persoonlijkedocumentatie | Persoonlij
 </details>
 
 <details><summary>22 Mei</summary>
-<br>
-Opleverdag
+
+Naam | Status | Gisteren gedaan | Vandaag doen | Vandaag gedaan | Notities Standup | Notities Standdown
+-- | -- | -- | -- | -- | -- | --
+Timothy | $\color{green}{\text{Aanwezig}}$ | Gewerkt aan oplossing voor de OOB error | visual sheet maken voor de match 3 | visual sheet gemaakt voor de match 3 |   |  
+Ferron | $\color{green}{\text{Aanwezig}}$ | usertest erwin staat op github, visual sheets staan in de wiki, sprint refinements zijn een apart kopje, battle bar bug gefixed, enemy robot heeft idle/attack animaties, player animaties werken nu allemaal | presentatie geven, met noah bugs oplossen voor usertesting feedback, nieuwe arena lighting van ahmet erin zetten, kwalificatiedossier doornemen en checken | presentatie gegeven, met noah een paar bugs opgelost: money van arena, lighting, kwalificatiedossier gechecked en docs daardoor aangepast |   |  
+Teffer | $\color{orange}{\text{Te laat}}$ | rank system visual sheet in de wiki gezet | readme maken voor de repo | readme gemaakt voor de repo |   |  
+Noah | $\color{green}{\text{Aanwezig}}$ | Buttons in game verbeterd, transities gererepareerd. Wiki gepolisht (meerdere links toegevoegt) en scope decrease sectie in functioneel ontwerp afgemaakt. | bugs oplossen, nog met ferron de wiki checken | paar bugs opgelost en wiki gechecked |   |  
+Cicerio | $\color{green}{\text{Aanwezig}}$ | groups documentatie en persoonlijke documentatie | presenteren, alles inleveren op de examen repo in teams | gepresenteert en alles ingeleverd |   |  
+Delainy | $\color{green}{\text{Aanwezig}}$ | 3 animaties gemaakt voor enemy robot | art sheets maken, en eigen documentatie afmaken | art sheets gemaakt en docs afgemaakt |   |  
+Ahmet | $\color{red}{\text{Afwezig}}$ | Persoonlijke documentatie |   |   |   |  
+Renzo | $\color{green}{\text{Aanwezig}}$ | Persoonlijkedocumentatie, artsheet + proces en Groepsdocumentatie | art sheets maken en persoonlijke documentatie afmaken | art sheets gemaakt en docs afgemaakt |   |  
 
 </details>
 
