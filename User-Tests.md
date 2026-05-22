@@ -58,7 +58,7 @@ Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=ySlYLPVWzkc)
 
 #### Negatief
 - Rank icoon lijkt op iets uit Rainbow Six Siege
-    - Opgelost in https://github.com/TimothyKuijper/bits-and-bots/pull/49
+    - Opgelost in [deze pull request](https://github.com/TimothyKuijper/bits-and-bots/pull/49)
     - [In Trello](https://trello.com/c/0rjvJUII/193-us-36-als-artist-wil-ik-een-custom-icoon-for-the-rank-emblem)
 - Vijandelijke robot moet animaties krijgen
     - Opgelost in https://github.com/TimothyKuijper/bits-and-bots/pull/53
@@ -66,7 +66,7 @@ Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=ySlYLPVWzkc)
 
 #### Bugs
 - Geen geld als je een gevecht wint
-    - Opgelost in https://github.com/TimothyKuijper/bits-and-bots/pull/39
+    - Opgelost in [deze pull request](https://github.com/TimothyKuijper/bits-and-bots/pull/39)
     - [In Trello](https://trello.com/c/vHpi0DAs/195-us-37-als-speler-wil-ik-geld-verdienen-als-ik-win)
 - Mergen nadat een gevecht af is moet onmogelijk zijn
 - Match 3 iconen beter laten tweenen zodat ze niet overal naartoe kunnen vliegen
