@@ -61,7 +61,7 @@ Bekijk de footage op [YouTube](https://www.youtube.com/watch?v=ySlYLPVWzkc)
     - Opgelost in [deze pull request](https://github.com/TimothyKuijper/bits-and-bots/pull/49)
     - [In Trello](https://trello.com/c/0rjvJUII/193-us-36-als-artist-wil-ik-een-custom-icoon-for-the-rank-emblem)
 - Vijandelijke robot moet animaties krijgen
-    - Opgelost in https://github.com/TimothyKuijper/bits-and-bots/pull/53
+    - Opgelost in [deze pull request](https://github.com/TimothyKuijper/bits-and-bots/pull/53)
     - [In Trello](https://trello.com/c/R9SHHcBa/194-us-37)
 
 #### Bugs
