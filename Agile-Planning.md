@@ -7,4 +7,4 @@
 
 __Voorbeeld van het Trello bord__
 
-<img width="1858" height="947" alt="image" src="https://github.com/user-attachments/assets/048f6861-61d0-4c09-85a8-35580e534754" />
+<img width="50%" height="auto" alt="image" src="https://github.com/user-attachments/assets/048f6861-61d0-4c09-85a8-35580e534754" />
