@@ -5,31 +5,10 @@
 * [Agile Planning](https://github.com/TimothyKuijper/bits-and-bots/wiki/Agile-Planning)
 * [Asset Conventions](https://github.com/TimothyKuijper/bits-and-bots/wiki/Asset-Conventions)
 * [Code Conventions](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Conventions)
-* [Code Documentation](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation) $\color{orange}{\text{Bijna af!}}$
+* [Code Documentation](https://github.com/TimothyKuijper/bits-and-bots/wiki/Code-Documentation)
 * [Functioneel Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Functioneel-Ontwerp)
 * [Gitflow (versiebeheer conventies)](https://github.com/TimothyKuijper/bits-and-bots/wiki/Gitflow)
-* [Notulen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Notulen) $\color{orange}{\text{Bijna af!}}$
+* [Notulen](https://github.com/TimothyKuijper/bits-and-bots/wiki/Notulen)
 * [Pipeline](https://github.com/TimothyKuijper/bits-and-bots/wiki/Pipeline)
-* [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp) $\color{orange}{\text{Bijna af!}}$
+* [Technisch Ontwerp](https://github.com/TimothyKuijper/bits-and-bots/wiki/Technisch-Ontwerp)
 * [User Tests](https://github.com/TimothyKuijper/bits-and-bots/wiki/User-Tests)
-
-### Werkprocessen (Moeten we kunnen afvinken voor einde 3de sprint)
-- Product Backlog
-- Userstories en taken
-- Sprint Backlog
-- Functioneel ontwerp
-- Visual Sheet (per mechanic)
-- Technisch ontwerp
-- Versiebeheer Conventies
-- Code Conventies
-- Complete codebase
-- Product Build/Demo
-- (User)Testfootage
-- Voltooide "Optimalisatie" Userstories
-- Pipeline afspraken
-- Notulen Sprint Refinement
-- Notulen Sprintplanning
-- Notulen Daily SCRUM
-- Notulen Sprint Review
-- Notulen Sprint Retrospective
-- Voltooide Userstory over oplevering van het product
